@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-28T15:27-03:00",
+ "atualizado": "2026-11-28T16:27-03:00",
  "chaves": {
   "instagram": {
    "segredo": "INSTAGRAM_TOKEN_PIXELZADA",
@@ -18,16 +18,16 @@
   }
  },
  "fila_reels": {
-  "agendados": 38,
+  "agendados": 37,
   "meta_por_dia": 17,
   "dias_de_reserva": 2.2,
   "grade_cheia_ate": "2026-11-29",
-  "sem_revisao": 38
+  "sem_revisao": 37
  },
  "reels_hoje": {
   "meta": 17,
-  "publicados": 9,
-  "deviam_ter_saido": 8,
+  "publicados": 10,
+  "deviam_ter_saido": 9,
   "atrasados": []
  },
  "problemas": []
