@@ -18,7 +18,9 @@
     "query": "Próxima Semana em Xbox",
     "alt": "Arte de divulgação da série Próxima Semana em Xbox, com os lançamentos de 30 de novembro a 4 de dezembro",
     "url": "https://xboxwire.thesourcemediaassets.com/sites/8/2026/11/nwox-hero-1daca34c0ae433cf46e4.jpg",
-    "credit": "Imagem: Xbox Wire"
+    "credit": "Imagem: Xbox Wire",
+    "path": "/assets/img/proxima-semana-em-xbox-30-de-novembro-a--0d635cb9.jpg",
+    "source_url": ""
   },
   "fonte_unica": "anuncio_oficial",
   "sources": [
@@ -35,7 +37,7 @@
       "title": "Xbox Game Pass recebe novos jogos esta semana"
     }
   ],
-  "status": "draft",
+  "status": "published",
   "body": [
     {
       "type": "p",
@@ -127,5 +129,7 @@
       "text": "A lista completa, com todos os perfis, está na publicação do Xbox Wire. Como a Microsoft ressalta, as datas estão sujeitas a alteração, então vale conferir a página de cada jogo na loja antes de baixar.",
       "items": []
     }
-  ]
+  ],
+  "published_at": "2026-11-28T16:47:24+00:00",
+  "updated_at": "2026-11-28T16:47:24+00:00"
 }
