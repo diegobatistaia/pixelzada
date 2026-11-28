@@ -7,34 +7,39 @@
   "site": "https://pixelzada.com.br",
   "repo": "diegobatistaia/pixelzada"
  },
- "atualizado": "2026-11-28T07:26-03:00",
+ "atualizado": "2026-11-28T15:57-03:00",
  "hoje": {
   "data": "2026-11-28",
   "reels": {
    "meta": 17,
-   "publicados": 1,
-   "deviam_ter_saido": 0,
+   "publicados": 9,
+   "deviam_ter_saido": 9,
    "atrasados": [],
    "horarios_vazios_hoje": []
   },
   "carrosseis": {
    "meta": 7,
    "publicados": 0,
-   "deviam_ter_saido": 0,
-   "atrasados": [],
+   "deviam_ter_saido": 4,
+   "atrasados": [
+    "09:00",
+    "11:00",
+    "13:00",
+    "15:00"
+   ],
    "pautas_esperando": 0
   }
  },
  "fila_reels": {
-  "agendados": 46,
+  "agendados": 38,
   "meta_por_dia": 17,
-  "dias_de_reserva": 2.7,
+  "dias_de_reserva": 2.2,
   "grade_cheia_ate": "2026-11-29",
-  "sem_revisao": 46,
+  "sem_revisao": 38,
   "por_dia": [
    {
     "data": "2026-11-28",
-    "agendados": 16,
+    "agendados": 8,
     "meta": 17
    },
    {
@@ -50,25 +55,25 @@
   ]
  },
  "site": {
-  "total": 302,
-  "hoje": 0,
+  "total": 304,
+  "hoje": 2,
   "meta_dia": 8,
   "ultima": {
-   "titulo": "Playtonic confirma que Yooka-Laylee and the Impossible Lair: Definitive Edition não chega ao Xbox e gera revolta",
-   "url": "https://pixelzada.com.br/pt/playtonic-confirma-que-yooka-laylee-and-the-impossible-lair-definitive-edition-nao-chega-ao-xbox-e-gera-revolta/",
-   "em": "2026-11-27T21:07:38-03:00"
+   "titulo": "Próxima Semana em Xbox, de 30 de novembro a 4 de dezembro: Rayman Legends Retold, Thief Remastered e Hela",
+   "url": "https://pixelzada.com.br/pt/proxima-semana-em-xbox-30-de-novembro-a-4-de-dezembro-rayman-legends-retold-thief-remastered-e-hela/",
+   "em": "2026-11-28T13:47:24-03:00"
   }
  },
  "pesquisa": {
-  "ultima_coleta": "28/11/2026 06:07",
+  "ultima_coleta": "28/11/2026 14:08",
   "perfis_lidos": 37,
   "perfis_com_falha": 3
  },
  "instagram": {
-  "erro": "HTTP 400 em https://graph.instagram.com/v26.0/17841420505797110/media: {\"error\":{\"message\":\"Invalid cursor provided\",\"type\":\"IGApiException\",\"code\":100,\"fbtrace_id\":\"Akyt1ndFSjzFhuwCuPKmf3d\"}}"
+  "erro": "HTTP 400 em https://graph.instagram.com/v26.0/17841420505797110/media: {\"error\":{\"message\":\"Invalid cursor provided\",\"type\":\"IGApiException\",\"code\":100,\"fbtrace_id\":\"Ad2e4RuxkKMQZ0khrKbStSD\"}}"
  },
  "falhas": {
-  "rodadas_24h": 83,
+  "rodadas_24h": 94,
   "falhas_24h": 0,
   "sem_resolver": 0,
   "lista": []
@@ -139,11 +144,11 @@
   },
   {
    "data": "2026-11-28",
-   "reels": 1,
+   "reels": 9,
    "reels_meta": 17,
    "carrosseis": 0,
    "carrosseis_meta": 7,
-   "materias": 0,
+   "materias": 2,
    "views_reels": null
   }
  ],
@@ -194,6 +199,10 @@
   }
  ],
  "alertas": [
+  {
+   "nivel": "vermelho",
+   "texto": "Carrossel atrasado hoje: 09:00, 11:00, 13:00, 15:00"
+  },
   {
    "nivel": "amarelo",
    "texto": "Não consegui ler o Instagram nesta rodada"
