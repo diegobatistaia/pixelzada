@@ -18589,7 +18589,7 @@
     "slug": "gta6-corte-alanzoka-52",
     "data": "2026-11-28",
     "horario": "16:00",
-    "status": "agendado",
+    "status": "publicado",
     "estilo": "Dividido (modelo 1)",
     "legenda": "🎮 alanzoka jogando GTA 6\n📺 twitch.tv/alanzoka\n\n#gta6 #gtavi #alanzoka #pixelzada",
     "tentativas": 0,
@@ -18612,6 +18612,19 @@
       "motivo": "streamer vestido e gameplay de jogo de corrida",
       "por": "imagem",
       "em": "2026-11-21T20:34:31-03:00"
+    },
+    "publicado": {
+      "em": "2026-11-28T16:01:45-03:00",
+      "media_id": "18106304573049864",
+      "permalink": "https://www.instagram.com/reel/DgS9XR_N5KJ/"
+    },
+    "redes": {
+      "tiktok": {
+        "pulado": "rede pausada (buffer.json: pausadas)"
+      },
+      "youtube": {
+        "pulado": "rede pausada (buffer.json: pausadas)"
+      }
     }
   },
   {
