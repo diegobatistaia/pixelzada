@@ -18,7 +18,9 @@
     "query": "Pikmin 4 Nintendo Switch 2 Edition",
     "alt": "Imagem de Pikmin 4 – Nintendo Switch 2 Edition + Dandori Academy",
     "url": "https://img.odcdn.com.br/wp-content/uploads/2026/11/0e8a57a44ab39c4f8e48ff0e28e4beb28658f2b99b40dd53ed1a2d95e1c6b5d7.avif",
-    "credit": "Imagem: Olhar Digital"
+    "credit": "Imagem: Olhar Digital",
+    "path": "/assets/img/pikmin-4-switch-2-edition-analises-apont-16b9deff.jpg",
+    "source_url": ""
   },
   "sources": [
     {
@@ -34,7 +36,7 @@
       "title": "Pikmin 4 de Nintendo Switch 2 recoloca o cérebro para trabalhar com poucas novidades"
     }
   ],
-  "status": "draft",
+  "status": "published",
   "body": [
     {
       "type": "p",
@@ -126,5 +128,7 @@
       "text": "O Voxel informa que recebeu uma cópia do jogo cedida pela Nintendo para a análise e que o texto não é patrocinado. As notas finais não aparecem nos trechos disponíveis, então a leitura completa de cada análise ajuda a decidir.",
       "items": []
     }
-  ]
+  ],
+  "published_at": "2026-11-28T22:48:06+00:00",
+  "updated_at": "2026-11-28T22:48:06+00:00"
 }
