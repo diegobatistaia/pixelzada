@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T17:59:59+00:00",
+  "generated_at": "2026-11-29T18:21:20+00:00",
   "posts_per_language_today": 2,
   "daily_cap_per_language": 10,
   "already_written_today": 2,
@@ -90,31 +90,19 @@
       ]
     },
     {
-      "story_id": "2239bd99d4160f51",
-      "title": "Como jogar Grand Theft Auto VI pela nuvem e com Remote Play",
-      "summary": "The post Como jogar Grand Theft Auto VI pela nuvem e com Remote Play appeared first on Xbox Wire em Português .",
+      "story_id": "2a504ab4766281e2",
+      "title": "Grand Theft Auto 6 complete walkthrough hub",
+      "summary": "Everything you need to know to complete GTA 6",
       "owners": [
-        "microsoft",
-        "vgc"
+        "vgc",
+        "ziff-davis"
       ],
-      "primary_owners": [
-        "microsoft"
-      ],
+      "primary_owners": [],
       "fingerprints": [
-        "95fcf5c6642f3c27",
-        "67da76c45c944b72"
+        "67da76c45c944b72",
+        "90d53573a338782a"
       ],
       "sources": [
-        {
-          "name": "Xbox Wire BR",
-          "owner": "microsoft",
-          "url": "https://news.xbox.com/pt-br/2026/11/24/como-jogar-grand-theft-auto-vi-pela-nuvem-e-com-remote-play/",
-          "title": "Como jogar Grand Theft Auto VI pela nuvem e com Remote Play",
-          "published_at": "2026-11-24T18:00:21+00:00",
-          "kind": "primary",
-          "text": "Grand Theft Auto VI é compatível com o XBOX Cloud Gaming , então você pode jogar mesmo sem um console da geração atual. Com o XBOX Cloud Gaming, você pode jogar por streaming, direto da nuvem, no seu XBOX One ou no XBOX Series X|S, se quiser economizar espaço de armazenamento. Alguns planos do Game Pass incluem até 15 horas de jogo por mês na nuvem. Se precisar, você pode comprar horas adicionais para aproveitar um dos maiores jogos do ano no console que já tem. Ao jogar pela nuvem com o XBOX Cloud Gaming, o jogo usa as configurações gráficas do Xbox Series S. Você também pode usar o Remote Play para jogar Grand Theft Auto VI onde preferir. Com esse recurso, você transmite o jogo diretamente do seu console XBOX Series X|S para dispositivos que já tem, como celular, notebook, PC ou até um PC portátil para jogos, como o XBOX ROG Ally. Veja como configurar esses recursos. Para usá-los, você precisa de uma cópia de Grand Theft Auto VI comprada na Xbox Store : Para começar a jogar Grand Theft Auto VI pela nuvem, use um dos controles conectados ao seu console e siga estes passos: Sempre que possível, conecte o console à internet com um cabo Ethernet para obter a melhor qualidade de jogo. Mesmo em redes Wi-Fi de alta velocidade, a qualidade do áudio e do vídeo pode cair de vez em quando. Com o Remote Play, você pode transmitir o jogo do seu XBOX Series X|S para dispositivos que já tem, como celulares, tablets, PCs e PCs portáteis para jogos. Veja como ativar o recurso: Depois de ativar os recursos remotos no console, escolha em qual dispositivo quer jogar: Seja para economizar espaço jogando pela nuvem ou para retomar a partida de onde parou no seu PC portátil, o XBOX Cloud Gaming e o Remote Play oferecem mais opções de jogar Grand Theft Auto VI nos dispositivos que você já tem. Para saber mais, consulte a página do XBOX Cloud Gaming e a de Grand Theft Auto VI na Xbox Store.",
-          "image": "https://xboxwire.thesourcemediaassets.com/sites/8/2026/06/GTA-6-Official_Cover_Art_landscape-f8937c82799071fb1064.jpg"
-        },
         {
           "name": "Video Games Chronicle",
           "owner": "vgc",
@@ -124,6 +112,16 @@
           "kind": "press",
           "text": "Everything you need to know to complete GTA 6 Grand Theft Auto 6 is finally here, and it’s easily one of the largest video games ever created. Making your way through the State of Leonida can be a daunting prospect, and there may be parts of the game that confuse you, need more explanation, or may just benefit from a nudge in the right direction. With that in mind, we’ve put together this evolving guide to Grand Theft Auto 6 , to help you navigate your way through this enormous game. This guide is being updated regularly, so be sure to bookmark this page and keep checking back for new and updated guides as you make your way through Grand Theft Auto 6. If you’re just starting out and playing the game for the first time, you may have some questions about what lies ahead, so you can prepare accordingly. The following guides will give you the basic information you need to know at the start of your GTA 6 journey. Here youâll find our mission-by-mission walkthrough of GTA 6. Weâll be updating this as players get the chance to play through the game over the next week and beyond. All of our mission walkthrough guides for GTA 6 are spoiler-free. In our GTA 6 complete walkthroughs, weâll highlight the choices you can make in certain missions, collectibles that pop up during the main story, and more. In this section of our complete GTA 6 guides hub, youâll find rundowns of all the side missions in GTA 6. GTA 6 breaks side missions into the more traditional side missions that you start by reaching a letter on the map, and the smaller incidents that can pop up as you roam around Leonida. Weâll keep everything here so itâs easier to look through. In this section of our guide, weâll list every collectible in GTA 6. There are literally hundreds of collectible cards, magazines, art pieces, and much more scattered across the game, so this section will be updated organically as we pick them off the map.",
           "image": "https://www.videogameschronicle.com/files/2026/10/grand-theft-auto-gta-6.jpg"
+        },
+        {
+          "name": "Eurogamer",
+          "owner": "ziff-davis",
+          "url": "https://www.eurogamer.net/gta-6-fidelity-design-beauty",
+          "title": "Grand Theft Auto 6 is what happens when fidelity becomes game design",
+          "published_at": "2026-11-29T13:05:50+00:00",
+          "kind": "press",
+          "text": "I'll be honest: I am a bit of a fidelity hater. Or at least I've come to hate how much people have seemed to care about it. Too often, I thought, the word \"beautiful\" had been conflated with \"high fidelity\" in how we spoke about video games. Games were – still are – called beautiful because they have elaborate particle physics and rounded edges, denser-than-average tree foliage or especially crystalline water. But I always thought that kind of missed the point. Beauty isn't just about appearance but about meaning , about something going on beneath the surface, however pretty that surface is, which makes that surface matter. It's context that gives things their beauty. We've had a lot of video games that can do fidelity, but not that many high-fidelity ones I've found to be genuinely beautiful. A bit too much fidelity for fidelity's sake, here in video game land. Not enough fidelity in service of something bigger. And then comes Grand Theft Auto 6 . I've played an awful lot of GTA 6, and already written an awful lot about it – probably too much, honestly – in our review . But what strikes me is how much it keeps rolling back to reveal more as you play. More and more, I'm finding the magic of this game to be in its verisimilitude. With every day that goes by I find more weird secrets, references, craftily underexplained mechanics and interweaving themes whizzing by, as the world's apparently insatiable hive mind rips through it in unison. What I've realised, as those little vignettes have totted up and up – well beyond anything I'd realised or even imagined could actually be in the game as I played through it the first time – is that while those things are all very good fun, and funny, and sometimes quite cathartic pokes at the worst people of the modern world, is that they also come back to fidelity. The stories that come out of GTA 6, both from its many scripted 'emergent events' and the near-infinite unscripted ones, are a result of a kind of game design that hasn't really been possible until now, and might not really be possible again in a game of this kind. It feels like a result of turning fidelity into game design itself. There are a couple of ways I've found that bearing out. The first is the one you'll have no doubt seen, if you've interacted with anything vaguely GTA-related on any kind of social media: discoveries. GTA 6's opening week was a frenzy of viral moments: here's an NPC who'll turn unkillable and charge you, if you aim at him with a sniper rifle; here's a cat hiding in an NPC's car that'll jump out and scratch your face to bits if you carjack them; here's an extended, secret questline referencing a horror movie; a vast, underwater cave; a mysterious journal; a Red Dead reference; a load of rare vehicles and weapons scattered around the map behind locked garage doors or beneath overturned shipwrecks. For the first week in particular, GTA 6's launch morphed into a kind of global Easter Egg hunt, as 'content creators' scavenged the game world for anything remotely surprising, hidden or just intentionally underexplained (an example: I spent my whole playthrough not knowing I could hold a button to duck from cops while in my car). And Rockstar's design has been obliging. A week on, dozens upon dozens of these secret threads unveiled, and I'm still seeing new ones surfaced on an almost daily basis. A kind of metagame of its own had formed, off the back of the sheer quantity of discoveries available. This is sheer, brute force fidelity then, yes – it's lots of time and money, put directly into the game, to create a vast quantity of stuff – but it's in service of something. It's fidelity channeled into a mass search for buried treasure, enabled by smart little things Rockstar has done to bury them (an example: faintly colour-coding all the buildings on the map as enterable and not-enterable, with one fan totting up the enterable buildings as over 1,500 ). In service, in other words, of a timeless kind of fun. None of that even touches on the other half of it, which is the sense of incalculable scale you get when you play this thing. Other open world games have typically made themselves intentionally and explicitly measurable. Map markers will identify places to explore, or items to collect, allowing those things to be mentally or literally crossed off once completed. They'll list total numbers of collectibles, or sets of weapons, or characters who need assassinating. Rockstar does some of this, to my surprise – the menu has a vast number of vehicles, creatures, locations, collectible cards and more listed; trackers for many more stats beyond that – but in a way that almost acts as a kind of cover. How many birds you scan or WAiNK locations you visit might be explicitly tracked, but not how many corrupt cops arrest you for nothing, how many secret bunkers you uncover, or how many influencers you find in the swamp half-digested by a python. The combination of the volume – fidelity! Budget! – and the execution of it, in hiding so much of that beneath the surface, is what gets you that impossible scale. It feels unquantifiable because it is, in a way. It's so vast that for a single player gradually making their way through GTA 6 it might as well be. It's only the unprecedented level of attention GTA 6 has earned, paired with an algorithmic social media feed that rewards shocked faces and the promise of secrets you've totally never seen before , that has made this game's scale feel even faintly knowable. And crucially, that sense of bigness does actually mean something. It means, yes, you are surprised on the regular as you play this game. It means you can be toyed with, say via that Looney Toons wall mural in Vice City, which players keep crashing into at top speed. It means your expectations can be subverted, by an encounter that goes way further than you'd assumed or, in the opposite direction, by a point of interest that really feels like it should matter – a particularly overd",
+          "image": "https://assetsio.gnwcdn.com/GTA-6-review-8.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
         }
       ]
     },
@@ -138,8 +136,8 @@
       "primary_owners": [],
       "fingerprints": [
         "b8c4d2c76cd99c0b",
-        "8dc6caaea8f2a128",
-        "4af34a7cbc2f0977"
+        "4af34a7cbc2f0977",
+        "4bf8689bbd3e7ec0"
       ],
       "sources": [
         {
@@ -149,18 +147,8 @@
           "title": "Metroid Dread e mais jogos para Switch com até 90% OFF na Black Friday da eShop",
           "published_at": "2026-11-27T22:30:00+00:00",
           "kind": "press",
-          "text": "The Legend of Zelda Ocarina of Time Remake vale a pena no Switch 2? Confira análise do jogo A Black Friday chegou à loja digital da Nintendo e jogadores já podem aproveitar preços bem mais em conta na hora de garantir suas próximas aventuras nos consoles híbridos da Big N. E o melhor de tudo é que tem muita coisa legal entre os jogos para Switch 1 e 2 em promoção na eShop , que nesta semana tem vários títulos com até 90% de desconto . Entre as principais ofertas em destaque na família Switch temos games como Metroid Dread , Persona 3 Reload , Xenoblade Chronicles Definitive Edition , Kirby and the Forgotten Land e This War of Mine: Complete Edition , que está baratinho custando apenas R$ 11,99 . Leia também Onde jogar os indicados ao prêmio de Jogo do Ano no The Game Awards! Confira Onde jogar os indicados ao prêmio de Jogo do Ano no The Game Awards! Confira Agora vem com a gente e prepara o backlog pois tem muito jogo bom com desconto na loja do Switch ! A seguir você confere a nossa lista com algumas das melhores promoções para consoles da família Nintendo Switch na eShop brasileira nesta semana: Sabia que você pode adquirir seu Nintendo Switch mais baratinho? É possível descolar opções do console comum, Lite ou até o Nintendo Switch OLED com desconto usando o cupom KaBuM! para jogar Mario , Zelda , Pokémon e muito mais gastando bem menos. Sabia que é possível parcelar as compras da eShop em 6x sem juros no cartão de crédito ou até 4x sem juros via PayPal? Para isto, basta usar os gift cards da Nuuvem . No final da compra você ainda recebe cashback e resgata o valor total na loja digital da Nintendo, onde recebe o valor integral das moedas da eShop. Assim você garante mais descontos tanto na Nuuvem quanto na loja do Switch. Sem contar que é possível comprar gift cards da eShop, jogos e até assinaturas do Nintendo Switch Online , tudo com cashback, e você ainda pode usar cupons de desconto que a Nuuvem libera aqui e ali. Agora diz aí, vai aproveitar as promoções de jogos para Nintendo Switch para comprar algum título? Contra pra gente lá nas redes sociais do Voxl ! Essa matéria não é patrocinada, mas contém links de parceiros. O TecMundo pode ganhar comissão pelas vendas geradas por meio desses links. Reiteramos nosso compromisso em indicar apenas produtos e promoções curados e selecionados pelos nossos especialistas, sempre levando em consideração a experiência dos nossos leitores. Réu detestável, vinho barato e o fim do Pix: o risco das narrativas movidas por paixões políticas 5 apps pagos estão de graça na Play Store por tempo limitado; confira lista Sorveteiras e fones ultraleves: os lançamentos de produtos da semana Pornô gerado por IA: entenda os perigos por trás do DeepNude Após falha em agosto, foguete sul-coreano terá nova tentativa de lançamento no Maranhão",
+          "text": "The Legend of Zelda Ocarina of Time Remake vale a pena no Switch 2? Confira análise do jogo A Black Friday chegou à loja digital da Nintendo e jogadores já podem aproveitar preços bem mais em conta na hora de garantir suas próximas aventuras nos consoles híbridos da Big N. E o melhor de tudo é que tem muita coisa legal entre os jogos para Switch 1 e 2 em promoção na eShop , que nesta semana tem vários títulos com até 90% de desconto . Entre as principais ofertas em destaque na família Switch temos games como Metroid Dread , Persona 3 Reload , Xenoblade Chronicles Definitive Edition , Kirby and the Forgotten Land e This War of Mine: Complete Edition , que está baratinho custando apenas R$ 11,99 . Leia também Onde jogar os indicados ao prêmio de Jogo do Ano no The Game Awards! Confira Onde jogar os indicados ao prêmio de Jogo do Ano no The Game Awards! Confira Agora vem com a gente e prepara o backlog pois tem muito jogo bom com desconto na loja do Switch ! A seguir você confere a nossa lista com algumas das melhores promoções para consoles da família Nintendo Switch na eShop brasileira nesta semana: Sabia que você pode adquirir seu Nintendo Switch mais baratinho? É possível descolar opções do console comum, Lite ou até o Nintendo Switch OLED com desconto usando o cupom KaBuM! para jogar Mario , Zelda , Pokémon e muito mais gastando bem menos. Sabia que é possível parcelar as compras da eShop em 6x sem juros no cartão de crédito ou até 4x sem juros via PayPal? Para isto, basta usar os gift cards da Nuuvem . No final da compra você ainda recebe cashback e resgata o valor total na loja digital da Nintendo, onde recebe o valor integral das moedas da eShop. Assim você garante mais descontos tanto na Nuuvem quanto na loja do Switch. Sem contar que é possível comprar gift cards da eShop, jogos e até assinaturas do Nintendo Switch Online , tudo com cashback, e você ainda pode usar cupons de desconto que a Nuuvem libera aqui e ali. Agora diz aí, vai aproveitar as promoções de jogos para Nintendo Switch para comprar algum título? Contra pra gente lá nas redes sociais do Voxl ! Essa matéria não é patrocinada, mas contém links de parceiros. O TecMundo pode ganhar comissão pelas vendas geradas por meio desses links. Reiteramos nosso compromisso em indicar apenas produtos e promoções curados e selecionados pelos nossos especialistas, sempre levando em consideração a experiência dos nossos leitores. 5 apps pagos estão de graça na Play Store por tempo limitado; confira lista Pornô gerado por IA: entenda os perigos por trás do DeepNude Réu detestável, vinho barato e o fim do Pix: o risco das narrativas movidas por paixões políticas Físicos correm contra a IA para resolver mistérios do Universo antes das máquinas ChatGPT para Android pode ficar quase tão útil quanto o Gemini, indica vazamento",
           "image": "https://www.estadao.com.br/resizer/v2/Q7GFBCH4GFHJ3DW4PZMLQNXSLU.jpg?quality=80&auth=36ff716878051d1f85ce25bcba63e0436c19af52cfaf0c147295dac66dcd5b04&width=1200&height=630&smart=true"
-        },
-        {
-          "name": "Adrenaline",
-          "owner": "adrenaline",
-          "url": "https://www.adrenaline.com.br/games/pc-games/jogos-da-konami-em-oferta-na-steam-com-ate-80-de-desconto-2/",
-          "title": "Jogos da KONAMI em oferta na Steam com até 80% de desconto",
-          "published_at": "2026-11-27T23:00:00+00:00",
-          "kind": "press",
-          "text": "Veja comparativo gráfico de GTA 6 no PS5 e PS5 Pro",
-          "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/10/silent-hill-ondas-novos-jogos.jpg"
         },
         {
           "name": "Voxel",
@@ -169,8 +157,18 @@
           "title": "Star Wars Zero Company e mais jogos para PC com até 95% OFF na Black Friday da Steam",
           "published_at": "2026-11-28T14:00:00+00:00",
           "kind": "press",
-          "text": "O lançamento ocorreu na quarta-feira, 18, e logo se tornou a maior estreia de um jogo na história das transmissões ao vivo. Crédito: Estadão A Steam está celebrando a Black Friday deste ano com muitas ofertas interessantes a preços bem mais em conta. São muitos jogos para PC em promoção na Steam , que nesta semana traz uma porção de games interessantes com até 95% de desconto. Entre as principais ofertas de jogos na Steam temos, por exemplo, títulos como Star Wars Zero Company , Forza Horizon 5 , The Blood of Dawnwalker , Red Dead Redemption 2 e Deponia, que está custando apenas R$ 1,99 . Leia também Sea of Sorrow, DLC grátis de Hollow Knight: Silksong, chega em dezembro Sea of Sorrow, DLC grátis de Hollow Knight: Silksong, chega em dezembro Pare tudo, respire fundo e venha com a gente conferir algumas das melhores promoções da semana com jogos baratinhos na Steam ! A seguir, você confere a nossa seleção de ofertas com jogos para PC em promoção na Steam , então aproveite para economizar bastante enquanto os títulos não retornam aos seus preços regulares: Uma das grandes vantagens do computador é poder fazer upgrades e repor peças sem precisar comprar uma máquina completamente nova. Para economizar nessas comprinhas você pode usar o cupom Amazon e garantir componentes, periféricos e muito mais para o seu PC com desconto! Uma ótima dica para quem quer economizar ainda mais em jogos da Steam é dar uma olhada no site da Nuuvem . Lá é possível encontrar uma boa seleção de games para PC para comprar com desconto e jogar na Steam . Na Nuuvem você pode parcelar seus jogos em até 4x sem juros no PayPal ou até 6x sem juros no cartão de crédito e ainda receber cashback no final da compra. Depois é só acessar sua conta, ativar e copiar os códigos na plataforma e resgatar lá na Steam. E aí, animou de comprar algum dos jogos em promoção na Steam ? Conta pra gente nas redes sociais do Voxl ! Réu detestável, vinho barato e o fim do Pix: o risco das narrativas movidas por paixões políticas Apple, Samsung e Xiaomi devem cortar produção de celulares para 2027 Pornô gerado por IA: entenda os perigos por trás do DeepNude 5 apps pagos estão de graça na Play Store por tempo limitado; confira lista Windows Phone: como ler códigos QR Codes no celular",
+          "text": "O lançamento ocorreu na quarta-feira, 18, e logo se tornou a maior estreia de um jogo na história das transmissões ao vivo. Crédito: Estadão A Steam está celebrando a Black Friday deste ano com muitas ofertas interessantes a preços bem mais em conta. São muitos jogos para PC em promoção na Steam , que nesta semana traz uma porção de games interessantes com até 95% de desconto. Entre as principais ofertas de jogos na Steam temos, por exemplo, títulos como Star Wars Zero Company , Forza Horizon 5 , The Blood of Dawnwalker , Red Dead Redemption 2 e Deponia, que está custando apenas R$ 1,99 . Leia também Sea of Sorrow, DLC grátis de Hollow Knight: Silksong, chega em dezembro Sea of Sorrow, DLC grátis de Hollow Knight: Silksong, chega em dezembro Pare tudo, respire fundo e venha com a gente conferir algumas das melhores promoções da semana com jogos baratinhos na Steam ! A seguir, você confere a nossa seleção de ofertas com jogos para PC em promoção na Steam , então aproveite para economizar bastante enquanto os títulos não retornam aos seus preços regulares: Uma das grandes vantagens do computador é poder fazer upgrades e repor peças sem precisar comprar uma máquina completamente nova. Para economizar nessas comprinhas você pode usar o cupom Amazon e garantir componentes, periféricos e muito mais para o seu PC com desconto! Uma ótima dica para quem quer economizar ainda mais em jogos da Steam é dar uma olhada no site da Nuuvem . Lá é possível encontrar uma boa seleção de games para PC para comprar com desconto e jogar na Steam . Na Nuuvem você pode parcelar seus jogos em até 4x sem juros no PayPal ou até 6x sem juros no cartão de crédito e ainda receber cashback no final da compra. Depois é só acessar sua conta, ativar e copiar os códigos na plataforma e resgatar lá na Steam. E aí, animou de comprar algum dos jogos em promoção na Steam ? Conta pra gente nas redes sociais do Voxl ! 5 apps pagos estão de graça na Play Store por tempo limitado; confira lista Réu detestável, vinho barato e o fim do Pix: o risco das narrativas movidas por paixões políticas Físicos correm contra a IA para resolver mistérios do Universo antes das máquinas Hacker vaza suposto arquivo executável de GTA 6 Pornô gerado por IA: entenda os perigos por trás do DeepNude",
           "image": "https://www.estadao.com.br/resizer/v2/YDZ5C3UG2ZDI5IERDMNSX7AYKE.jpg?quality=80&auth=fe6be6993bdcc76bd7b4c702d39ebac83c2e37000bad8f923295916d86288c7d&width=1200&height=630&smart=true"
+        },
+        {
+          "name": "Adrenaline",
+          "owner": "adrenaline",
+          "url": "https://www.adrenaline.com.br/games/pc-games/jogos-de-pc-em-seus-menores-precos-na-black-friday-nuuvem/",
+          "title": "Jogos de PC em seus menores preços na Black Friday Nuuvem",
+          "published_at": "2026-11-29T17:14:10+00:00",
+          "kind": "press",
+          "text": "REVIEW | GTA VI é incrível e vai muito além de tudo aquilo que poderíamos esperar",
+          "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/08/resident-evil-requiem-5.webp"
         }
       ]
     },
@@ -205,8 +203,8 @@
           "title": "The Eminence in Shadow: Phantom Echoes será lançado em 13 de maio de 2027 para PS5, Switch 2 e PC",
           "published_at": "2026-11-28T17:46:04+00:00",
           "kind": "press",
-          "text": "",
-          "image": ""
+          "text": "O jogo poderá ser adquirido em versões físicas e digitais.",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdJHverW0Q8Cwyy3YD5Z0XxfrhJHvwp5As8yCkZXG7v7DZ2XwVIQhp2udjIDF6a2cz8vAd8-6tLTwTvUhHbQEzCAnPmtcpS0AR7Oc_e5Aumfl9DA_PkEcslQlO6SwKjuEY68pe3um3Erc1fOWjPq9055LbD9foKs00C8cOZksh4gMaY5B10LV2eGnUzS4B/w1200-h630-p-k-no-nu/image.png"
         }
       ]
     },
@@ -247,6 +245,42 @@
       ]
     },
     {
+      "story_id": "606e3ae0a4097785",
+      "title": "Com Rayman e Dragon Quest, PS5 abre dezembro com 22 lançamentos da semana",
+      "summary": "MeuPlayStation | Tudo sobre PS5 e PS4 no Brasil Rayman Legends Retold, Edge of Memories e Dragon Quest Monsters: The Withered World são os destaques da semana O post Com Rayman e Dragon Quest, PS5 abre dezembro com 22 lançamentos da semana apareceu primeiro em MeuPlayStation | Tudo sobre PlayStation .",
+      "owners": [
+        "adrenaline",
+        "meups"
+      ],
+      "primary_owners": [],
+      "fingerprints": [
+        "8bc4d4ffd6200b41",
+        "ad1e7f849d242494"
+      ],
+      "sources": [
+        {
+          "name": "MeuPlayStation",
+          "owner": "meups",
+          "url": "https://meups.com.br/lancamentos/rayman-dragon-quest-ps5-dez-lancamentos-da-semana/",
+          "title": "Com Rayman e Dragon Quest, PS5 abre dezembro com 22 lançamentos da semana",
+          "published_at": "2026-11-28T15:01:14+00:00",
+          "kind": "press",
+          "text": "",
+          "image": "https://meups.com.br/wp-content/uploads/2026/11/Lancamentos-da-Semana-2.jpg"
+        },
+        {
+          "name": "Adrenaline",
+          "owner": "adrenaline",
+          "url": "https://www.adrenaline.com.br/games/lancamentos-da-semana-rayman-monster-hunter-wilds-e-mais/",
+          "title": "LANÇAMENTOS DA SEMANA | Rayman, Monster Hunter Wilds e mais",
+          "published_at": "2026-11-29T17:33:00+00:00",
+          "kind": "press",
+          "text": "GTA V agora roda direto no navegador, sem precisar instalar o jogo no PC",
+          "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/09/Rayman-Legends-Retold-RTX-4080.jpeg"
+        }
+      ]
+    },
+    {
       "story_id": "834f80157bff3dea",
       "title": "Phantom Blade Zero – Lore, dicas e platina",
       "summary": "Phantom Blade Zero apresenta um universo cheio de conceitos, organizações e fenômenos. Entender alguns desses elementos ajuda a acompanhar a jornada de Soul e a compreender melhor os conflitos que movem o mundo do jogo. Neste guia, reunimos os principais pontos do lore, dicas para aproveitar melhor o combate e a progressão, além de orientações para conquistar a platina sem deixar troféus...",
@@ -267,8 +301,8 @@
           "title": "Phantom Blade Zero – Lore, dicas e platina",
           "published_at": "2026-11-28T19:00:00+00:00",
           "kind": "press",
-          "text": "",
-          "image": ""
+          "text": "Dos mistérios do universo Wuxia aos desafios da platina, reunimos dicas para melhor aproveitar a jornada.",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjsVs8VWpK5t8QTjna9EmX4Lid-3wqdbf5tq3xYeHrlB8p6O6TruK5QWxx81zI7wHMR-46Q4PEyC6oU8uroC87yu6pfO4ES9fL-deCcl6EeJz0B-_6zDYtOHrje-7wGC2S5LQ_tzWKyMWk_mDJQzLZoGGjfgbaALWujF-61OCVsPjRnVoanoEZRu6lm/w1200-h630-p-k-no-nu/phantom-blade-zero-lore-dicas-platina.jpg"
         },
         {
           "name": "Adrenaline",
@@ -351,32 +385,6 @@
           "kind": "press",
           "text": "A new job listing suggests Supermassive Games has another psychological horror adventure in the works. The studio is hiring a design director in Guildford to \"drive the player experience on an unannounced psychological horror adventure\", the listing on GameJobs reads . The game is being \"made in partnership with a major global publisher\", though the listing doesn't say which one. According to the listing, every mechanic, puzzle and encounter in the game will serve \"a tone built on dread, vulnerability and unease\", and \"atmosphere, environment and play carry the story\". The new design director will work with designers on \"traversal, stealth, environmental puzzles and set-piece encounters\", and \"champion wordless communication, so players understand goals, threats and story through space, animation, light and sound alone\". The listing also states that part of the director's remit will be to keep the game \"true to the franchise's established pillars and tone\" - although we don't know what franchise it's referring to - and experience \"on an established franchise or sequel\" is listed as a nice-to-have. Experience with Unreal Engine, 2.5D or side-scrolling design, and \"AI-driven threat and pursuit encounters\" are also on the wish list. As spotted by Insider Gaming , the role will also lead \"a small, growing design team\", building it up \"as the project scales\". Supermassive is no stranger to established series, either. It developed Little Nightmares 3 , picking up Tarsier Studios' series, has released multiple entries in The Dark Pictures Anthology, and followed Until Dawn with VR spin-off Rush of Blood in 2016. Back in August, Supermassive announced it expected to make up to 75 people redundant , and more than 70 staff - including developers, artists, producers, QA and operations staff - appeared to have left the company by the end of that process. This followed prior cuts in July 2025 , when the studio announced it would lay off up to 36 employees.",
           "image": "https://assetsio.gnwcdn.com/directive-8020-header.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
-        }
-      ]
-    },
-    {
-      "story_id": "d02d1afba61f71f8",
-      "title": "Microsoft Flight Simulator Announces a Marketplace Exclusive: The iniBuilds Global Jet",
-      "summary": "The post Microsoft Flight Simulator Announces a Marketplace Exclusive: The iniBuilds Global Jet appeared first on XBOX Wire .",
-      "owners": [
-        "microsoft"
-      ],
-      "primary_owners": [
-        "microsoft"
-      ],
-      "fingerprints": [
-        "624c6de3a0f790b8"
-      ],
-      "sources": [
-        {
-          "name": "Xbox Wire",
-          "owner": "microsoft",
-          "url": "https://news.xbox.com/en-us/2026/11/24/microsoft-flight-simulator-announces-a-marketplace-exclusive-the-inibuilds-global-jet/",
-          "title": "Microsoft Flight Simulator Announces a Marketplace Exclusive: The iniBuilds Global Jet",
-          "published_at": "2026-11-24T19:19:09+00:00",
-          "kind": "primary",
-          "text": "",
-          "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/11/GlobalJet_Screenshot_06-793905da621aeb782e08.jpg"
         }
       ]
     }
