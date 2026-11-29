@@ -1,12 +1,12 @@
 {
- "atualizado": "2026-11-28T23:27-03:00",
+ "atualizado": "2026-11-29T00:27-03:00",
  "chaves": {
   "instagram": {
    "segredo": "INSTAGRAM_TOKEN_PIXELZADA",
    "uso": "publicar os Reels",
    "ok": true,
    "tipo": "login do Instagram",
-   "vence_em_dias": 59.6
+   "vence_em_dias": 59.5
   },
   "meta": {
    "segredo": "META_TOKEN_PIXELZADA",
@@ -21,13 +21,13 @@
   "agendados": 30,
   "meta_por_dia": 17,
   "dias_de_reserva": 1.8,
-  "grade_cheia_ate": "2026-11-29",
+  "grade_cheia_ate": null,
   "sem_revisao": 30
  },
  "reels_hoje": {
   "meta": 17,
-  "publicados": 17,
-  "deviam_ter_saido": 16,
+  "publicados": 0,
+  "deviam_ter_saido": 0,
   "atrasados": []
  },
  "problemas": [
