@@ -19177,7 +19177,7 @@
     "slug": "gta6-corte-thedarkness-5",
     "data": "2026-11-29",
     "horario": "13:00",
-    "status": "agendado",
+    "status": "publicado",
     "estilo": "Dividido (modelo 1)",
     "legenda": "🎮 TheDarkness jogando GTA 6\n📺 twitch.tv/thedarkness\n\n#gta6 #gtavi #thedarkness #pixelzada",
     "tentativas": 0,
@@ -19200,6 +19200,19 @@
       "motivo": "streamer com controle e cenas de jogo com pessoas vestidas",
       "por": "imagem",
       "em": "2026-11-21T17:11:49-03:00"
+    },
+    "publicado": {
+      "em": "2026-11-29T13:02:16-03:00",
+      "media_id": "17982404754150222",
+      "permalink": "https://www.instagram.com/reel/DgVNnomxZ7l/"
+    },
+    "redes": {
+      "tiktok": {
+        "pulado": "rede pausada (buffer.json: pausadas)"
+      },
+      "youtube": {
+        "pulado": "rede pausada (buffer.json: pausadas)"
+      }
     }
   },
   {
