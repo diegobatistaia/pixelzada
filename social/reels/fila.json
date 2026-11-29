@@ -18799,7 +18799,7 @@
     "slug": "gta6-corte-yayahuz",
     "data": "2026-11-28",
     "horario": "21:00",
-    "status": "agendado",
+    "status": "publicado",
     "estilo": "Dividido (modelo 1)",
     "legenda": "🎮 yayahuz jogando GTA 6\n📺 twitch.tv/yayahuz\n\n#gta6 #gtavi #yayahuz #pixelzada",
     "tentativas": 0,
@@ -18822,6 +18822,19 @@
       "motivo": "streamer vestida e gameplay de GTA sem violação",
       "por": "imagem",
       "em": "2026-11-21T20:12:53-03:00"
+    },
+    "publicado": {
+      "em": "2026-11-28T21:01:29-03:00",
+      "media_id": "18000110748043184",
+      "permalink": "https://www.instagram.com/reel/DgTfqejJ9tP/"
+    },
+    "redes": {
+      "tiktok": {
+        "pulado": "rede pausada (buffer.json: pausadas)"
+      },
+      "youtube": {
+        "pulado": "rede pausada (buffer.json: pausadas)"
+      }
     }
   },
   {
