@@ -18883,7 +18883,7 @@
     "slug": "gta6-corte-hiltonerika-2",
     "data": "2026-11-28",
     "horario": "23:00",
-    "status": "agendado",
+    "status": "publicado",
     "estilo": "Dividido (modelo 1)",
     "legenda": "🎮 hiltonerika jogando GTA 6\n📺 twitch.tv/hiltonerika\n\n#gta6 #gtavi #hiltonerika #pixelzada",
     "tentativas": 0,
@@ -18906,6 +18906,19 @@
       "motivo": "os quadros mostram apenas cenas de gameplay com carros em um ambiente urbano",
       "por": "imagem",
       "em": "2026-11-21T19:11:45-03:00"
+    },
+    "publicado": {
+      "em": "2026-11-28T23:01:35-03:00",
+      "media_id": "18117752351154180",
+      "permalink": "https://www.instagram.com/reel/DgTtaTLpsQV/"
+    },
+    "redes": {
+      "tiktok": {
+        "pulado": "rede pausada (buffer.json: pausadas)"
+      },
+      "youtube": {
+        "pulado": "rede pausada (buffer.json: pausadas)"
+      }
     }
   },
   {
