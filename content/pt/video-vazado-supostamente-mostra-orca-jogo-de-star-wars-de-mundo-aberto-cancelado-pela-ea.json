@@ -18,7 +18,10 @@
     "query": "Star Wars Orca EA leaked footage",
     "alt": "Captura do vídeo vazado que supostamente mostra o jogo cancelado Star Wars Orca",
     "url": "https://cdn.mos.cms.futurecdn.net/f9SFoKfPoDBbhCkwzYuZWm-1920-80.jpg",
-    "credit": "Imagem: PC Gamer"
+    "credit": "Imagem: PC Gamer",
+    "path": "/assets/img/video-vazado-supostamente-mostra-orca-jo-9e718f7b.jpg",
+    "source_url": "",
+    "foco": "53% 45%"
   },
   "sources": [
     {
@@ -34,7 +37,7 @@
       "title": "Leaked footage reportedly shows Orca, EA's cancelled open-world Star Wars game"
     }
   ],
-  "status": "draft",
+  "status": "published",
   "body": [
     {
       "type": "p",
@@ -116,5 +119,7 @@
       "text": "Se a EA ou algum ex-integrante dos estúdios envolvidos comentar o assunto, a matéria será atualizada.",
       "items": []
     }
-  ]
+  ],
+  "published_at": "2026-11-29T16:47:47+00:00",
+  "updated_at": "2026-11-29T16:47:47+00:00"
 }
