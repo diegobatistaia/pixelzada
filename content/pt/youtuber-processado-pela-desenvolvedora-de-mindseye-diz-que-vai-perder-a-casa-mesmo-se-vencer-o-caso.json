@@ -18,7 +18,10 @@
     "query": "MindsEye Build a Rocket Boy",
     "alt": "Arte de capa de MindsEye, com dois personagens armados de costas um para o outro e drones ao redor",
     "url": "https://assetsio.gnwcdn.com/MindsEye-cover-art-showing-two-male-characters-with-their-backs-to-each-other-holding-guns-as-drones-fly-around-them.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-    "credit": "Imagem: Eurogamer"
+    "credit": "Imagem: Eurogamer",
+    "path": "/assets/img/youtuber-processado-pela-desenvolvedora--006624c2.jpg",
+    "source_url": "",
+    "foco": "45% 22%"
   },
   "sources": [
     {
@@ -34,7 +37,7 @@
       "title": "YouTuber sued by MindsEye developer Build a Rocket Boy says he'll likely lose his home even if he wins"
     }
   ],
-  "status": "draft",
+  "status": "published",
   "body": [
     {
       "type": "p",
@@ -116,5 +119,7 @@
       "text": "Insider Gaming e Eurogamer informam que a BARB e a Ritual Network foram procuradas e não responderam antes da publicação das reportagens originais. O Insider Gaming diz que atualizará o texto se houver resposta. Por enquanto, as acusações da empresa não foram provadas em tribunal e a decisão sobre o material copiado só é esperada para janeiro. A Pixelzada acompanha o caso e atualiza se houver novidades.",
       "items": []
     }
-  ]
+  ],
+  "published_at": "2026-11-29T14:48:12+00:00",
+  "updated_at": "2026-11-29T14:48:12+00:00"
 }
