@@ -18,7 +18,9 @@
     "query": "Red Dead Redemption 2 Steam",
     "alt": "Imagem de divulgação de Red Dead Redemption 2",
     "url": "https://assets-prd.ignimgs.com/2021/07/05/rdr21280-1540446855527-1625498596567.jpg?width=1280&format=jpg&auto=webp&quality=80",
-    "credit": "Imagem: IGN"
+    "credit": "Imagem: IGN",
+    "path": "/assets/img/red-dead-redemption-2-bate-recorde-de-jo-9b3c9e68.jpg",
+    "source_url": ""
   },
   "sources": [
     {
@@ -34,7 +36,7 @@
       "title": "GTA 6 FOMO has given Red Dead Redemption 2 its highest Steam concurrent player count ever"
     }
   ],
-  "status": "draft",
+  "status": "published",
   "body": [
     {
       "type": "p",
@@ -111,5 +113,7 @@
       "text": "A Pixelzada atualiza a matéria se a Rockstar confirmar a versão para PC de GTA 6.",
       "items": []
     }
-  ]
+  ],
+  "published_at": "2026-11-29T22:48:37+00:00",
+  "updated_at": "2026-11-29T22:48:37+00:00"
 }
