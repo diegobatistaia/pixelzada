@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-29T14:39:19+00:00",
+  "generated_at": "2026-11-29T16:38:48+00:00",
   "posts_per_language_today": 2,
   "daily_cap_per_language": 10,
-  "already_written_today": 0,
+  "already_written_today": 1,
   "min_independent_sources": 2,
   "official_announcement_alone": true,
   "languages": [
@@ -42,17 +42,101 @@
   ],
   "stories": [
     {
-      "story_id": "3abeb89e92d98917",
-      "title": "11 Gifts To Buy For The GTA 6 Fan In Your Life",
-      "summary": "From cool controllers to other games to movies about crime and Miami, we've got you covered with a bunch of options to make that GTA fan happy this holiday season",
+      "story_id": "a375ad5c685f85d7",
+      "title": "Marvel's Iron Man might be planning to rear its head at The Game Awards, if EA Motive's updated website is any indication",
+      "summary": "EA Motive's Iron Man game has been quietly cooking away for a few years now, but don't worry. The wait to finally, officially see the superhero romp in action might be over soon, at least if the developer's updated website - two weeks before The Game Awards, no less - is any indication. Read more",
+      "owners": [
+        "adrenaline",
+        "meups",
+        "ziff-davis"
+      ],
+      "primary_owners": [],
+      "fingerprints": [
+        "4efffa2eb80042ff",
+        "93a36aaa03599414",
+        "f07dc8e9fa14cb90"
+      ],
+      "sources": [
+        {
+          "name": "Eurogamer",
+          "owner": "ziff-davis",
+          "url": "https://www.eurogamer.net/iron-man-game-awards-ea-motive",
+          "title": "Marvel's Iron Man might be planning to rear its head at The Game Awards, if EA Motive's updated website is any indication",
+          "published_at": "2026-11-27T20:27:30+00:00",
+          "kind": "press",
+          "text": "EA Motive's Iron Man game has been quietly cooking away for a few years now, but don't worry. The wait to finally, officially see the superhero romp in action might be over soon, at least if the developer's updated website - two weeks before The Game Awards, no less - is any indication. Redditors today noticed that EA Motive's official website got a little makeover recently. It's not clear when exactly the tweaks were pushed through, but the Wayback Machine makes clear that it's definitely been updated. A new website look is by no means confirmation of an imminent announcement, of course, but there are a few other bits of evidence that certainly point in that direction. For one, The Game Awards 2026 will air on Disney Plus for the very first time, alongside all the other platforms you're used to. \"As the evening unfolds, viewers can expect major announcements and surprises from some of Disney's most anticipated titles in gaming,\" the film studio said earlier this month. Kingdom Hearts 4 , Marvel 1943: Rise of Hydra and more are definitely possible, too. Turmoil at Marvel's Blade developer Arkane Lyon makes that one a tricker guess, however. Second is the fact that The Game Awards air on 10th December - eight days before the global opening of Avengers: Doomsday, a film that's shaping up to become the biggest cinematic event since the last time Marvel chucked all of its toys into the same sandbox and bashed them together. Giving one of the company's most popular superheroes the spotlight around the same time seems like a good idea. This isn't the first time EA's Iron Man has popped up in recent times, either. What appeared to be an unfinished trailer for Motive's Iron Man leaked onto the internet this summer, and showed off blisteringly fast flying and lots of destructive gadgets. It looked further along than I expected, at least, so I wouldn't be surprised to see the billionaire playboy philanthropist rear his head again in two weeks time.",
+          "image": "https://assetsio.gnwcdn.com/ea-motive-new-title-teaser-16x9.jpg.adapt.1456w.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+        },
+        {
+          "name": "Adrenaline",
+          "owner": "adrenaline",
+          "url": "https://www.adrenaline.com.br/games/ea-pode-finalmente-mostrar-marvels-iron-man-no-the-game-awards-2026/",
+          "title": "EA pode finalmente mostrar Marvel’s Iron Man no The Game Awards 2026",
+          "published_at": "2026-11-28T12:53:35+00:00",
+          "kind": "press",
+          "text": "Confira as principais ofertas de hardware, componentes e outros eletrônicos que encontramos pela internet. Placa de vídeo, placa-mãe, memória RAM e tudo que você precisa para montar o seu PC. Ao participar do nosso grupo, você recebe promoções diariamente e tem acesso antecipado a cupons de desconto.",
+          "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/11/marvel-iron-man-ea-motive-revelacao-rumor.jpg"
+        },
+        {
+          "name": "MeuPlayStation",
+          "owner": "meups",
+          "url": "https://meups.com.br/noticias/marvels-iron-man-pode-aparecer-no-the-game-awards/",
+          "title": "Marvel’s Iron Man pode aparecer no The Game Awards após site da Motive ser atualizado",
+          "published_at": "2026-11-28T13:56:36+00:00",
+          "kind": "press",
+          "text": "",
+          "image": "https://meups.com.br/wp-content/uploads/2023/02/homem-de-ferro-1.jpg"
+        }
+      ]
+    },
+    {
+      "story_id": "2239bd99d4160f51",
+      "title": "Como jogar Grand Theft Auto VI pela nuvem e com Remote Play",
+      "summary": "The post Como jogar Grand Theft Auto VI pela nuvem e com Remote Play appeared first on Xbox Wire em Português .",
+      "owners": [
+        "microsoft",
+        "vgc"
+      ],
+      "primary_owners": [
+        "microsoft"
+      ],
+      "fingerprints": [
+        "95fcf5c6642f3c27",
+        "67da76c45c944b72"
+      ],
+      "sources": [
+        {
+          "name": "Xbox Wire BR",
+          "owner": "microsoft",
+          "url": "https://news.xbox.com/pt-br/2026/11/24/como-jogar-grand-theft-auto-vi-pela-nuvem-e-com-remote-play/",
+          "title": "Como jogar Grand Theft Auto VI pela nuvem e com Remote Play",
+          "published_at": "2026-11-24T18:00:21+00:00",
+          "kind": "primary",
+          "text": "Grand Theft Auto VI é compatível com o XBOX Cloud Gaming , então você pode jogar mesmo sem um console da geração atual. Com o XBOX Cloud Gaming, você pode jogar por streaming, direto da nuvem, no seu XBOX One ou no XBOX Series X|S, se quiser economizar espaço de armazenamento. Alguns planos do Game Pass incluem até 15 horas de jogo por mês na nuvem. Se precisar, você pode comprar horas adicionais para aproveitar um dos maiores jogos do ano no console que já tem. Ao jogar pela nuvem com o XBOX Cloud Gaming, o jogo usa as configurações gráficas do Xbox Series S. Você também pode usar o Remote Play para jogar Grand Theft Auto VI onde preferir. Com esse recurso, você transmite o jogo diretamente do seu console XBOX Series X|S para dispositivos que já tem, como celular, notebook, PC ou até um PC portátil para jogos, como o XBOX ROG Ally. Veja como configurar esses recursos. Para usá-los, você precisa de uma cópia de Grand Theft Auto VI comprada na Xbox Store : Para começar a jogar Grand Theft Auto VI pela nuvem, use um dos controles conectados ao seu console e siga estes passos: Sempre que possível, conecte o console à internet com um cabo Ethernet para obter a melhor qualidade de jogo. Mesmo em redes Wi-Fi de alta velocidade, a qualidade do áudio e do vídeo pode cair de vez em quando. Com o Remote Play, você pode transmitir o jogo do seu XBOX Series X|S para dispositivos que já tem, como celulares, tablets, PCs e PCs portáteis para jogos. Veja como ativar o recurso: Depois de ativar os recursos remotos no console, escolha em qual dispositivo quer jogar: Seja para economizar espaço jogando pela nuvem ou para retomar a partida de onde parou no seu PC portátil, o XBOX Cloud Gaming e o Remote Play oferecem mais opções de jogar Grand Theft Auto VI nos dispositivos que você já tem. Para saber mais, consulte a página do XBOX Cloud Gaming e a de Grand Theft Auto VI na Xbox Store.",
+          "image": "https://xboxwire.thesourcemediaassets.com/sites/8/2026/06/GTA-6-Official_Cover_Art_landscape-f8937c82799071fb1064.jpg"
+        },
+        {
+          "name": "Video Games Chronicle",
+          "owner": "vgc",
+          "url": "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
+          "title": "Grand Theft Auto 6 complete walkthrough hub",
+          "published_at": "2026-11-27T20:00:06+00:00",
+          "kind": "press",
+          "text": "Everything you need to know to complete GTA 6 Grand Theft Auto 6 is finally here, and it’s easily one of the largest video games ever created. Making your way through the State of Leonida can be a daunting prospect, and there may be parts of the game that confuse you, need more explanation, or may just benefit from a nudge in the right direction. With that in mind, we’ve put together this evolving guide to Grand Theft Auto 6 , to help you navigate your way through this enormous game. This guide is being updated regularly, so be sure to bookmark this page and keep checking back for new and updated guides as you make your way through Grand Theft Auto 6. If you’re just starting out and playing the game for the first time, you may have some questions about what lies ahead, so you can prepare accordingly. The following guides will give you the basic information you need to know at the start of your GTA 6 journey. Here youâll find our mission-by-mission walkthrough of GTA 6. Weâll be updating this as players get the chance to play through the game over the next week and beyond. All of our mission walkthrough guides for GTA 6 are spoiler-free. In our GTA 6 complete walkthroughs, weâll highlight the choices you can make in certain missions, collectibles that pop up during the main story, and more. In this section of our complete GTA 6 guides hub, youâll find rundowns of all the side missions in GTA 6. GTA 6 breaks side missions into the more traditional side missions that you start by reaching a letter on the map, and the smaller incidents that can pop up as you roam around Leonida. Weâll keep everything here so itâs easier to look through. In this section of our guide, weâll list every collectible in GTA 6. There are literally hundreds of collectible cards, magazines, art pieces, and much more scattered across the game, so this section will be updated organically as we pick them off the map.",
+          "image": "https://www.videogameschronicle.com/files/2026/10/grand-theft-auto-gta-6.jpg"
+        }
+      ]
+    },
+    {
+      "story_id": "1ebec0685c6422a9",
+      "title": "GTA 6 Lucia actor \"dedicated almost a decade\" to bringing Rockstar's new protagonist to life",
+      "summary": "\"I am beyond grateful\"",
       "owners": [
         "future-plc",
-        "keleops",
         "vgc"
       ],
       "primary_owners": [],
       "fingerprints": [
-        "575f43a47e97bb97",
         "24bad313bb781817",
         "5d8b86348ae74a31",
         "b5c4e3800c77ca8a",
@@ -61,16 +145,6 @@
         "adeaf18f5e2a37d0"
       ],
       "sources": [
-        {
-          "name": "Kotaku",
-          "owner": "keleops",
-          "url": "https://kotaku.com/11-gifts-to-buy-for-the-gta-6-fan-in-your-life-2001000423",
-          "title": "11 Gifts To Buy For The GTA 6 Fan In Your Life",
-          "published_at": "2026-11-27T15:00:29+00:00",
-          "kind": "press",
-          "text": "As we approach the holiday season, we also approach the time when we all need to start buying gifts for people we know. Sometimes this can be annoying, but this year, if you have someone in your life who’s playing a ton of Grand Theft Auto 6 (and considering how many copies it’s sold, there’s a good chance you do!), there are some really easy gifts you can get them that will make them almost as happy as hanging out with Jason and Lucia. Here are 11 gift ideas for the GTA 6 fan in your life. Just remember to figure out which console they’re playing on so you don’t get the wrong version of some of these gifts. Assuming the GTA 6 fan in your life is playing on PS5 which, statistically speaking, is very likely, this is a fantastic option for them. Any version of this controller looks great and will let them explore Vice City in style. Xbox doesn’t have an official GTA 6 controller, but you can find a really nice pink controller on sites like Amazon and Walmart. Just make sure you’re buying an officially branded Xbox controller and not some cheap knock-off that won’t feel good to use and will likely break after a few weeks. I’ve heard good things about this PowerA Vice City-inspired controller , but it uses a dongle or wire to connect, so keep that in mind. Rockstar sells a variety of Grand Theft Auto 6 merch, like shirts and hats, on its official online store. If you aren’t sure what to get, I’ve got some of this stuff already, and I can easily recommend the tote bags. They’re well made, look cool, and are big enough to actually be useful while out and about. The shirts are also well made, but sizing runs small, so keep that in mind. Grand Theft Auto 6 has some incredible music in it, and many of the game’s tracks were created just for GTA 6, includingÂ the banger opening song “ Starting From Zero .” Any GTA 6 fan is going to be listening to these songs on repeat for some time, so why not buy them a nice version of the album? Sure, you can listen to it digitally, but for the real GTA 6 fans out there, owning a physical copy of the album will be a treat. And if they’re into vinyl, you can buy them this awesome-looking version of the GTA 6 album. Speaking of physical copies of the game, perhaps buy them a boxed copy of GTA 6 . It’s true, it doesn’t come with a disc, but if they bought the game digitally, they don’t have a physical object to hold onto. They also don’t have a cool paper map, either. And if you want, you can just take the code from inside; they don’t need it, so you can keep it for yourself if you’ve yet to buy GTA 6.Â They might already have the game, but they might not have purchased the $100 version of GTA 6 . So figure that out, and if they haven’t, buy them a $20 PSN or Xbox card so they can upgrade to the Ultimate Edition and check out all the extra cosmetic goodies available in-game. Admittedly, this isn’t the best way to play the original Vice City. But it is a very easy way to play the original Vice City . And the GTA 6 fans in your life might be craving a trip to the original Vice City right now. With the Definitive Edition, which includes GTA 3, Vice City, and San Andreas , they can easily play the older games on the console and TV that they play GTA 6 on already. So while these remakes weren’t perfect, they’re convenient and can be bought physically, so you can wrap them up and pop them under the tree. After playing a lot of Grand Theft Auto 6 , I wanted to re-watch some classic crime movies. And at the top of my list were two all-timers set in Miami: Scarface and 2006’s Miami Vice.Â These can be found on Blu-ray pretty easily. If the GTA 6 fan in your life owns a PS5 or Xbox Series X console with a disc drive, you can buy them the 4K UHD version of Scarface. And next month, Miami Vice finally gets a director’s cut 4KUHD release. Perfect timing. Yeah, sure, it’s not a GTA game, but Watch Dogs 2 is the closest Ubisoft ever got to matching the level of detail and fun found in actual Grand Theft Auto games. Plus, the game’s storyline about tech companies going too far and hackers fighting themselves and each other feels more relevant in 2026 than ever before. If the GTA fan in your life loved the grounded storytelling and realistic characters of GTA 6 , then I’d recommend buying them Mafia: The Old Country on their platform of choice as a gift. Mafia: The Old Country is a shorter game than GTA 6 , but it offers up some truly impressive visuals and a solid story about the old mafia in Italy and how dangerous, but alluring, it could be to those wanting a better life. Hey, I own a few of these, and I love them so much. And after playing GTA 6 , I’ve been busting them out of my closet when going to the store. So why not support your GTA 6 fan’s desire to live in Vice City and buy them a nice Hawaiian shirt? You can even find places selling knock-offs of Tommy Vercetti’s iconic blue Hawaiian shirt if you look around. This is a gift that only works if they own a PS2 or a PS3 that can play PS2 games. But if they do, then maybe pick them up a copy of Vice City Stories on PS2. This is a somewhat rare GTA in 2026, as Rockstar never ported it to any other platforms after it launched on PSP, so outside of emulation and some in-development fan PC ports, the only way to play VCS is on a PS2. The game is also a bit hard to find these days, so just owning a copy of it is pretty cool. A lot of GTA fans have never played this game and might have forgotten about it at this point. This will get you plenty of cool points on Christmas. Donât miss the latest reviews, news and tips. Sign up for our free newsletter. In a now-deleted post on X, GitHub's post referenced GTA 6 and then brazenly celebrated the AnyPS5 emulator 'passing 58K stars' on the platform The GTA 6 studio will not formally recognize union members The mature storytelling is at odds with dumb product names like Zombix How to win friends and influence your Thanksgiving gaming discussion A certain someone from the franchise's pa",
-          "image": "https://kotaku.com/app/uploads/2026/11/GtA-xmas.jpg"
-        },
         {
           "name": "GamesRadar",
           "owner": "future-plc",
@@ -134,176 +208,6 @@
       ]
     },
     {
-      "story_id": "a375ad5c685f85d7",
-      "title": "Marvel's Iron Man might be planning to rear its head at The Game Awards, if EA Motive's updated website is any indication",
-      "summary": "EA Motive's Iron Man game has been quietly cooking away for a few years now, but don't worry. The wait to finally, officially see the superhero romp in action might be over soon, at least if the developer's updated website - two weeks before The Game Awards, no less - is any indication. Read more",
-      "owners": [
-        "adrenaline",
-        "meups",
-        "ziff-davis"
-      ],
-      "primary_owners": [],
-      "fingerprints": [
-        "4efffa2eb80042ff",
-        "93a36aaa03599414",
-        "f07dc8e9fa14cb90"
-      ],
-      "sources": [
-        {
-          "name": "Eurogamer",
-          "owner": "ziff-davis",
-          "url": "https://www.eurogamer.net/iron-man-game-awards-ea-motive",
-          "title": "Marvel's Iron Man might be planning to rear its head at The Game Awards, if EA Motive's updated website is any indication",
-          "published_at": "2026-11-27T20:27:30+00:00",
-          "kind": "press",
-          "text": "EA Motive's Iron Man game has been quietly cooking away for a few years now, but don't worry. The wait to finally, officially see the superhero romp in action might be over soon, at least if the developer's updated website - two weeks before The Game Awards, no less - is any indication. Redditors today noticed that EA Motive's official website got a little makeover recently. It's not clear when exactly the tweaks were pushed through, but the Wayback Machine makes clear that it's definitely been updated. A new website look is by no means confirmation of an imminent announcement, of course, but there are a few other bits of evidence that certainly point in that direction. For one, The Game Awards 2026 will air on Disney Plus for the very first time, alongside all the other platforms you're used to. \"As the evening unfolds, viewers can expect major announcements and surprises from some of Disney's most anticipated titles in gaming,\" the film studio said earlier this month. Kingdom Hearts 4 , Marvel 1943: Rise of Hydra and more are definitely possible, too. Turmoil at Marvel's Blade developer Arkane Lyon makes that one a tricker guess, however. Second is the fact that The Game Awards air on 10th December - eight days before the global opening of Avengers: Doomsday, a film that's shaping up to become the biggest cinematic event since the last time Marvel chucked all of its toys into the same sandbox and bashed them together. Giving one of the company's most popular superheroes the spotlight around the same time seems like a good idea. This isn't the first time EA's Iron Man has popped up in recent times, either. What appeared to be an unfinished trailer for Motive's Iron Man leaked onto the internet this summer, and showed off blisteringly fast flying and lots of destructive gadgets. It looked further along than I expected, at least, so I wouldn't be surprised to see the billionaire playboy philanthropist rear his head again in two weeks time.",
-          "image": "https://assetsio.gnwcdn.com/ea-motive-new-title-teaser-16x9.jpg.adapt.1456w.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
-        },
-        {
-          "name": "Adrenaline",
-          "owner": "adrenaline",
-          "url": "https://www.adrenaline.com.br/games/ea-pode-finalmente-mostrar-marvels-iron-man-no-the-game-awards-2026/",
-          "title": "EA pode finalmente mostrar Marvel’s Iron Man no The Game Awards 2026",
-          "published_at": "2026-11-28T12:53:35+00:00",
-          "kind": "press",
-          "text": "Confira as principais ofertas de hardware, componentes e outros eletrônicos que encontramos pela internet. Placa de vídeo, placa-mãe, memória RAM e tudo que você precisa para montar o seu PC. Ao participar do nosso grupo, você recebe promoções diariamente e tem acesso antecipado a cupons de desconto.",
-          "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/11/marvel-iron-man-ea-motive-revelacao-rumor.jpg"
-        },
-        {
-          "name": "MeuPlayStation",
-          "owner": "meups",
-          "url": "https://meups.com.br/noticias/marvels-iron-man-pode-aparecer-no-the-game-awards/",
-          "title": "Marvel’s Iron Man pode aparecer no The Game Awards após site da Motive ser atualizado",
-          "published_at": "2026-11-28T13:56:36+00:00",
-          "kind": "press",
-          "text": "",
-          "image": "https://meups.com.br/wp-content/uploads/2023/02/homem-de-ferro-1.jpg"
-        }
-      ]
-    },
-    {
-      "story_id": "6eac38b471cfc4c7",
-      "title": "Raylo's Black Friday Deals Mean You Can Get A PS5 With GTA 6 & Other Consoles Right Away at Under £20 a Month",
-      "summary": "Check out Raylo's Black Friday gaming subscriptions, including PS5 and Xbox GTA 6 bundles, Nintendo Switch 2, gaming TVs, and more for a complete setup with £0 upfront.",
-      "owners": [
-        "future-plc",
-        "vox-media",
-        "ziff-davis"
-      ],
-      "primary_owners": [],
-      "fingerprints": [
-        "8d603518bfdf27d8",
-        "0a61ff4c08de4478",
-        "448de86e4b9b26ed"
-      ],
-      "sources": [
-        {
-          "name": "IGN",
-          "owner": "ziff-davis",
-          "url": "https://www.ign.com/articles/raylos-black-friday-gaming-console-deals",
-          "title": "Raylo's Black Friday Deals Mean You Can Get A PS5 With GTA 6 & Other Consoles Right Away at Under £20 a Month",
-          "published_at": "2026-11-28T10:31:06+00:00",
-          "kind": "press",
-          "text": "With the various Black Friday console deals still requiring you to part with over £400 in one go, Raylo (an affiliate partner with IGN) is offering a rather different way to finally jump into GTA 6 — with both PlayStation and Xbox consoles bundled with the game available via a subscription for less than £20 a month. Amongst the highlights of Raylo’s Black Friday offers , you can currently subscribe to a brand-new 825GB PS5 Digital Edition with Grand Theft Auto VI from £19.49 a month at Raylo , whilst an Xbox Series S with Rockstar's latest blockbuster will set you back as little as £18.79 a month. The best part of all about these Raylo subscriptions is that there’s £0 to pay upfront, with next-day delivery included, meaning you can explore Grand Theft Auto 6’s Leonida, or try any other current-gen games you’ve been aiming to try, before the Black Friday/Cyber Monday season is even over. For anyone more interested in catching up on Nintendo's biggest releases of 2026 — like The Legend of Zelda: Ocarina of Time or Fire Emblem: Fortune’s Weave — Raylo’s Nintendo Switch 2 has the lowest starting monthly price of the bunch, from £10.99 a month for a refurbished model. There are some decent options for revamping the rest of your gaming setup, too, including LG's 2026 OLED TVs and HP's HyperX OMEN gaming laptops. Unlike buying a console outright, subscribing through Raylo gives you access to your chosen hardware for either 12, 24, or 36 months, or on a monthly rolling basis, with both brand-new and refurbished devices available across its range. Once your chosen term is up, you can either carry on subscribing, return your console, or upgrade to another device — especially handy if you're already eyeing up what the next generation of gaming hardware might bring, but aren’t keen on the bigger investment to buy one outright if you’re not 100% sure. Mind you, since you won't own the console at the end of your subscription, it's very important worth checking the overall cost across your preferred term before signing up. That said, if your top priority is to play GTA 6 and you aren’t bothered about playing other games once you’ve beaten the campaign, this is the cheapest way to get on board. Ben Williams – IGN freelance contributor with over 10 years of experience covering gaming, tech, film, TV, and anime. Follow him on Twitter/X @BenLevelTen .",
-          "image": "https://assets-prd.ignimgs.com/2026/11/27/raylos-black-friday-gaming-console-deals-cover-1795801485536.jpg?width=1280&format=jpg&auto=webp&quality=80"
-        },
-        {
-          "name": "GamesRadar",
-          "owner": "future-plc",
-          "url": "https://www.gamesradar.com/hardware/tech/amazon-black-friday-gift-card-deals-basically-give-you-free-money-on-games-movies-food-and-more/",
-          "title": "These Black Friday gift card deals get you free money",
-          "published_at": "2026-11-27T16:14:00+00:00",
-          "kind": "press",
-          "text": "Traditionally, Black Friday deals have been focused on spending money, but a special subcategory of deals actually lets you buy money. That's because over at Amazon, quite a few gift cards are reduced, letting you spend less money on a card than their financial value actually is. There are plenty of gift card deals at Amazon , and that includes a few reductions which will be particularly interesting for gamers. The actual selection of gaming gift card deals is limited (to, uh, one), but there are also movie theater chains and fast food outlets which have their gift cards reduced too. So we'll hopefully be able to find you something useful to you, or that you'd happily give to someone. The 15% reduced from the cost of this Domino's gift card only applies to the $50 option, but that's all you'll need for a family meal or indulgent movie night. This discount only applies to $50 gift cards and, strangely, only certain designs. Oh well; the look of the gift card doesn't matter if you're getting more for your money. This Cinemark gift card doesn't just let you buy theater tickets for less, but it also applies to the chain's cafes and restaurants too. A 20% discount in the price of a gift card to Regal theaters means you can visit the major theater group for a lower price, and you're going to get plenty of snacks for the reduced price. Know a Roblox fan? This gift card is 15% reduced, saving a bit of money to spend on Robux. The card also lets them get some extra perks across the game when it's redeemed. This Taco Bell eGift card deal is a bit different: you need to redeem it when ordering from the app, not in person. The 15% discount only applies to the $50 card, not any of the other ones offered. For an alternative fast-food chain which has discounted gift cards, Panera Bread's $50 physical gift card is 20% off. However the $25 or $75 alternatives aren't reduced at all. On the surface, a reduction in a gift card seems like a nice little way to save money on a gift, or a workaround to get a cheaper meal or theater ticket. But they're a little better than you'd first think. Usually, when a retailer or outlet is offering promotions, it'll let you pick a certain one. You generally can't double promotions in most shops, so you have to pick whichever is best for your purchase. However if you're paying for said purchase with a reduced gift card, that often doesn't count as a promotion. In short, if Domino's is running several deals on pizzas, you'd usually only need to pick one; if you're using a gift card you bought for less, this effectively acts as a second deal. This is generally the case, but not always, and you can be sure by checking the small print in the Amazon listing before you buy it. Just check before you buy the card: some of these are physical ones, which can only be used in the brand's branches, and others are online ones that can only be redeemed in certain places. Make sure you're buying a gift card that you, or your recipient, can actually use. And before you start planning an elaborate system: you can't use a gift card to buy a gift card. That'd be an amazing hack that'd save you literally infinite money if done enough times, but the shops are way ahead of you and prohibit that. We've found all of the Black Friday retro deals you might want to spend money on, and you can also find Black Friday toy deals to tempt you. Hardware nerds unite, sign up to our free tech newsletter for a weekly digest of the hottest new tech, the latest gadgets on the test bench, and much more from the team at GamesRadar+. Tom Bedford is a contributor who's been writing about tech, gaming and entertainment for over 7 years. He was on the team at TechRadar and WhattoWatch, two of GamesRadar's sister brands, before becoming a freelance writer in late 2025. You must confirm your public display name before commenting Please logout and then login again, you will then be prompted to enter your display name.",
-          "image": "https://cdn.mos.cms.futurecdn.net/PhtgbMKzHq2kH5CJuMwbDY-2560-80.jpg"
-        },
-        {
-          "name": "The Verge Games",
-          "owner": "vox-media",
-          "url": "https://www.theverge.com/gadgets/1042951/best-black-friday-gaming-deals-ps5-nintendo-2026-sale",
-          "title": "The 25 best gaming deals we’ve found so far for Black Friday",
-          "published_at": "2026-11-27T21:50:00+00:00",
-          "kind": "press",
-          "text": "You won’t find deals on most consoles or GTA VI , but we’ve highlighted some Black Friday gems you ought to see. You won’t find deals on most consoles or GTA VI , but we’ve highlighted some Black Friday gems you ought to see. If you buy something from a link, The Verge may earn a commission. See our ethics statement. While deals on consoles and key PC components are in short supply during Black Friday (or simply not good enough to warrant covering), there are numerous fantastic discounts on video games, accessories, and monitors to make up for it. We thought it’d be useful to display all of the deals we think are worth your attention on one page instead of sprinkled here and there in our coverage. Below, you’ll find the very best discounts we’ve found for PlayStation, Xbox, Nintendo Switch 2, and PC players to shop. You can filter the table below to display exactly the type of products you’re looking for. Both the white and midnight black versions of the DualSense Edge are discounted. Refurbished versions (with the same warranty as new controllers) are another $25 off. The Nintendo Switch 2 features a 7.9-inch LCD display, magnetically attached Joy-Con 2 controllers, backward compatibility with most original Switch games, and exclusive titles like Donkey Kong Bananza and The Legend of Zelda: Ocarina of Time. Read our review . The P9 is great if you need more storage for your Nintendo Switch 2. The microSD Express card offers sequential read speeds of up to 800MB/s, but only gadgets with a microSD Express card slot can take full advantage of the highest speeds. That includes certain cameras, tablets, and drones with a microSD USH-I slot. Donkey Kong Bananza is one of the Switch 2’s first exclusive must-have titles. Its destructible environment allows you to smash your way through each of its 17 levels, and the paths you make will remain intact unless you specifically choose to reset the world. Your companion Pauline’s singing allows you to transform into animals that have abilities that allow you to reach previously inaccessible parts of levels. Read our review . The Pro 3 features swappable ABXY face buttons and joystick caps, providing players with a highly customizable experience. It also features new L4 and R4 macro buttons between the triggers and its USB-C charging port, along with more durable and power-efficient TMR joysticks. Nintendo’s latest Switch 2 exclusive is the best way to relive what is arguably the best Zelda game of all time. The revamped visuals look gorgeous, and while the game’s improved controls might annoy some purists who still cling to the heyday of ’98, we reckon most folks won’t bat an eye. Elden Ring: Tarnished Edition includes both the base game and the Shadow of the Erdtree expansion, along with new customization options. The Fractal Scape gaming headset has a sleek, refined design, with a 2.4GHz low-latency connection and excellent sound for gaming or music. The Meta Quest 3S is a battery-powered standalone VR headset that has the same chipset as the pricier Quest 3, but with the same lenses and screen resolution as the Quest 2. In addition to being able to play many games from the Meta Store, it can also be connected to a gaming PC to play VR games like Half-Life Alyx. Read our review . The Nex Playground is a motion-controlled console that connects to your TV and uses a built-in camera and AI to track your movements as you play. Designed for ages five and up, it comes with games like Fruit Ninja and Whac-A-Mole . You can download more games, including titles featuring popular characters like Elmo, with a paid Play Pass subscription. The World of Warcraft Celebration Pass cuts the price of a 12-month subscription during Black Friday, offering access to modern WoW , WoW: Forever , and WoW: Classic at a discounted rate. The Witcher 3 lets you explore the war-torn Northern Kingdoms as Geralt of Rivia while preparing to face the mysterious Wild Hunt. The recent remaster adds improved visuals, smoother combat, and better movement, cementing the game’s status as one of the best RPGs of all time. Clicking the Superstrike feels like using a regular gaming mouse, which is impressive considering there are no mechanical switches inside. Instead, it uses haptics to emulate the effect (to great effect). One of the most affordable Tandem RGB Stripe OLEDs is even cheaper during Black Friday. The AW3226Q monitor has a 165Hz refresh rate, G-Sync compatibility, better-looking text rendering than most other OLED monitors, and unbeatable contrast. Make this the year that the gamer in your life has an OLED TV to play their console games on. Despite being affordable, the B6E doesn’t skimp on features. A gift for the gamer who already has all the gear they need (and who loves to read about gaming when they’re not gaming). The site focuses on well-researched deep dives and oral histories on classic video games. The 1440p 240Hz refresh rate screen is sleek, but pretty basic for the price. It stands out, though, thanks to its DualSense-charging cradle that extends from its bottom. This is the first discount. If you’re seeking out a prettier DualSense, the Chroma controllers are just a few bucks more than the standard color schemes. No game has delivered more thrills per minute (TPM) this year than Star Wars Galactic Racer . Podracing is back and better than ever with this game’s stellar sense of speed, and it has a surprisingly memorable cast of characters. Everyone knows gift cards aren’t the best gift, but with such steep discounts happening on Nintendo eShop credit, you can save a lot on a Switch 2, or games and accessories, if you’re alright with jumping through a couple extra hoops. Halo: Campaign Evolved lets you revisit the original Halo: Combat Evolved campaign with better graphics, updated controls, and improved sound. The well-crafted remake also adds three new missions starring Master Chief and Sgt. Johnson that take place before the main campaign. Read our review . USB",
-          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/World-of-Warcraft-Shaman-keyart.png?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
-        }
-      ]
-    },
-    {
-      "story_id": "2239bd99d4160f51",
-      "title": "Como jogar Grand Theft Auto VI pela nuvem e com Remote Play",
-      "summary": "The post Como jogar Grand Theft Auto VI pela nuvem e com Remote Play appeared first on Xbox Wire em Português .",
-      "owners": [
-        "microsoft",
-        "vgc"
-      ],
-      "primary_owners": [
-        "microsoft"
-      ],
-      "fingerprints": [
-        "95fcf5c6642f3c27",
-        "67da76c45c944b72"
-      ],
-      "sources": [
-        {
-          "name": "Xbox Wire BR",
-          "owner": "microsoft",
-          "url": "https://news.xbox.com/pt-br/2026/11/24/como-jogar-grand-theft-auto-vi-pela-nuvem-e-com-remote-play/",
-          "title": "Como jogar Grand Theft Auto VI pela nuvem e com Remote Play",
-          "published_at": "2026-11-24T18:00:21+00:00",
-          "kind": "primary",
-          "text": "Grand Theft Auto VI é compatível com o XBOX Cloud Gaming , então você pode jogar mesmo sem um console da geração atual. Com o XBOX Cloud Gaming, você pode jogar por streaming, direto da nuvem, no seu XBOX One ou no XBOX Series X|S, se quiser economizar espaço de armazenamento. Alguns planos do Game Pass incluem até 15 horas de jogo por mês na nuvem. Se precisar, você pode comprar horas adicionais para aproveitar um dos maiores jogos do ano no console que já tem. Ao jogar pela nuvem com o XBOX Cloud Gaming, o jogo usa as configurações gráficas do Xbox Series S. Você também pode usar o Remote Play para jogar Grand Theft Auto VI onde preferir. Com esse recurso, você transmite o jogo diretamente do seu console XBOX Series X|S para dispositivos que já tem, como celular, notebook, PC ou até um PC portátil para jogos, como o XBOX ROG Ally. Veja como configurar esses recursos. Para usá-los, você precisa de uma cópia de Grand Theft Auto VI comprada na Xbox Store : Para começar a jogar Grand Theft Auto VI pela nuvem, use um dos controles conectados ao seu console e siga estes passos: Sempre que possível, conecte o console à internet com um cabo Ethernet para obter a melhor qualidade de jogo. Mesmo em redes Wi-Fi de alta velocidade, a qualidade do áudio e do vídeo pode cair de vez em quando. Com o Remote Play, você pode transmitir o jogo do seu XBOX Series X|S para dispositivos que já tem, como celulares, tablets, PCs e PCs portáteis para jogos. Veja como ativar o recurso: Depois de ativar os recursos remotos no console, escolha em qual dispositivo quer jogar: Seja para economizar espaço jogando pela nuvem ou para retomar a partida de onde parou no seu PC portátil, o XBOX Cloud Gaming e o Remote Play oferecem mais opções de jogar Grand Theft Auto VI nos dispositivos que você já tem. Para saber mais, consulte a página do XBOX Cloud Gaming e a de Grand Theft Auto VI na Xbox Store.",
-          "image": "https://xboxwire.thesourcemediaassets.com/sites/8/2026/06/GTA-6-Official_Cover_Art_landscape-f8937c82799071fb1064.jpg"
-        },
-        {
-          "name": "Video Games Chronicle",
-          "owner": "vgc",
-          "url": "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-          "title": "Grand Theft Auto 6 complete walkthrough hub",
-          "published_at": "2026-11-27T20:00:06+00:00",
-          "kind": "press",
-          "text": "Everything you need to know to complete GTA 6 Grand Theft Auto 6 is finally here, and it’s easily one of the largest video games ever created. Making your way through the State of Leonida can be a daunting prospect, and there may be parts of the game that confuse you, need more explanation, or may just benefit from a nudge in the right direction. With that in mind, we’ve put together this evolving guide to Grand Theft Auto 6 , to help you navigate your way through this enormous game. This guide is being updated regularly, so be sure to bookmark this page and keep checking back for new and updated guides as you make your way through Grand Theft Auto 6. If you’re just starting out and playing the game for the first time, you may have some questions about what lies ahead, so you can prepare accordingly. The following guides will give you the basic information you need to know at the start of your GTA 6 journey. Here youâll find our mission-by-mission walkthrough of GTA 6. Weâll be updating this as players get the chance to play through the game over the next week and beyond. All of our mission walkthrough guides for GTA 6 are spoiler-free. In our GTA 6 complete walkthroughs, weâll highlight the choices you can make in certain missions, collectibles that pop up during the main story, and more. In this section of our complete GTA 6 guides hub, youâll find rundowns of all the side missions in GTA 6. GTA 6 breaks side missions into the more traditional side missions that you start by reaching a letter on the map, and the smaller incidents that can pop up as you roam around Leonida. Weâll keep everything here so itâs easier to look through. In this section of our guide, weâll list every collectible in GTA 6. There are literally hundreds of collectible cards, magazines, art pieces, and much more scattered across the game, so this section will be updated organically as we pick them off the map.",
-          "image": "https://www.videogameschronicle.com/files/2026/10/grand-theft-auto-gta-6.jpg"
-        }
-      ]
-    },
-    {
-      "story_id": "bbc6f098a0f20e3b",
-      "title": "Black Friday Amazon: as melhores ofertas",
-      "summary": "A Black Friday deste ano na Amazon é ótima oportunidade para trocar de Kindle e garantir outros eletrônicos como consoles, celulares, notebooks e mais com grandes descontos. (Imagem: Amazon/Divulgação)",
-      "owners": [
-        "meups",
-        "nzn"
-      ],
-      "primary_owners": [],
-      "fingerprints": [
-        "4a41f7c05f012666",
-        "5e63f958e5842dd6"
-      ],
-      "sources": [
-        {
-          "name": "Voxel",
-          "owner": "nzn",
-          "url": "https://www.estadao.com.br/tecmundo/guia-de-compras/black-friday-amazon-as-melhores-ofertas/",
-          "title": "Black Friday Amazon: as melhores ofertas",
-          "published_at": "2026-11-27T15:05:00+00:00",
-          "kind": "press",
-          "text": "Começou a Black Friday da Amazon com descontos de até 80%, parcelamento em até 21x sem juros, cupons relâmpago e condições especiais para membros Prime. A ação promocional é o momento ideal para tirar do papel os planos de fazer compras economizando. E é possível adquirir eletrônicos cobiçados como consoles de videogame, celulares, notebooks e muito mais gastando bem menos . Confia agora os destaques entre os produtos com até 80% de desconto na BF da Amazon . Como você confere a seguir, as opções incluem itens como Nintendo Switch OLED, Kindle da nova geração, Echo Dot, Galaxy Book4 e muito mais a preços mais baixos por tempo limitado: Nintendo Switch 2 + EA Sports FC 27 por R$ 3.519,91 resgatando os 5% off na página do produto Console Nintendo Switch OLED + Super Mario Bros Wonder + 3 Meses de Assinatura Nintendo Switch Online por R$ 1.756,55 Smartphone Apple Apple iPhone 17, 256GB por R$ 390,28 Smartphone Apple Apple iPhone 16, 128GB por R$ 4.299,00 Smartphone Apple iPhone 17e, 256GB por R$ 4.326,30 Smartphone Samsung Galaxy S25 5G, 256GB por R$ 3.498,00 Notebook Samsung Galaxy Book4 com Intel Core i5-1335U, Windows 11 Home, 8GB RAM, 512GB SSD por R$ 3.459,90 Tablet Huawei MatePad SE 11 128GB por R$ 845,50 Tablet Samsung Galaxy Tab S10 FE, 128GB por R$2.499,87 Tablet Samsung Galaxy Tab S10 Lite, 128GB por R$ 1.886,96 Smart speaker Echo Dot com Alexa por R$ 289,00 Ar-condicionado Split Eos Master Comfort 9000 Btus Frio por R$ 1.386,05 O Amazon Music Unlimited está com 3 meses grátis nesta Black dos Sonhos. Desfrute de mais de 100 milhões de músicas para ouvir sem anúncio , milhões de podcasts, vários audiolivros e uma experiência de áudio aprimorada! Confira as ofertas no site e faça suas compras de Black Friday na Amazon . Mas corra: as ofertas da BF ficam no ar por tempo limitado ou só até esgotarem os estoques. Réu detestável, vinho barato e o fim do Pix: o risco das narrativas movidas por paixões políticas O que comprar na Black Friday 2026: TVs para a sala de estar Plutão pode voltar a ser um planeta? Eis que o debate volta à tona! O que considerar na hora de comprar uma caixa de som potente? Seu diploma ainda vale o mesmo daqui a 5 anos?",
-          "image": "https://www.estadao.com.br/resizer/v2/S74EDO47TRBHNGNORA56HF5FFA.jpg?quality=80&auth=0c6c0baa70ade453137f18ae8f1b7f51842d8d0fa7bb78cab89d8e9a3ca34151&width=1200&height=630&focal=776,987"
-        },
-        {
-          "name": "MeuPlayStation",
-          "owner": "meups",
-          "url": "https://meups.com.br/promocoes/black-friday-headsets-otimo-custo-beneficio-200-amazon/",
-          "title": "Black Friday: headsets com ótimo custo-benefício por até R$ 200 na Amazon",
-          "published_at": "2026-11-27T16:21:36+00:00",
-          "kind": "press",
-          "text": "",
-          "image": "https://meups.com.br/wp-content/uploads/2026/11/Headsets-gamers.jpg"
-        }
-      ]
-    },
-    {
       "story_id": "7bcb17cd738efe48",
       "title": "Metroid Dread e mais jogos para Switch com até 90% OFF na Black Friday da eShop",
       "summary": "É possível parcelar suas compras em até 3x sem juros no cartão com os gift cards da Nuuvem.",
@@ -325,7 +229,7 @@
           "title": "Metroid Dread e mais jogos para Switch com até 90% OFF na Black Friday da eShop",
           "published_at": "2026-11-27T22:30:00+00:00",
           "kind": "press",
-          "text": "The Legend of Zelda Ocarina of Time Remake vale a pena no Switch 2? Confira análise do jogo A Black Friday chegou à loja digital da Nintendo e jogadores já podem aproveitar preços bem mais em conta na hora de garantir suas próximas aventuras nos consoles híbridos da Big N. E o melhor de tudo é que tem muita coisa legal entre os jogos para Switch 1 e 2 em promoção na eShop , que nesta semana tem vários títulos com até 90% de desconto . Entre as principais ofertas em destaque na família Switch temos games como Metroid Dread , Persona 3 Reload , Xenoblade Chronicles Definitive Edition , Kirby and the Forgotten Land e This War of Mine: Complete Edition , que está baratinho custando apenas R$ 11,99 . Leia também Onde jogar os indicados ao prêmio de Jogo do Ano no The Game Awards! Confira Onde jogar os indicados ao prêmio de Jogo do Ano no The Game Awards! Confira Agora vem com a gente e prepara o backlog pois tem muito jogo bom com desconto na loja do Switch ! A seguir você confere a nossa lista com algumas das melhores promoções para consoles da família Nintendo Switch na eShop brasileira nesta semana: Sabia que você pode adquirir seu Nintendo Switch mais baratinho? É possível descolar opções do console comum, Lite ou até o Nintendo Switch OLED com desconto usando o cupom KaBuM! para jogar Mario , Zelda , Pokémon e muito mais gastando bem menos. Sabia que é possível parcelar as compras da eShop em 6x sem juros no cartão de crédito ou até 4x sem juros via PayPal? Para isto, basta usar os gift cards da Nuuvem . No final da compra você ainda recebe cashback e resgata o valor total na loja digital da Nintendo, onde recebe o valor integral das moedas da eShop. Assim você garante mais descontos tanto na Nuuvem quanto na loja do Switch. Sem contar que é possível comprar gift cards da eShop, jogos e até assinaturas do Nintendo Switch Online , tudo com cashback, e você ainda pode usar cupons de desconto que a Nuuvem libera aqui e ali. Agora diz aí, vai aproveitar as promoções de jogos para Nintendo Switch para comprar algum título? Contra pra gente lá nas redes sociais do Voxl ! Essa matéria não é patrocinada, mas contém links de parceiros. O TecMundo pode ganhar comissão pelas vendas geradas por meio desses links. Reiteramos nosso compromisso em indicar apenas produtos e promoções curados e selecionados pelos nossos especialistas, sempre levando em consideração a experiência dos nossos leitores. Réu detestável, vinho barato e o fim do Pix: o risco das narrativas movidas por paixões políticas Apple, Samsung e Xiaomi devem cortar produção de celulares para 2027 O que é Fastboot, como funciona e como ativar no celular? Pornô gerado por IA: entenda os perigos por trás do DeepNude Com 5 câmeras, Nokia 9 PureView deve chegar ainda em 2018",
+          "text": "The Legend of Zelda Ocarina of Time Remake vale a pena no Switch 2? Confira análise do jogo A Black Friday chegou à loja digital da Nintendo e jogadores já podem aproveitar preços bem mais em conta na hora de garantir suas próximas aventuras nos consoles híbridos da Big N. E o melhor de tudo é que tem muita coisa legal entre os jogos para Switch 1 e 2 em promoção na eShop , que nesta semana tem vários títulos com até 90% de desconto . Entre as principais ofertas em destaque na família Switch temos games como Metroid Dread , Persona 3 Reload , Xenoblade Chronicles Definitive Edition , Kirby and the Forgotten Land e This War of Mine: Complete Edition , que está baratinho custando apenas R$ 11,99 . Leia também Onde jogar os indicados ao prêmio de Jogo do Ano no The Game Awards! Confira Onde jogar os indicados ao prêmio de Jogo do Ano no The Game Awards! Confira Agora vem com a gente e prepara o backlog pois tem muito jogo bom com desconto na loja do Switch ! A seguir você confere a nossa lista com algumas das melhores promoções para consoles da família Nintendo Switch na eShop brasileira nesta semana: Sabia que você pode adquirir seu Nintendo Switch mais baratinho? É possível descolar opções do console comum, Lite ou até o Nintendo Switch OLED com desconto usando o cupom KaBuM! para jogar Mario , Zelda , Pokémon e muito mais gastando bem menos. Sabia que é possível parcelar as compras da eShop em 6x sem juros no cartão de crédito ou até 4x sem juros via PayPal? Para isto, basta usar os gift cards da Nuuvem . No final da compra você ainda recebe cashback e resgata o valor total na loja digital da Nintendo, onde recebe o valor integral das moedas da eShop. Assim você garante mais descontos tanto na Nuuvem quanto na loja do Switch. Sem contar que é possível comprar gift cards da eShop, jogos e até assinaturas do Nintendo Switch Online , tudo com cashback, e você ainda pode usar cupons de desconto que a Nuuvem libera aqui e ali. Agora diz aí, vai aproveitar as promoções de jogos para Nintendo Switch para comprar algum título? Contra pra gente lá nas redes sociais do Voxl ! Essa matéria não é patrocinada, mas contém links de parceiros. O TecMundo pode ganhar comissão pelas vendas geradas por meio desses links. Reiteramos nosso compromisso em indicar apenas produtos e promoções curados e selecionados pelos nossos especialistas, sempre levando em consideração a experiência dos nossos leitores. 5 apps pagos estão de graça na Play Store por tempo limitado; confira lista Réu detestável, vinho barato e o fim do Pix: o risco das narrativas movidas por paixões políticas Físicos correm contra a IA para resolver mistérios do Universo antes das máquinas ChatGPT para Android pode ficar quase tão útil quanto o Gemini, indica vazamento Figurinhas do WhatsApp com áudio chegam também ao iPhone",
           "image": "https://www.estadao.com.br/resizer/v2/Q7GFBCH4GFHJ3DW4PZMLQNXSLU.jpg?quality=80&auth=36ff716878051d1f85ce25bcba63e0436c19af52cfaf0c147295dac66dcd5b04&width=1200&height=630&smart=true"
         },
         {
@@ -345,7 +249,7 @@
           "title": "Star Wars Zero Company e mais jogos para PC com até 95% OFF na Black Friday da Steam",
           "published_at": "2026-11-28T14:00:00+00:00",
           "kind": "press",
-          "text": "O lançamento ocorreu na quarta-feira, 18, e logo se tornou a maior estreia de um jogo na história das transmissões ao vivo. Crédito: Estadão A Steam está celebrando a Black Friday deste ano com muitas ofertas interessantes a preços bem mais em conta. São muitos jogos para PC em promoção na Steam , que nesta semana traz uma porção de games interessantes com até 95% de desconto. Entre as principais ofertas de jogos na Steam temos, por exemplo, títulos como Star Wars Zero Company , Forza Horizon 5 , The Blood of Dawnwalker , Red Dead Redemption 2 e Deponia, que está custando apenas R$ 1,99 . Leia também Sea of Sorrow, DLC grátis de Hollow Knight: Silksong, chega em dezembro Sea of Sorrow, DLC grátis de Hollow Knight: Silksong, chega em dezembro Pare tudo, respire fundo e venha com a gente conferir algumas das melhores promoções da semana com jogos baratinhos na Steam ! A seguir, você confere a nossa seleção de ofertas com jogos para PC em promoção na Steam , então aproveite para economizar bastante enquanto os títulos não retornam aos seus preços regulares: Uma das grandes vantagens do computador é poder fazer upgrades e repor peças sem precisar comprar uma máquina completamente nova. Para economizar nessas comprinhas você pode usar o cupom Amazon e garantir componentes, periféricos e muito mais para o seu PC com desconto! Uma ótima dica para quem quer economizar ainda mais em jogos da Steam é dar uma olhada no site da Nuuvem . Lá é possível encontrar uma boa seleção de games para PC para comprar com desconto e jogar na Steam . Na Nuuvem você pode parcelar seus jogos em até 4x sem juros no PayPal ou até 6x sem juros no cartão de crédito e ainda receber cashback no final da compra. Depois é só acessar sua conta, ativar e copiar os códigos na plataforma e resgatar lá na Steam. E aí, animou de comprar algum dos jogos em promoção na Steam ? Conta pra gente nas redes sociais do Voxl ! Réu detestável, vinho barato e o fim do Pix: o risco das narrativas movidas por paixões políticas O que comprar na Black Friday 2026: TVs para a sala de estar 5 apps pagos estão de graça na Play Store por tempo limitado; confira lista Físicos correm contra a IA para resolver mistérios do Universo antes das máquinas A Inteligência Artificial é uma bolha ou estamos só na pré-história? | Triturando Dados",
+          "text": "O lançamento ocorreu na quarta-feira, 18, e logo se tornou a maior estreia de um jogo na história das transmissões ao vivo. Crédito: Estadão A Steam está celebrando a Black Friday deste ano com muitas ofertas interessantes a preços bem mais em conta. São muitos jogos para PC em promoção na Steam , que nesta semana traz uma porção de games interessantes com até 95% de desconto. Entre as principais ofertas de jogos na Steam temos, por exemplo, títulos como Star Wars Zero Company , Forza Horizon 5 , The Blood of Dawnwalker , Red Dead Redemption 2 e Deponia, que está custando apenas R$ 1,99 . Leia também Sea of Sorrow, DLC grátis de Hollow Knight: Silksong, chega em dezembro Sea of Sorrow, DLC grátis de Hollow Knight: Silksong, chega em dezembro Pare tudo, respire fundo e venha com a gente conferir algumas das melhores promoções da semana com jogos baratinhos na Steam ! A seguir, você confere a nossa seleção de ofertas com jogos para PC em promoção na Steam , então aproveite para economizar bastante enquanto os títulos não retornam aos seus preços regulares: Uma das grandes vantagens do computador é poder fazer upgrades e repor peças sem precisar comprar uma máquina completamente nova. Para economizar nessas comprinhas você pode usar o cupom Amazon e garantir componentes, periféricos e muito mais para o seu PC com desconto! Uma ótima dica para quem quer economizar ainda mais em jogos da Steam é dar uma olhada no site da Nuuvem . Lá é possível encontrar uma boa seleção de games para PC para comprar com desconto e jogar na Steam . Na Nuuvem você pode parcelar seus jogos em até 4x sem juros no PayPal ou até 6x sem juros no cartão de crédito e ainda receber cashback no final da compra. Depois é só acessar sua conta, ativar e copiar os códigos na plataforma e resgatar lá na Steam. E aí, animou de comprar algum dos jogos em promoção na Steam ? Conta pra gente nas redes sociais do Voxl ! Pornô gerado por IA: entenda os perigos por trás do DeepNude Apple, Samsung e Xiaomi devem cortar produção de celulares para 2027 Hacker vaza suposto arquivo executável de GTA 6 Físicos correm contra a IA para resolver mistérios do Universo antes das máquinas ChatGPT para Android pode ficar quase tão útil quanto o Gemini, indica vazamento",
           "image": "https://www.estadao.com.br/resizer/v2/YDZ5C3UG2ZDI5IERDMNSX7AYKE.jpg?quality=80&auth=fe6be6993bdcc76bd7b4c702d39ebac83c2e37000bad8f923295916d86288c7d&width=1200&height=630&smart=true"
         }
       ]
@@ -381,8 +285,44 @@
           "title": "The Eminence in Shadow: Phantom Echoes será lançado em 13 de maio de 2027 para PS5, Switch 2 e PC",
           "published_at": "2026-11-28T17:46:04+00:00",
           "kind": "press",
-          "text": "O jogo poderá ser adquirido em versões físicas e digitais.",
-          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdJHverW0Q8Cwyy3YD5Z0XxfrhJHvwp5As8yCkZXG7v7DZ2XwVIQhp2udjIDF6a2cz8vAd8-6tLTwTvUhHbQEzCAnPmtcpS0AR7Oc_e5Aumfl9DA_PkEcslQlO6SwKjuEY68pe3um3Erc1fOWjPq9055LbD9foKs00C8cOZksh4gMaY5B10LV2eGnUzS4B/w1200-h630-p-k-no-nu/image.png"
+          "text": "",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "story_id": "b0a164fb97f3d752",
+      "title": "Raylo's Black Friday Deals Mean You Can Get A PS5 With GTA 6 & Other Consoles Right Away at Under £20 a Month",
+      "summary": "Check out Raylo's Black Friday gaming subscriptions, including PS5 and Xbox GTA 6 bundles, Nintendo Switch 2, gaming TVs, and more for a complete setup with £0 upfront.",
+      "owners": [
+        "vox-media",
+        "ziff-davis"
+      ],
+      "primary_owners": [],
+      "fingerprints": [
+        "8d603518bfdf27d8",
+        "448de86e4b9b26ed"
+      ],
+      "sources": [
+        {
+          "name": "IGN",
+          "owner": "ziff-davis",
+          "url": "https://www.ign.com/articles/raylos-black-friday-gaming-console-deals",
+          "title": "Raylo's Black Friday Deals Mean You Can Get A PS5 With GTA 6 & Other Consoles Right Away at Under £20 a Month",
+          "published_at": "2026-11-28T10:31:06+00:00",
+          "kind": "press",
+          "text": "With the various Black Friday console deals still requiring you to part with over £400 in one go, Raylo (an affiliate partner with IGN) is offering a rather different way to finally jump into GTA 6 — with both PlayStation and Xbox consoles bundled with the game available via a subscription for less than £20 a month. Amongst the highlights of Raylo’s Black Friday offers , you can currently subscribe to a brand-new 825GB PS5 Digital Edition with Grand Theft Auto VI from £19.49 a month at Raylo , whilst an Xbox Series S with Rockstar's latest blockbuster will set you back as little as £18.79 a month. The best part of all about these Raylo subscriptions is that there’s £0 to pay upfront, with next-day delivery included, meaning you can explore Grand Theft Auto 6’s Leonida, or try any other current-gen games you’ve been aiming to try, before the Black Friday/Cyber Monday season is even over. For anyone more interested in catching up on Nintendo's biggest releases of 2026 — like The Legend of Zelda: Ocarina of Time or Fire Emblem: Fortune’s Weave — Raylo’s Nintendo Switch 2 has the lowest starting monthly price of the bunch, from £10.99 a month for a refurbished model. There are some decent options for revamping the rest of your gaming setup, too, including LG's 2026 OLED TVs and HP's HyperX OMEN gaming laptops. Unlike buying a console outright, subscribing through Raylo gives you access to your chosen hardware for either 12, 24, or 36 months, or on a monthly rolling basis, with both brand-new and refurbished devices available across its range. Once your chosen term is up, you can either carry on subscribing, return your console, or upgrade to another device — especially handy if you're already eyeing up what the next generation of gaming hardware might bring, but aren’t keen on the bigger investment to buy one outright if you’re not 100% sure. Mind you, since you won't own the console at the end of your subscription, it's very important worth checking the overall cost across your preferred term before signing up. That said, if your top priority is to play GTA 6 and you aren’t bothered about playing other games once you’ve beaten the campaign, this is the cheapest way to get on board. Ben Williams – IGN freelance contributor with over 10 years of experience covering gaming, tech, film, TV, and anime. Follow him on Twitter/X @BenLevelTen .",
+          "image": "https://assets-prd.ignimgs.com/2026/11/27/raylos-black-friday-gaming-console-deals-cover-1795801485536.jpg?width=1280&format=jpg&auto=webp&quality=80"
+        },
+        {
+          "name": "The Verge Games",
+          "owner": "vox-media",
+          "url": "https://www.theverge.com/gadgets/1042951/best-black-friday-gaming-deals-ps5-nintendo-2026-sale",
+          "title": "The 25 best gaming deals we’ve found so far for Black Friday",
+          "published_at": "2026-11-27T21:50:00+00:00",
+          "kind": "press",
+          "text": "You won’t find deals on most consoles or GTA VI , but we’ve highlighted some Black Friday gems you ought to see. You won’t find deals on most consoles or GTA VI , but we’ve highlighted some Black Friday gems you ought to see. If you buy something from a link, The Verge may earn a commission. See our ethics statement. While deals on consoles and key PC components are in short supply during Black Friday (or simply not good enough to warrant covering), there are numerous fantastic discounts on video games, accessories, and monitors to make up for it. We thought it’d be useful to display all of the deals we think are worth your attention on one page instead of sprinkled here and there in our coverage. Below, you’ll find the very best discounts we’ve found for PlayStation, Xbox, Nintendo Switch 2, and PC players to shop. You can filter the table below to display exactly the type of products you’re looking for. Both the white and midnight black versions of the DualSense Edge are discounted. Refurbished versions (with the same warranty as new controllers) are another $25 off. The Nintendo Switch 2 features a 7.9-inch LCD display, magnetically attached Joy-Con 2 controllers, backward compatibility with most original Switch games, and exclusive titles like Donkey Kong Bananza and The Legend of Zelda: Ocarina of Time. Read our review . The P9 is great if you need more storage for your Nintendo Switch 2. The microSD Express card offers sequential read speeds of up to 800MB/s, but only gadgets with a microSD Express card slot can take full advantage of the highest speeds. That includes certain cameras, tablets, and drones with a microSD USH-I slot. Donkey Kong Bananza is one of the Switch 2’s first exclusive must-have titles. Its destructible environment allows you to smash your way through each of its 17 levels, and the paths you make will remain intact unless you specifically choose to reset the world. Your companion Pauline’s singing allows you to transform into animals that have abilities that allow you to reach previously inaccessible parts of levels. Read our review . The Pro 3 features swappable ABXY face buttons and joystick caps, providing players with a highly customizable experience. It also features new L4 and R4 macro buttons between the triggers and its USB-C charging port, along with more durable and power-efficient TMR joysticks. Nintendo’s latest Switch 2 exclusive is the best way to relive what is arguably the best Zelda game of all time. The revamped visuals look gorgeous, and while the game’s improved controls might annoy some purists who still cling to the heyday of ’98, we reckon most folks won’t bat an eye. Elden Ring: Tarnished Edition includes both the base game and the Shadow of the Erdtree expansion, along with new customization options. The Fractal Scape gaming headset has a sleek, refined design, with a 2.4GHz low-latency connection and excellent sound for gaming or music. The Meta Quest 3S is a battery-powered standalone VR headset that has the same chipset as the pricier Quest 3, but with the same lenses and screen resolution as the Quest 2. In addition to being able to play many games from the Meta Store, it can also be connected to a gaming PC to play VR games like Half-Life Alyx. Read our review . The Nex Playground is a motion-controlled console that connects to your TV and uses a built-in camera and AI to track your movements as you play. Designed for ages five and up, it comes with games like Fruit Ninja and Whac-A-Mole . You can download more games, including titles featuring popular characters like Elmo, with a paid Play Pass subscription. The World of Warcraft Celebration Pass cuts the price of a 12-month subscription during Black Friday, offering access to modern WoW , WoW: Forever , and WoW: Classic at a discounted rate. The Witcher 3 lets you explore the war-torn Northern Kingdoms as Geralt of Rivia while preparing to face the mysterious Wild Hunt. The recent remaster adds improved visuals, smoother combat, and better movement, cementing the game’s status as one of the best RPGs of all time. Clicking the Superstrike feels like using a regular gaming mouse, which is impressive considering there are no mechanical switches inside. Instead, it uses haptics to emulate the effect (to great effect). One of the most affordable Tandem RGB Stripe OLEDs is even cheaper during Black Friday. The AW3226Q monitor has a 165Hz refresh rate, G-Sync compatibility, better-looking text rendering than most other OLED monitors, and unbeatable contrast. Make this the year that the gamer in your life has an OLED TV to play their console games on. Despite being affordable, the B6E doesn’t skimp on features. A gift for the gamer who already has all the gear they need (and who loves to read about gaming when they’re not gaming). The site focuses on well-researched deep dives and oral histories on classic video games. The 1440p 240Hz refresh rate screen is sleek, but pretty basic for the price. It stands out, though, thanks to its DualSense-charging cradle that extends from its bottom. This is the first discount. If you’re seeking out a prettier DualSense, the Chroma controllers are just a few bucks more than the standard color schemes. No game has delivered more thrills per minute (TPM) this year than Star Wars Galactic Racer . Podracing is back and better than ever with this game’s stellar sense of speed, and it has a surprisingly memorable cast of characters. Everyone knows gift cards aren’t the best gift, but with such steep discounts happening on Nintendo eShop credit, you can save a lot on a Switch 2, or games and accessories, if you’re alright with jumping through a couple extra hoops. Halo: Campaign Evolved lets you revisit the original Halo: Combat Evolved campaign with better graphics, updated controls, and improved sound. The well-crafted remake also adds three new missions starring Master Chief and Sgt. Johnson that take place before the main campaign. Read our review . USB",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/World-of-Warcraft-Shaman-keyart.png?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
         }
       ]
     },
@@ -407,8 +347,8 @@
           "title": "Phantom Blade Zero – Lore, dicas e platina",
           "published_at": "2026-11-28T19:00:00+00:00",
           "kind": "press",
-          "text": "Dos mistérios do universo Wuxia aos desafios da platina, reunimos dicas para melhor aproveitar a jornada.",
-          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjsVs8VWpK5t8QTjna9EmX4Lid-3wqdbf5tq3xYeHrlB8p6O6TruK5QWxx81zI7wHMR-46Q4PEyC6oU8uroC87yu6pfO4ES9fL-deCcl6EeJz0B-_6zDYtOHrje-7wGC2S5LQ_tzWKyMWk_mDJQzLZoGGjfgbaALWujF-61OCVsPjRnVoanoEZRu6lm/w1200-h630-p-k-no-nu/phantom-blade-zero-lore-dicas-platina.jpg"
+          "text": "",
+          "image": ""
         },
         {
           "name": "Adrenaline",
@@ -423,38 +363,74 @@
       ]
     },
     {
-      "story_id": "a54876ab8c9046ba",
-      "title": "YouTuber Says He Will Lose His Home Over “False” Allegations From Build a Rocket Boy",
-      "summary": "A YouTuber says he's set to lose his home no matter the outcome following legal proceedings made against him by MindsEye developer, Build a Rocket Boy. The post YouTuber Says He Will Lose His Home Over “False” Allegations From Build a Rocket Boy appeared first on Insider Gaming .",
+      "story_id": "27ac0f5d37f39285",
+      "title": "The Sony PlayStation DualSense Edge Controller Drops to $152 Exclusively at Lenovo for Black Friday",
+      "summary": "Worth it for Grand Theft Auto 6.",
       "owners": [
-        "insider-gaming",
+        "adrenaline",
         "ziff-davis"
       ],
       "primary_owners": [],
       "fingerprints": [
-        "e09354efe2bf8a2c",
-        "60b76622194bc6de"
+        "57b8165767f92438",
+        "6d57e45d3348cedf"
       ],
       "sources": [
         {
-          "name": "Insider Gaming",
-          "owner": "insider-gaming",
-          "url": "https://insider-gaming.com/build-a-rocket-boy-youtuber/",
-          "title": "YouTuber Says He Will Lose His Home Over “False” Allegations From Build a Rocket Boy",
-          "published_at": "2026-11-28T21:46:12+00:00",
+          "name": "IGN",
+          "owner": "ziff-davis",
+          "url": "https://www.ign.com/articles/sony-playstation-dualsense-edge-controller-deal-black-friday-sale-2026",
+          "title": "The Sony PlayStation DualSense Edge Controller Drops to $152 Exclusively at Lenovo for Black Friday",
+          "published_at": "2026-11-28T22:10:00+00:00",
           "kind": "press",
-          "text": "UK-based YouTuber CYBERBOI, who is currently being sued by Build a Rocket Boy , has told Insider Gaming that he is likely to lose his home regardless of the outcome of the legal proceedings. In a statement exclusively provided to Insider Gaming, CYBERBOI categorically denied the allegations made against him by the MindsEye developer. “But what I am prepared to say now, even if I win, it would appear that I will lose my home as a result of this,” he said. Earlier today, Insider Gaming reported that Build a Rocket Boy has taken what it calls “saboteurs” to court, accusing them of sabotaging MindsEye’s success in an alleged €1 million smear campaign . Build a Rocket Boy recently entered administration with £61.7 million in debt, with administrators identifying potential recoveries through legal action against alleged “saboteurs” among the company’s assets. As part of that report, Insider Gaming reached out to CYBERBOI and Ritual Network, both of whom Build a Rocket Boy co-CEO Mark Gerhard had previously named in internal calls as being responsible for MindsEye’s downfall. CYBERBOI confirmed that he was involved in the legal proceedings and provided Insider Gaming with a statement detailing his experience. According to CYBERBOI, Build a Rocket Boy obtained a court order in August after a private hearing he was not present for. “Essentially, BARB had a private hearing in Court in August (without me), where they told the Court I was one of the most significant people covering their game online and that I was part of a conspiracy to sabotage MindsEye.” “They obtained a Court order which required me to allow them to come into my home in August for two days and they copied all my electronic devices (Imaging Order).” CYBERBOI said that a subsequent hearing took place on November 26 and 27 to determine whether the material should be returned to him or remain under the control of third-party IT experts pending a potential trial. According to the YouTuber, a ruling is not expected until January. Speaking on the allegations made against him, CYBERBOI claimed that some of Build a Rocket Boy’s original accusations related to his coverage of MindsEye’s performance. “I won’t say too much on the evidence they have, or lack thereof, but I will say some of the original accusations from Mark Gerhard (the CEO of the games developer) included claims that I MUST have accessed the company’s internal documents and published information from them because I discussed the “frame rates” of the game in my videos, and apparently that was confidential information.” CYBERBOI also alleged that Build a Rocket Boy’s solicitors had withdrawn evidence against him over the past three months. “But it goes without saying, I categorically deny any of their allegations. I will be publishing a video soon talking about what has happened in detail.” Despite his intention to fight the allegations, CYBERBOI said even a successful outcome could cost him his home. The YouTuber also raised concerns about the financial viability of Build a Rocket Boy pursuing legal action against him. “I’m increasingly concerned that BARB are asking investors to fund a case against me, which is based on false allegations, in which even if they could even win the case, I have no money. It raises more questions than it answers in my opinion.” CYBERBOI says he intends to publish a video detailing his experiences over the past year and the allegations made against him. Build a Rocket Boy and Ritual Network were both contacted for comment on the court proceedings but did not respond before this article was published. If we receive a response, we will update. What do you think of Build a Rocket Boy going ahead with suing alleged saboteurs of MindsEye? Share your thoughts on this story and others like it in our official Discord server. For more Insider Gaming coverage, check out the news that Nintendo is not ruling out more remakes after Ocarina of Time. Don’t forget to sign up for our weekly newsletter , too. Tom Henderson is Insider Gaming's Co-Founder and Editor-In-Chief. When he's not running one of the industry's leading independent video game websites, he's probably playing an FPS like Call of Duty,…",
-          "image": "https://insider-gaming.com/wp-content/uploads/2026/11/youtube-build-a-rocket-boy.jpg"
+          "text": "Sony's official pro PlayStation DualSense Edge controller is much nicer than the standard DualSense controller, and a worthy upgrade for Grand Theft Auto VI, but it's pricey at its usual $200. The PlayStation Sale that went live earlier this weeked dropped the price to $170, but there's an even better deal today. Lenovo is currently offering it for just $152 with free shipping after you apply the 10% off coupon code \" LENOVOBIGHOLIDAY .\" The DualSense Edge is Sony's official high-end controller for the PS5 console. It offers pro-level features like grips, adjustable analog sticks, mappable rear buttons, profiles, and more. They're very useful for those who are into esports or competitive online first person shooters and fighting games . The sticks on the DualSense Edge are interchangeable; you can choose domed or convex replacements that come in two different heights. If your analog sticks crap out, you can replace them for $20 . The DualSense Edge comes standard with traditional potentiometer-based analog sticks, which can be more susceptible to drift, but some third party manufacturers now make aftermarket, drift-resistant TMR versions . There are also two sets of interchangeable back buttons that can be mapped to any button on the DualSense Edge controller. For Grand Theft Auto VI, those buttons can be useful for switching weapons, sprinting or rolling in firefights, braking during car chases, or other actions that might normally force you to take your thumbs of the sticks. The triggers got special treatment as well. Next to each trigger is a stop slider that lets you adjust how far you have to press the trigger down to make it register. You can choose standard, medium, or short travel distances. Accessories include a hard shell case and a nine-foot USB-C cable. It's a significant upgrade from the standard DualSense controller , made much better with this discount. Eric Song is the IGN commerce manager in charge of finding the best gaming and tech deals every day. When Eric isn't hunting for deals for other people at work, he's hunting for deals for himself during his free time.",
+          "image": "https://assets-prd.ignimgs.com/2026/11/27/ps5dualsenseedgegta-1795807155102.jpg?width=1280&format=jpg&auto=webp&quality=80"
+        },
+        {
+          "name": "Adrenaline",
+          "owner": "adrenaline",
+          "url": "https://www.adrenaline.com.br/games/playstation/jogos-de-rpg-para-playstation-em-oferta-na-black-friday/",
+          "title": "Jogos de RPG para PlayStation em oferta na Black Friday",
+          "published_at": "2026-11-27T21:00:00+00:00",
+          "kind": "press",
+          "text": "Emulador de PS5 dá novo salto e consegue rodar Gran Turismo 7 no PC",
+          "image": "https://www.adrenaline.com.br/wp-content/uploads/2025/04/clair-obscur-expedition-33-vendas-1-milhao.jpg"
+        }
+      ]
+    },
+    {
+      "story_id": "a4a2dfae8b67ada4",
+      "title": "Leaked footage shows an early look at EA's canceled Star Wars game codenamed Orca, which would have reused assets from the previous Star Wars game EA canceled, but was canned in favor of a different Star Wars game, which was then also canceled",
+      "summary": "Make sense?",
+      "owners": [
+        "future-plc",
+        "ziff-davis"
+      ],
+      "primary_owners": [],
+      "fingerprints": [
+        "ac2ffea323fa685b",
+        "69ad128dfe0371b7"
+      ],
+      "sources": [
+        {
+          "name": "PC Gamer",
+          "owner": "future-plc",
+          "url": "https://www.pcgamer.com/games/action/leaked-footage-shows-an-early-look-at-eas-canceled-star-wars-game-codenamed-orca-which-would-have-reused-assets-from-the-previous-star-wars-game-ea-canceled-but-was-canned-in-favor-of-a-different-star-wars-game-which-was-then-also-canceled/",
+          "title": "Leaked footage shows an early look at EA's canceled Star Wars game codenamed Orca, which would have reused assets from the previous Star Wars game EA canceled, but was canned in favor of a different Star Wars game, which was then also canceled",
+          "published_at": "2026-11-29T03:38:38+00:00",
+          "kind": "press",
+          "text": "Over on the Gaming Leaks and Rumours subreddit there's a three-minute gameplay concept clip for Star Wars: Orca. This was the game EA Vancouver was working on, reusing assets from the previously canceled Star Wars game codenamed Ragtag that was developed by Visceral under Amy Hennig's direction. When Ragtag was binned for being too linear, EA Vancouver was given the task of making an open world Star Wars game recycling Ragtag's bones. There's none of that in this clip, which shows gray-and-white character models engaged in third-person cover shooting and melee while talking a lot. The protagonist is a typical Star Wars scoundrel—they've even put him in a Han Solo smuggler vest—with a fair bit of Nathan Drake to him and expertise in pocket sand. If you told me this was a leak from Project Ragtag I'd have believed you. Orca was canceled when someone at EA decided, rather than spending all that time making a big open-world game, they should instead crank something out smaller and faster to have it ready for the late 2020 release of the PlayStation 5 and Xbox Series X and S. Orca ended up in the trash compactor and EA Vancouver pivoted to a Star Wars Battlefront spin-off codenamed Viking. When that missed a deadline and started to look like it wouldn't be ready to launch alongside the shiny new consoles after all, it too was canceled. That amount of wasted effort makes me despair for the ability of big publishers to ever get anything done. I feel for anyone who spent years of their life working on these projects only for a manager to come in after a weekend of focus testing and shift the goalposts completely. Of course, we did eventually get an open world Star Wars scoundrel-em-up from Ubisoft in the shape of Star Wars Outlaws . Opinions on that differ, but the fact it came out at all suddenly seems a minor miracle. Best laptop games : Low-spec life Best Steam Deck games : Handheld must-haves Best browser games : No install needed Best indie games : Independent excellence Best co-op games : Better together Keep up to date with the most important stories and the best deals, as picked by the PC Gamer team. Jody's first computer was a Commodore 64, so he remembers having to use a code wheel to play Pool of Radiance. A former music journalist who interviewed everyone from Giorgio Moroder to Trent Reznor, Jody also co-hosted Australia's first radio show about videogames, Zed Games . He's written for Rock Paper Shotgun , The Big Issue, GamesRadar , Zam , Glixel , Five Out of Ten Magazine , and Playboy.com , whose cheques with the bunny logo made for fun conversations at the bank. Jody's first article for PC Gamer was about the audio of Alien Isolation , published in 2015. Jody edited PC Gamer Indie from 2017 to 2018, and he eventually lived up to his promise to play every Warhammer videogame. You must confirm your public display name before commenting Please logout and then login again, you will then be prompted to enter your display name.",
+          "image": "https://cdn.mos.cms.futurecdn.net/f9SFoKfPoDBbhCkwzYuZWm-1920-80.jpg"
         },
         {
           "name": "Eurogamer",
           "owner": "ziff-davis",
-          "url": "https://www.eurogamer.net/cyberboi-build-a-rocket-boy-mindseye-lawsuit-home",
-          "title": "YouTuber sued by MindsEye developer Build a Rocket Boy says he'll likely lose his home even if he wins",
-          "published_at": "2026-11-29T11:43:10+00:00",
+          "url": "https://www.eurogamer.net/star-wars-orca-leaked-footage-ea-cancelled-ragtag",
+          "title": "Leaked footage reportedly shows Orca, EA's cancelled open-world Star Wars game",
+          "published_at": "2026-11-29T15:32:00+00:00",
           "kind": "press",
-          "text": "\"I'm increasingly concerned that BARB are asking investors to fund a case against me which is based on false allegations.\" A YouTuber being sued by MindsEye developer Build a Rocket Boy (BARB) says he is likely to lose his home, even if he wins the case. In a statement published yesterday , UK-based YouTuber CyberBoi \"categorically\" denied BARB's allegations that he was part of a campaign to sabotage MindsEye. \"But what I am prepared to say now, even if I win, it would appear that I will lose my home as a result of this,\" he said. BARB, which recently entered administration with £61.7 million in debt , has taken what it calls \"saboteurs\" to court, accusing them of undermining MindsEye's success through an alleged €1 million smear campaign. Its administrators have listed possible legal action against the alleged saboteurs as one way of recovering money for creditors. BARB co-CEO Mark Gerhard had previously named CyberBoi and Ritual Network in internal calls as being responsible for the game's downfall. According to CyberBoi, BARB obtained a court order in August after a private hearing he didn't attend. \"Essentially, BARB had a private hearing in court in August (without me), where they told the Court I was one of the most significant people covering their game online and that I was part of a conspiracy to sabotage MindsEye,\" he said. \"They obtained a court order which required me to allow them to come into my home in August for two days and they copied all my electronic devices.\" A further hearing took place on 26th and 27th November to decide whether that material should be returned to him, or held by third-party IT experts until a potential trial. CyberBoi says a ruling isn't expected until January. He also claimed that some of the original accusations against him were based on his coverage of the game's performance. \"I won't say too much on the evidence they have, or lack thereof, but I will say some of the original accusations from Mark Gerhard (the CEO of the games developer) included claims that I MUST have accessed the company's internal documents and published information from them because I discussed the 'frame rates' of the game in my videos, and apparently that was confidential information,\" he said. CyberBoi also alleged that BARB's solicitors have withdrawn evidence against him over the past three months, and questioned why the studio was pursuing the case at all. \"I'm increasingly concerned that BARB are asking investors to fund a case against me, which is based on false allegations, in which even if they could even win the case, I have no money,\" he said. \"It raises more questions than it answers in my opinion.\" He says he'll publish a video soon explaining what has happened in detail. Build a Rocket Boy and Ritual Network did not respond to requests for comment before the original report was published. Beleaguered MindsEye developer Build a Rocket Boy - the company created by former Rockstar and Grand Theft Auto producer Leslie Benzies - apparently owes approximately £62 million in debt. A huge chunk of that appears to be owed to Chinese gaming company NetEase (£36.5m), though more than £1m appears to be owed to Benzies himself. This came to light in a proposal issued by Build a Rocket Boy's administrators earlier this month, which lists both the money owed (right down to a £20 charge to OpenAI) and details what went wrong, as well as what Build a Rocket Boy intends to do to recoup money to pay the debts back. And the company's \"largest\" potential asset, according to the administrators, is litigation.",
-          "image": "https://assetsio.gnwcdn.com/MindsEye-cover-art-showing-two-male-characters-with-their-backs-to-each-other-holding-guns-as-drones-fly-around-them.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+          "text": "Footage that appears to show Orca, a cancelled open-world Star Wars game from EA, has surfaced online. The roughly three-minute gameplay concept clip was shared on the Gaming Leaks and Rumours subreddit , and shows a Star Wars scoundrel with grey-and-white placeholder character models taking part in third-person cover shooting and melee combat. As PC Gamer points out, it all looks very Han Solo, with a fair dose of Nathan Drake thrown in. The clip also features full voice work and a very Star Wars-esque score. Orca was developed by EA Vancouver, which was tasked with turning Ragtag - the linear Star Wars game Visceral Games had been making under Uncharted's Amy Hennig - into an open-world project that reused much of Ragtag's existing work. EA then cancelled Orca too, reportedly deciding to make something smaller that could be ready for the launch of PS5 and Xbox Series X/S in late 2020. EA Vancouver moved on to a Star Wars Battlefront spin-off codenamed Viking, which was also cancelled when it looked unlikely to make that launch window. EA has not commented on the footage, and its authenticity hasn't been confirmed. Many fans in the Reddit thread noticed similarities with Ubisoft's open-world Star Wars Outlaws , which finally gave players a scoundrel-led Star Wars adventure in 2024. In related news about less unlucky Star Wars games, Star Wars: Galactic Racer was awarded a full five stars in Eurogamer's review . \"Both a surprisingly fun Roguelite campaign and a racing treat for Criterion fans, this is just wonderful stuff,\" wrote Christian Donlan. Developer Fuse Games said it \"didn't dream\" the pod-racing game's background character, Biddy Blas, would become as popular as he has .",
+          "image": "https://assetsio.gnwcdn.com/Screenshot-2026-11-29-at-15.22.30.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
         }
       ]
     }
