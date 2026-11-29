@@ -18841,7 +18841,7 @@
     "slug": "gta6-corte-cellbit-7",
     "data": "2026-11-28",
     "horario": "22:00",
-    "status": "agendado",
+    "status": "publicado",
     "estilo": "Dividido (modelo 1)",
     "legenda": "🎮 Cellbit jogando GTA 6\n📺 twitch.tv/cellbit\n\n#gta6 #gtavi #cellbit #pixelzada",
     "tentativas": 0,
@@ -18864,6 +18864,19 @@
       "motivo": "streamer vestido e cenas de gameplay em ambiente escuro e com neblina",
       "por": "imagem",
       "em": "2026-11-21T19:10:29-03:00"
+    },
+    "publicado": {
+      "em": "2026-11-28T22:02:06-03:00",
+      "media_id": "18400767040165565",
+      "permalink": "https://www.instagram.com/reel/DgTmtk4i79R/"
+    },
+    "redes": {
+      "tiktok": {
+        "pulado": "rede pausada (buffer.json: pausadas)"
+      },
+      "youtube": {
+        "pulado": "rede pausada (buffer.json: pausadas)"
+      }
     }
   },
   {
