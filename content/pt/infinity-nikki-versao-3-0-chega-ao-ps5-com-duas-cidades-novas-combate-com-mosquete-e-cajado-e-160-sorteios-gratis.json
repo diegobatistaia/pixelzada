@@ -18,7 +18,10 @@
     "query": "Infinity Nikki Version 3.0 PS5",
     "alt": "Arte da atualização 3.0 de Infinity Nikki no PS5",
     "url": "https://blog.playstation.com/tachyon/2048/11/2a1b04b0d0c0589134242513d7310e67844936c9-scaled.jpeg",
-    "credit": "Imagem: PlayStation Blog"
+    "credit": "Imagem: PlayStation Blog",
+    "path": "/assets/img/infinity-nikki-versao-3-0-chega-ao-ps5-c-a5e85353.jpg",
+    "source_url": "",
+    "foco": "72% 22%"
   },
   "sources": [
     {
@@ -28,7 +31,7 @@
       "title": "Infinity Nikki Version 3.0 “Of Yesterday and Tomorrow” update live today on PS5"
     }
   ],
-  "status": "draft",
+  "status": "published",
   "body": [
     {
       "type": "p",
@@ -130,5 +133,7 @@
       "text": "Como o anúncio é do próprio PlayStation Blog, os dados desta matéria vêm do comunicado oficial. A versão 3.0 foi liberada no PS5 no mesmo dia do anúncio, em 26 de novembro.",
       "items": []
     }
-  ]
+  ],
+  "published_at": "2026-11-29T00:39:25+00:00",
+  "updated_at": "2026-11-29T00:39:25+00:00"
 }
