@@ -19051,7 +19051,7 @@
     "slug": "gta6-corte-snopey",
     "data": "2026-11-29",
     "horario": "10:00",
-    "status": "agendado",
+    "status": "publicado",
     "estilo": "Dividido (modelo 1)",
     "legenda": "🎮 Snopey jogando GTA 6\n📺 twitch.tv/snopey\n\n#gta6 #gtavi #snopey #pixelzada",
     "tentativas": 0,
@@ -19074,6 +19074,19 @@
       "motivo": "Os quadros mostram gameplay de moto e um streamer encapuzado com óculos escuros, sem conteúdo sugestivo.",
       "por": "imagem",
       "em": "2026-11-21T17:41:14-03:00"
+    },
+    "publicado": {
+      "em": "2026-11-29T10:01:21-03:00",
+      "media_id": "17935343691163749",
+      "permalink": "https://www.instagram.com/reel/DgU5BfnTY3K/"
+    },
+    "redes": {
+      "tiktok": {
+        "pulado": "rede pausada (buffer.json: pausadas)"
+      },
+      "youtube": {
+        "pulado": "rede pausada (buffer.json: pausadas)"
+      }
     }
   },
   {
