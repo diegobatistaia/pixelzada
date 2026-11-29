@@ -7,34 +7,38 @@
   "site": "https://pixelzada.com.br",
   "repo": "diegobatistaia/pixelzada"
  },
- "atualizado": "2026-11-29T05:46-03:00",
+ "atualizado": "2026-11-29T14:50-03:00",
  "hoje": {
   "data": "2026-11-29",
   "reels": {
    "meta": 17,
-   "publicados": 0,
-   "deviam_ter_saido": 0,
+   "publicados": 8,
+   "deviam_ter_saido": 8,
    "atrasados": [],
    "horarios_vazios_hoje": []
   },
   "carrosseis": {
    "meta": 7,
    "publicados": 0,
-   "deviam_ter_saido": 0,
-   "atrasados": [],
+   "deviam_ter_saido": 3,
+   "atrasados": [
+    "09:00",
+    "11:00",
+    "13:00"
+   ],
    "pautas_esperando": 0
   }
  },
  "fila_reels": {
-  "agendados": 30,
+  "agendados": 22,
   "meta_por_dia": 17,
-  "dias_de_reserva": 1.8,
+  "dias_de_reserva": 1.3,
   "grade_cheia_ate": null,
-  "sem_revisao": 30,
+  "sem_revisao": 22,
   "por_dia": [
    {
     "data": "2026-11-29",
-    "agendados": 17,
+    "agendados": 9,
     "meta": 17
    },
    {
@@ -45,35 +49,42 @@
   ]
  },
  "site": {
-  "total": 306,
-  "hoje": 0,
+  "total": 308,
+  "hoje": 2,
   "meta_dia": 8,
   "ultima": {
-   "titulo": "Infinity Nikki 3.0 chega ao PS5 com duas cidades novas, combate com mosquete e cajado e 160 sorteios grátis",
-   "url": "https://pixelzada.com.br/pt/infinity-nikki-versao-3-0-chega-ao-ps5-com-duas-cidades-novas-combate-com-mosquete-e-cajado-e-160-sorteios-gratis/",
-   "em": "2026-11-28T21:39:25-03:00"
+   "titulo": "Vídeo vazado supostamente mostra Orca, jogo de Star Wars de mundo aberto cancelado pela EA",
+   "url": "https://pixelzada.com.br/pt/video-vazado-supostamente-mostra-orca-jogo-de-star-wars-de-mundo-aberto-cancelado-pela-ea/",
+   "em": "2026-11-29T13:47:47-03:00"
   }
  },
  "pesquisa": {
-  "ultima_coleta": "28/11/2026 22:07",
+  "ultima_coleta": "29/11/2026 14:07",
   "perfis_lidos": 37,
   "perfis_com_falha": 3
  },
  "instagram": {
-  "erro": "HTTP 400 em https://graph.instagram.com/v26.0/17841420505797110/media: {\"error\":{\"message\":\"Invalid cursor provided\",\"type\":\"IGApiException\",\"code\":100,\"fbtrace_id\":\"As21t67UeESEcHCuNGK5fq2\"}}"
+  "erro": "HTTP 400 em https://graph.instagram.com/v26.0/17841420505797110/media: {\"error\":{\"message\":\"Invalid cursor provided\",\"type\":\"IGApiException\",\"code\":100,\"fbtrace_id\":\"AOSz91q_dUTVvbgdy1zZ-6B\"}}"
  },
  "falhas": {
-  "rodadas_24h": 96,
-  "falhas_24h": 0,
-  "sem_resolver": 0,
-  "lista": []
+  "rodadas_24h": 94,
+  "falhas_24h": 1,
+  "sem_resolver": 1,
+  "lista": [
+   {
+    "workflow": "Finalizar",
+    "em": "2026-11-29T13:46:58-03:00",
+    "link": "https://github.com/diegobatistaia/pixelzada/actions/runs/46285926295",
+    "resolvido": false
+   }
+  ]
  },
  "buffer": {
   "ativo": true,
   "uso": {
    "mes": "2026-11",
    "tiktok": 34,
-   "youtube": 120
+   "youtube": 121
   },
   "erros_hoje": 0
  },
@@ -134,11 +145,11 @@
   },
   {
    "data": "2026-11-29",
-   "reels": 0,
+   "reels": 8,
    "reels_meta": 17,
    "carrosseis": 0,
    "carrosseis_meta": 7,
-   "materias": 0,
+   "materias": 2,
    "views_reels": null
   }
  ],
@@ -190,8 +201,16 @@
  ],
  "alertas": [
   {
+   "nivel": "vermelho",
+   "texto": "Carrossel atrasado hoje: 09:00, 11:00, 13:00"
+  },
+  {
    "nivel": "amarelo",
-   "texto": "Fila de Reels com só 1,8 dia(s) de reserva"
+   "texto": "Fila de Reels com só 1,3 dia(s) de reserva"
+  },
+  {
+   "nivel": "vermelho",
+   "texto": "1 falha(s) no GitHub ainda sem resolver"
   },
   {
    "nivel": "amarelo",
