@@ -18,7 +18,9 @@
     "query": "The Elder Scrolls 6 Sentinel Bethesda",
     "alt": "Imagem de The Elder Scrolls 6: Sentinel divulgada nas comemorações de 40 anos da Bethesda",
     "url": "https://insider-gaming.com/wp-content/uploads/2026/11/elder-scrolls-senitinel.png",
-    "credit": "Imagem: Insider Gaming"
+    "credit": "Imagem: Insider Gaming",
+    "path": "/assets/img/todd-howard-diz-que-the-elder-scrolls-6--98d3557c.jpg",
+    "source_url": ""
   },
   "sources": [
     {
@@ -34,7 +36,7 @@
       "title": "Todd Howard: Elder Scrolls 6 Sentinel Is in Full Production"
     }
   ],
-  "status": "draft",
+  "status": "published",
   "body": [
     {
       "type": "p",
@@ -106,5 +108,7 @@
       "text": "Enquanto isso, o IGN sugere que quem quer matar a curiosidade pode rever tudo o que se sabe sobre como a história do novo jogo se conecta ao restante da franquia. A Pixelzada atualiza esta matéria se a Bethesda divulgar data ou novos materiais.",
       "items": []
     }
-  ]
+  ],
+  "published_at": "2026-11-29T20:47:57+00:00",
+  "updated_at": "2026-11-29T20:47:57+00:00"
 }
