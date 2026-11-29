@@ -19303,7 +19303,7 @@
     "slug": "gta6-corte-beamom",
     "data": "2026-11-29",
     "horario": "16:00",
-    "status": "agendado",
+    "status": "publicado",
     "estilo": "Dividido (modelo 1)",
     "legenda": "🎮 beamom jogando GTA 6\n📺 twitch.tv/beamom\n\n#gta6 #gtavi #beamom #pixelzada",
     "tentativas": 0,
@@ -19326,6 +19326,19 @@
       "motivo": "streamer vestida jogando e gameplay de jogo",
       "por": "imagem",
       "em": "2026-11-21T16:06:34-03:00"
+    },
+    "publicado": {
+      "em": "2026-11-29T16:01:23-03:00",
+      "media_id": "17983401621070123",
+      "permalink": "https://www.instagram.com/reel/DgViMDlvHO0/"
+    },
+    "redes": {
+      "tiktok": {
+        "pulado": "rede pausada (buffer.json: pausadas)"
+      },
+      "youtube": {
+        "pulado": "rede pausada (buffer.json: pausadas)"
+      }
     }
   },
   {
