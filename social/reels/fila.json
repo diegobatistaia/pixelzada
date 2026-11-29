@@ -19345,7 +19345,7 @@
     "slug": "gta6-corte-jerma985-2",
     "data": "2026-11-29",
     "horario": "17:00",
-    "status": "agendado",
+    "status": "publicado",
     "estilo": "Dividido (modelo 1)",
     "legenda": "🎮 Jerma985 jogando GTA 6\n📺 twitch.tv/jerma985\n\n#gta6 #gtavi #jerma985 #pixelzada",
     "tentativas": 0,
@@ -19368,6 +19368,19 @@
       "motivo": "streamer vestido e cenas de jogo com a tela wasted",
       "por": "imagem",
       "em": "2026-11-21T16:06:38-03:00"
+    },
+    "publicado": {
+      "em": "2026-11-29T17:03:28-03:00",
+      "media_id": "18355956172283177",
+      "permalink": "https://www.instagram.com/reel/DgVpUfoyjY3/"
+    },
+    "redes": {
+      "tiktok": {
+        "pulado": "rede pausada (buffer.json: pausadas)"
+      },
+      "youtube": {
+        "pulado": "rede pausada (buffer.json: pausadas)"
+      }
     }
   },
   {
