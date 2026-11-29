@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29T17:27-03:00",
+ "atualizado": "2026-11-29T18:27-03:00",
  "chaves": {
   "instagram": {
    "segredo": "INSTAGRAM_TOKEN_PIXELZADA",
@@ -18,23 +18,23 @@
   }
  },
  "fila_reels": {
-  "agendados": 19,
+  "agendados": 18,
   "meta_por_dia": 17,
   "dias_de_reserva": 1.1,
   "grade_cheia_ate": null,
-  "sem_revisao": 19
+  "sem_revisao": 18
  },
  "reels_hoje": {
   "meta": 17,
-  "publicados": 11,
-  "deviam_ter_saido": 10,
+  "publicados": 12,
+  "deviam_ter_saido": 11,
   "atrasados": []
  },
  "problemas": [
   {
    "id": "reserva",
    "nivel": "amarelo",
-   "texto": "A fila de Reels tem só 1,1 dia(s) de reserva (19 vídeos; meta 17/dia)."
+   "texto": "A fila de Reels tem só 1,1 dia(s) de reserva (18 vídeos; meta 17/dia)."
   }
  ]
 }
