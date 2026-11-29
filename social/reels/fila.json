@@ -19387,7 +19387,7 @@
     "slug": "gta6-corte-cohhcarnage",
     "data": "2026-11-29",
     "horario": "18:00",
-    "status": "agendado",
+    "status": "publicado",
     "estilo": "Dividido (modelo 1)",
     "legenda": "🎮 CohhCarnage jogando GTA 6\n📺 twitch.tv/cohhcarnage\n\n#gta6 #gtavi #cohhcarnage #pixelzada",
     "tentativas": 0,
@@ -19410,6 +19410,19 @@
       "motivo": "imagens mostram streamer de fone e gameplay de personagem totalmente vestido",
       "por": "imagem",
       "em": "2026-11-21T16:06:42-03:00"
+    },
+    "publicado": {
+      "em": "2026-11-29T18:01:22-03:00",
+      "media_id": "18102163811432430",
+      "permalink": "https://www.instagram.com/reel/DgVv2havAKo/"
+    },
+    "redes": {
+      "tiktok": {
+        "pulado": "rede pausada (buffer.json: pausadas)"
+      },
+      "youtube": {
+        "pulado": "rede pausada (buffer.json: pausadas)"
+      }
     }
   },
   {
