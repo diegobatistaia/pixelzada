@@ -19009,7 +19009,7 @@
     "slug": "gta6-corte-joao01doturno",
     "data": "2026-11-29",
     "horario": "09:00",
-    "status": "agendado",
+    "status": "publicado",
     "estilo": "Dividido (modelo 1)",
     "legenda": "🎮 joao01doturno jogando GTA 6\n📺 twitch.tv/joao01doturno\n\n#gta6 #gtavi #joao01doturno #pixelzada",
     "tentativas": 0,
@@ -19032,6 +19032,19 @@
       "motivo": "imagens de gameplay de carros e personagem vestido",
       "por": "imagem",
       "em": "2026-11-21T18:09:58-03:00"
+    },
+    "publicado": {
+      "em": "2026-11-29T09:01:58-03:00",
+      "media_id": "18186286624377635",
+      "permalink": "https://www.instagram.com/reel/DgUyHrCh-0O/"
+    },
+    "redes": {
+      "tiktok": {
+        "pulado": "rede pausada (buffer.json: pausadas)"
+      },
+      "youtube": {
+        "pulado": "rede pausada (buffer.json: pausadas)"
+      }
     }
   },
   {
