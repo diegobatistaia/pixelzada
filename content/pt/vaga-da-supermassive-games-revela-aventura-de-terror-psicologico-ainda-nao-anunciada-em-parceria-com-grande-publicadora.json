@@ -18,7 +18,10 @@
     "query": "Supermassive Games unannounced game",
     "alt": "Imagem de divulgação ligada à Supermassive Games, estúdio por trás do jogo de terror não anunciado",
     "url": "https://insider-gaming.com/wp-content/uploads/2026/11/Supermassive-Games-Unannounced-Game.jpg",
-    "credit": "Imagem: Insider Gaming"
+    "credit": "Imagem: Insider Gaming",
+    "path": "/assets/img/vaga-da-supermassive-games-revela-aventu-0daf10a5.jpg",
+    "source_url": "",
+    "foco": "49% 15%"
   },
   "sources": [
     {
@@ -34,7 +37,7 @@
       "title": "Supermassive hasn't given up on horror, as job listing reveals unannounced \"psychological horror adventure\""
     }
   ],
-  "status": "draft",
+  "status": "published",
   "body": [
     {
       "type": "p",
@@ -116,5 +119,7 @@
       "text": "Por enquanto, tudo o que existe é a descrição de uma vaga. Se a publicadora ou a Supermassive confirmarem o projeto, a matéria será atualizada.",
       "items": []
     }
-  ]
+  ],
+  "published_at": "2026-11-29T18:39:18+00:00",
+  "updated_at": "2026-11-29T18:39:18+00:00"
 }

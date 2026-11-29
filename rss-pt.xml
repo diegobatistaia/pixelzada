@@ -5,8 +5,16 @@
     <link>https://pixelzada.com.br/pt/</link>
     <description>Notícias, guias e lançamentos de games. Tudo checado, sempre com fonte.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sun, 29 Nov 2026 16:47:49 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 18:39:20 +0000</lastBuildDate>
     <atom:link href="https://pixelzada.com.br/rss-pt.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Vaga da Supermassive Games revela aventura de terror psicológico ainda não anunciada, feita com grande publicadora</title>
+      <link>https://pixelzada.com.br/pt/vaga-da-supermassive-games-revela-aventura-de-terror-psicologico-ainda-nao-anunciada-em-parceria-com-grande-publicadora/</link>
+      <guid isPermaLink="true">https://pixelzada.com.br/pt/vaga-da-supermassive-games-revela-aventura-de-terror-psicologico-ainda-nao-anunciada-em-parceria-com-grande-publicadora/</guid>
+      <description>Vaga de diretor de design da Supermassive Games revela aventura de terror psicológico inédita, feita com grande publicadora. Veja o que a descrição diz do jogo.</description>
+      <category>Indústria</category>
+      <pubDate>Sun, 29 Nov 2026 18:39:18 +0000</pubDate>
+    </item>
     <item>
       <title>Vídeo vazado supostamente mostra Orca, jogo de Star Wars de mundo aberto cancelado pela EA</title>
       <link>https://pixelzada.com.br/pt/video-vazado-supostamente-mostra-orca-jogo-de-star-wars-de-mundo-aberto-cancelado-pela-ea/</link>
@@ -238,14 +246,6 @@
       <description>A CD Projekt Red diz que o salto de The Witcher 3 para o 4 será comparável ao de GTA 5 para GTA 6, mantém 2028 e fecha parceria com a Sony para o novo jogo.</description>
       <category>Indústria</category>
       <pubDate>Tue, 24 Nov 2026 20:41:04 +0000</pubDate>
-    </item>
-    <item>
-      <title>Projeto que tentava rodar GTA 6 no PC acaba após Discord sair do ar, e líder diz que desistiu</title>
-      <link>https://pixelzada.com.br/pt/projeto-que-tentava-rodar-gta-6-no-pc-acaba-apos-discord-sair-do-ar-e-lider-diz-que-desistiu/</link>
-      <guid isPermaLink="true">https://pixelzada.com.br/pt/projeto-que-tentava-rodar-gta-6-no-pc-acaba-apos-discord-sair-do-ar-e-lider-diz-que-desistiu/</guid>
-      <description>O Project Leonida, que tentava rodar GTA 6 no PC com a build vazada do Xbox, perdeu o Discord e o repositório; o líder desistiu. A Rockstar não comentou o caso.</description>
-      <category>GTA 6</category>
-      <pubDate>Tue, 24 Nov 2026 16:49:45 +0000</pubDate>
     </item>
   </channel>
 </rss>
