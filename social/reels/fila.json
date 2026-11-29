@@ -19429,7 +19429,7 @@
     "slug": "gta6-corte-arckon",
     "data": "2026-11-29",
     "horario": "19:00",
-    "status": "agendado",
+    "status": "publicado",
     "estilo": "Dividido (modelo 1)",
     "legenda": "🎮 Arckon jogando GTA 6\n📺 twitch.tv/arckon\n\n#gta6 #gtavi #arckon #pixelzada",
     "tentativas": 0,
@@ -19452,6 +19452,19 @@
       "motivo": "Os quadros mostram cenas noturnas com carros e pessoas vestidas",
       "por": "imagem",
       "em": "2026-11-21T15:38:16-03:00"
+    },
+    "publicado": {
+      "em": "2026-11-29T19:01:30-03:00",
+      "media_id": "17958729036321471",
+      "permalink": "https://www.instagram.com/reel/DgV2utQBvBA/"
+    },
+    "redes": {
+      "tiktok": {
+        "pulado": "rede pausada (buffer.json: pausadas)"
+      },
+      "youtube": {
+        "pulado": "rede pausada (buffer.json: pausadas)"
+      }
     }
   },
   {
