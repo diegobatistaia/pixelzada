@@ -7,14 +7,28 @@
   "site": "https://pixelzada.com.br",
   "repo": "diegobatistaia/pixelzada"
  },
- "atualizado": "2026-11-30T05:26-03:00",
+ "atualizado": "2026-11-30T19:33-03:00",
  "hoje": {
   "data": "2026-11-30",
   "reels": {
    "meta": 17,
    "publicados": 0,
-   "deviam_ter_saido": 0,
-   "atrasados": [],
+   "deviam_ter_saido": 13,
+   "atrasados": [
+    "07:00",
+    "08:00",
+    "09:00",
+    "10:00",
+    "11:00",
+    "12:00",
+    "13:00",
+    "14:00",
+    "15:00",
+    "16:00",
+    "17:00",
+    "18:00",
+    "19:00"
+   ],
    "horarios_vazios_hoje": [
     "20:00",
     "21:00",
@@ -25,24 +39,25 @@
   "carrosseis": {
    "meta": 7,
    "publicados": 0,
-   "deviam_ter_saido": 0,
-   "atrasados": [],
+   "deviam_ter_saido": 6,
+   "atrasados": [
+    "09:00",
+    "11:00",
+    "13:00",
+    "15:00",
+    "17:00",
+    "19:00"
+   ],
    "pautas_esperando": 0
   }
  },
  "fila_reels": {
-  "agendados": 13,
+  "agendados": 0,
   "meta_por_dia": 17,
-  "dias_de_reserva": 0.8,
+  "dias_de_reserva": 0.0,
   "grade_cheia_ate": null,
-  "sem_revisao": 13,
-  "por_dia": [
-   {
-    "data": "2026-11-30",
-    "agendados": 13,
-    "meta": 17
-   }
-  ]
+  "sem_revisao": 0,
+  "por_dia": []
  },
  "site": {
   "total": 311,
@@ -55,15 +70,15 @@
   }
  },
  "pesquisa": {
-  "ultima_coleta": "29/11/2026 22:05",
-  "perfis_lidos": 37,
-  "perfis_com_falha": 3
+  "ultima_coleta": "30/11/2026 19:24",
+  "perfis_lidos": 36,
+  "perfis_com_falha": 4
  },
  "instagram": {
-  "erro": "HTTP 400 em https://graph.instagram.com/v26.0/17841420505797110/media: {\"error\":{\"message\":\"Invalid cursor provided\",\"type\":\"IGApiException\",\"code\":100,\"fbtrace_id\":\"Am1W096w8EagtVoOF1yMs6c\"}}"
+  "erro": "HTTP 400 em https://graph.instagram.com/v26.0/17841420505797110/media: {\"error\":{\"message\":\"Invalid cursor provided\",\"type\":\"IGApiException\",\"code\":100,\"fbtrace_id\":\"A8_asSLx5mkO7KY1g9ECC5E\"}}"
  },
  "falhas": {
-  "rodadas_24h": 89,
+  "rodadas_24h": 34,
   "falhas_24h": 0,
   "sem_resolver": 0,
   "lista": []
@@ -73,7 +88,7 @@
   "uso": {
    "mes": "2026-11",
    "tiktok": 34,
-   "youtube": 122
+   "youtube": 123
   },
   "erros_hoje": 0
  },
@@ -190,16 +205,28 @@
  ],
  "alertas": [
   {
+   "nivel": "vermelho",
+   "texto": "13 Reel(s) de hoje atrasado(s): 07:00, 08:00, 09:00, 10:00, 11:00"
+  },
+  {
+   "nivel": "vermelho",
+   "texto": "Carrossel atrasado hoje: 09:00, 11:00, 13:00, 15:00, 17:00, 19:00"
+  },
+  {
    "nivel": "amarelo",
    "texto": "4 horário(s) de Reel ainda sem vídeo hoje"
   },
   {
    "nivel": "vermelho",
-   "texto": "Fila de Reels com menos de 1 dia de reserva (13 vídeos)"
+   "texto": "Fila de Reels com menos de 1 dia de reserva (0 vídeos)"
   },
   {
    "nivel": "amarelo",
    "texto": "Não consegui ler o Instagram nesta rodada"
+  },
+  {
+   "nivel": "amarelo",
+   "texto": "Nenhuma matéria nova no site hoje"
   }
  ]
 }
