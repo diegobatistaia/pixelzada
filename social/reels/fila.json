@@ -19513,7 +19513,7 @@
     "slug": "gta6-corte-danielaazuaje",
     "data": "2026-11-29",
     "horario": "21:00",
-    "status": "agendado",
+    "status": "publicado",
     "estilo": "Dividido (modelo 1)",
     "legenda": "🎮 DanielaAzuaje_ jogando GTA 6\n📺 twitch.tv/danielaazuaje_\n\n#gta6 #gtavi #danielaazuaje_ #pixelzada",
     "tentativas": 0,
@@ -19536,6 +19536,19 @@
       "motivo": "rostos normais e cenas de gameplay com carros",
       "por": "imagem",
       "em": "2026-11-21T14:54:51-03:00"
+    },
+    "publicado": {
+      "em": "2026-11-29T21:00:09-03:00",
+      "media_id": "18651877861008567",
+      "permalink": "https://www.instagram.com/reel/DgWETvOhHJ1/"
+    },
+    "redes": {
+      "tiktok": {
+        "pulado": "rede pausada (buffer.json: pausadas)"
+      },
+      "youtube": {
+        "pulado": "rede pausada (buffer.json: pausadas)"
+      }
     }
   },
   {
