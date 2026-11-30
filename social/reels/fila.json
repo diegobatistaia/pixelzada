@@ -19639,7 +19639,7 @@
     "slug": "gta6-corte-alanzoka-46",
     "data": "2026-11-30",
     "horario": "07:00",
-    "status": "agendado",
+    "status": "publicado",
     "estilo": "Dividido (modelo 1)",
     "legenda": "🎮 alanzoka jogando GTA 6\n📺 twitch.tv/alanzoka\n\n#gta6 #gtavi #alanzoka #pixelzada",
     "tentativas": 0,
@@ -19662,12 +19662,25 @@
       "motivo": "streamer vestido e gameplay em academia com personagens vestidos",
       "por": "imagem",
       "em": "2026-11-21T13:49:07-03:00"
+    },
+    "publicado": {
+      "em": "2026-11-30T20:00:05-03:00",
+      "media_id": "18001771389012038",
+      "permalink": "https://www.instagram.com/reel/DgYiOjLRBay/"
+    },
+    "redes": {
+      "tiktok": {
+        "pulado": "rede pausada (buffer.json: pausadas)"
+      },
+      "youtube": {
+        "pulado": "rede pausada (buffer.json: pausadas)"
+      }
     }
   },
   {
     "slug": "gta6-corte-handsomed11-2",
     "data": "2026-11-30",
-    "horario": "08:00",
+    "horario": "21:00",
     "status": "agendado",
     "estilo": "Dividido (modelo 1)",
     "legenda": "🎮 HandsomeD11 jogando GTA 6\n📺 twitch.tv/handsomed11\n\n#gta6 #gtavi #handsomed11 #pixelzada",
@@ -19696,7 +19709,7 @@
   {
     "slug": "gta6-corte-rafaao-2",
     "data": "2026-11-30",
-    "horario": "09:00",
+    "horario": "22:00",
     "status": "agendado",
     "estilo": "Dividido (modelo 1)",
     "legenda": "🎮 rafaao jogando GTA 6\n📺 twitch.tv/rafaao\n\n#gta6 #gtavi #rafaao #pixelzada",
@@ -19725,7 +19738,7 @@
   {
     "slug": "gta6-corte-bisteconee-20",
     "data": "2026-11-30",
-    "horario": "10:00",
+    "horario": "23:00",
     "status": "agendado",
     "estilo": "Dividido (modelo 1)",
     "legenda": "🎮 Bisteconee jogando GTA 6\n📺 twitch.tv/bisteconee\n\n#gta6 #gtavi #bisteconee #pixelzada",
@@ -19753,8 +19766,8 @@
   },
   {
     "slug": "gta6-corte-caseoh-2",
-    "data": "2026-11-30",
-    "horario": "11:00",
+    "data": "2026-12-01",
+    "horario": "07:00",
     "status": "agendado",
     "estilo": "Dividido (modelo 1)",
     "legenda": "🎮 caseoh_ jogando GTA 6\n📺 twitch.tv/caseoh_\n\n#gta6 #gtavi #caseoh_ #pixelzada",
@@ -19782,8 +19795,8 @@
   },
   {
     "slug": "gta6-corte-caseoh-3",
-    "data": "2026-11-30",
-    "horario": "12:00",
+    "data": "2026-12-01",
+    "horario": "08:00",
     "status": "agendado",
     "estilo": "Dividido (modelo 1)",
     "legenda": "🎮 caseoh_ jogando GTA 6\n📺 twitch.tv/caseoh_\n\n#gta6 #gtavi #caseoh_ #pixelzada",
@@ -19811,8 +19824,8 @@
   },
   {
     "slug": "gta6-corte-ohnepixel-2",
-    "data": "2026-11-30",
-    "horario": "13:00",
+    "data": "2026-12-01",
+    "horario": "09:00",
     "status": "agendado",
     "estilo": "Dividido (modelo 1)",
     "legenda": "🎮 ohnePixel jogando GTA 6\n📺 twitch.tv/ohnepixel\n\n#gta6 #gtavi #ohnepixel #pixelzada",
@@ -19840,8 +19853,8 @@
   },
   {
     "slug": "gta6-corte-alanzoka-45",
-    "data": "2026-11-30",
-    "horario": "14:00",
+    "data": "2026-12-01",
+    "horario": "10:00",
     "status": "agendado",
     "estilo": "Dividido (modelo 1)",
     "legenda": "🎮 alanzoka jogando GTA 6\n📺 twitch.tv/alanzoka\n\n#gta6 #gtavi #alanzoka #pixelzada",
@@ -19869,8 +19882,8 @@
   },
   {
     "slug": "gta6-corte-rafaao",
-    "data": "2026-11-30",
-    "horario": "15:00",
+    "data": "2026-12-01",
+    "horario": "11:00",
     "status": "agendado",
     "estilo": "Dividido (modelo 1)",
     "legenda": "🎮 rafaao jogando GTA 6\n📺 twitch.tv/rafaao\n\n#gta6 #gtavi #rafaao #pixelzada",
@@ -19898,8 +19911,8 @@
   },
   {
     "slug": "gta6-corte-caseoh",
-    "data": "2026-11-30",
-    "horario": "16:00",
+    "data": "2026-12-01",
+    "horario": "12:00",
     "status": "agendado",
     "estilo": "Dividido (modelo 1)",
     "legenda": "🎮 caseoh_ jogando GTA 6\n📺 twitch.tv/caseoh_\n\n#gta6 #gtavi #caseoh_ #pixelzada",
@@ -19927,8 +19940,8 @@
   },
   {
     "slug": "gta6-corte-ohnepixel",
-    "data": "2026-11-30",
-    "horario": "17:00",
+    "data": "2026-12-01",
+    "horario": "13:00",
     "status": "agendado",
     "estilo": "Dividido (modelo 1)",
     "legenda": "🎮 ohnePixel jogando GTA 6\n📺 twitch.tv/ohnepixel\n\n#gta6 #gtavi #ohnepixel #pixelzada",
@@ -19956,8 +19969,8 @@
   },
   {
     "slug": "gta6-corte-sashagrey",
-    "data": "2026-11-30",
-    "horario": "18:00",
+    "data": "2026-12-01",
+    "horario": "14:00",
     "status": "agendado",
     "estilo": "Dividido (modelo 1)",
     "legenda": "🎮 sashagrey jogando GTA 6\n📺 twitch.tv/sashagrey\n\n#gta6 #gtavi #sashagrey #pixelzada",
@@ -19985,8 +19998,8 @@
   },
   {
     "slug": "gta6-corte-korviktv",
-    "data": "2026-11-30",
-    "horario": "19:00",
+    "data": "2026-12-01",
+    "horario": "15:00",
     "status": "agendado",
     "estilo": "Dividido (modelo 1)",
     "legenda": "🎮 korviktv jogando GTA 6\n📺 twitch.tv/korviktv\n\n#gta6 #gtavi #korviktv #pixelzada",
