@@ -19555,7 +19555,7 @@
     "slug": "gta6-corte-handsomed11-3",
     "data": "2026-11-29",
     "horario": "22:00",
-    "status": "agendado",
+    "status": "publicado",
     "estilo": "Dividido (modelo 1)",
     "legenda": "🎮 HandsomeD11 jogando GTA 6\n📺 twitch.tv/handsomed11\n\n#gta6 #gtavi #handsomed11 #pixelzada",
     "tentativas": 0,
@@ -19578,6 +19578,19 @@
       "motivo": "streamer e cenas de gameplay com personagens vestidos",
       "por": "imagem",
       "em": "2026-11-21T13:47:59-03:00"
+    },
+    "publicado": {
+      "em": "2026-11-29T22:00:02-03:00",
+      "media_id": "18210757960331465",
+      "permalink": "https://www.instagram.com/reel/DgWLKi-zTmj/"
+    },
+    "redes": {
+      "tiktok": {
+        "pulado": "rede pausada (buffer.json: pausadas)"
+      },
+      "youtube": {
+        "pulado": "rede pausada (buffer.json: pausadas)"
+      }
     }
   },
   {
