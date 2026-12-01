@@ -19975,7 +19975,7 @@
     "slug": "gta6-corte-rafaao",
     "data": "2026-12-01",
     "horario": "18:00",
-    "status": "agendado",
+    "status": "publicado",
     "estilo": "Dividido (modelo 1)",
     "legenda": "🎮 rafaao jogando GTA 6\n📺 twitch.tv/rafaao\n\n#gta6 #gtavi #rafaao #pixelzada",
     "tentativas": 0,
@@ -19998,6 +19998,19 @@
       "motivo": "streamer vestido e gameplay de jogo de corrida",
       "por": "imagem",
       "em": "2026-11-21T11:45:20-03:00"
+    },
+    "publicado": {
+      "em": "2026-12-01T17:59:55-03:00",
+      "media_id": "17883663450658467",
+      "permalink": "https://www.instagram.com/reel/Dga5RlZiGs1/"
+    },
+    "redes": {
+      "tiktok": {
+        "pulado": "rede pausada (buffer.json: pausadas)"
+      },
+      "youtube": {
+        "pulado": "rede pausada (buffer.json: pausadas)"
+      }
     }
   },
   {
