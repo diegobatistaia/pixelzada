@@ -7,30 +7,16 @@
   "site": "https://pixelzada.com.br",
   "repo": "diegobatistaia/pixelzada"
  },
- "atualizado": "2026-11-30T19:33-03:00",
+ "atualizado": "2026-12-01T08:49-03:00",
  "hoje": {
-  "data": "2026-11-30",
+  "data": "2026-12-01",
   "reels": {
    "meta": 17,
-   "publicados": 0,
-   "deviam_ter_saido": 13,
-   "atrasados": [
-    "07:00",
-    "08:00",
-    "09:00",
-    "10:00",
-    "11:00",
-    "12:00",
-    "13:00",
-    "14:00",
-    "15:00",
-    "16:00",
-    "17:00",
-    "18:00",
-    "19:00"
-   ],
+   "publicados": 1,
+   "deviam_ter_saido": 2,
+   "atrasados": [],
    "horarios_vazios_hoje": [
-    "20:00",
+    "09:00",
     "21:00",
     "22:00",
     "23:00"
@@ -39,25 +25,24 @@
   "carrosseis": {
    "meta": 7,
    "publicados": 0,
-   "deviam_ter_saido": 6,
-   "atrasados": [
-    "09:00",
-    "11:00",
-    "13:00",
-    "15:00",
-    "17:00",
-    "19:00"
-   ],
+   "deviam_ter_saido": 0,
+   "atrasados": [],
    "pautas_esperando": 0
   }
  },
  "fila_reels": {
-  "agendados": 0,
+  "agendados": 11,
   "meta_por_dia": 17,
-  "dias_de_reserva": 0.0,
+  "dias_de_reserva": 0.6,
   "grade_cheia_ate": null,
-  "sem_revisao": 0,
-  "por_dia": []
+  "sem_revisao": 11,
+  "por_dia": [
+   {
+    "data": "2026-12-01",
+    "agendados": 11,
+    "meta": 17
+   }
+  ]
  },
  "site": {
   "total": 311,
@@ -70,15 +55,78 @@
   }
  },
  "pesquisa": {
-  "ultima_coleta": "30/11/2026 19:24",
-  "perfis_lidos": 36,
-  "perfis_com_falha": 4
+  "ultima_coleta": "01/12/2026 07:27",
+  "perfis_lidos": 37,
+  "perfis_com_falha": 3
  },
  "instagram": {
-  "erro": "HTTP 400 em https://graph.instagram.com/v26.0/17841420505797110/media: {\"error\":{\"message\":\"Invalid cursor provided\",\"type\":\"IGApiException\",\"code\":100,\"fbtrace_id\":\"A8_asSLx5mkO7KY1g9ECC5E\"}}"
+  "usuario": "pixelzada.br",
+  "seguidores": 115,
+  "seguindo": 6,
+  "posts": 655,
+  "alcance_7d": 9373,
+  "views_7d": 12173,
+  "reels_7d": {
+   "quantidade": 99,
+   "views_total": 13705,
+   "views_mediana": 144,
+   "acima_de_1000": 0,
+   "views_por_dia": {
+    "2026-12-01": 0,
+    "2026-11-30": 1,
+    "2026-11-29": 2304,
+    "2026-11-28": 2339,
+    "2026-11-27": 1997,
+    "2026-11-26": 2442,
+    "2026-11-25": 2463,
+    "2026-11-24": 2159
+   },
+   "melhores": [
+    {
+     "legenda": "🎮 alanzoka jogando GTA 6",
+     "views": 233,
+     "alcance": 146,
+     "curtidas": 3,
+     "link": "https://www.instagram.com/reel/DgP9HCXt4hX/",
+     "em": "2026-11-27T12:02:13-03:00"
+    },
+    {
+     "legenda": "🎮 alanzoka jogando GTA 6",
+     "views": 212,
+     "alcance": 163,
+     "curtidas": 6,
+     "link": "https://www.instagram.com/reel/DgVUdv2SKGf/",
+     "em": "2026-11-29T14:02:39-03:00"
+    },
+    {
+     "legenda": "🎮 TheBurntPeanut jogando GTA 6",
+     "views": 196,
+     "alcance": 140,
+     "curtidas": 1,
+     "link": "https://www.instagram.com/reel/DgIBB-XDDns/",
+     "em": "2026-11-24T10:02:42-03:00"
+    },
+    {
+     "legenda": "🎮 alanzoka jogando GTA 6",
+     "views": 194,
+     "alcance": 137,
+     "curtidas": 1,
+     "link": "https://www.instagram.com/reel/DgSUR2eNG8x/",
+     "em": "2026-11-28T10:03:11-03:00"
+    },
+    {
+     "legenda": "🎮 banthony jogando GTA 6",
+     "views": 193,
+     "alcance": 181,
+     "curtidas": 4,
+     "link": "https://www.instagram.com/reel/DgL4TmUJLLM/",
+     "em": "2026-11-25T22:03:22-03:00"
+    }
+   ]
+  }
  },
  "falhas": {
-  "rodadas_24h": 34,
+  "rodadas_24h": 22,
   "falhas_24h": 0,
   "sem_resolver": 0,
   "lista": []
@@ -86,22 +134,12 @@
  "buffer": {
   "ativo": true,
   "uso": {
-   "mes": "2026-11",
-   "tiktok": 34,
-   "youtube": 123
+   "mes": "2026-12",
+   "youtube": 1
   },
   "erros_hoje": 0
  },
  "ultimos_dias": [
-  {
-   "data": "2026-11-24",
-   "reels": 17,
-   "reels_meta": 17,
-   "carrosseis": 0,
-   "carrosseis_meta": 7,
-   "materias": 9,
-   "views_reels": null
-  },
   {
    "data": "2026-11-25",
    "reels": 17,
@@ -109,7 +147,7 @@
    "carrosseis": 0,
    "carrosseis_meta": 7,
    "materias": 6,
-   "views_reels": null
+   "views_reels": 2463
   },
   {
    "data": "2026-11-26",
@@ -118,7 +156,7 @@
    "carrosseis": 0,
    "carrosseis_meta": 7,
    "materias": 8,
-   "views_reels": null
+   "views_reels": 2442
   },
   {
    "data": "2026-11-27",
@@ -127,7 +165,7 @@
    "carrosseis": 0,
    "carrosseis_meta": 7,
    "materias": 5,
-   "views_reels": null
+   "views_reels": 1997
   },
   {
    "data": "2026-11-28",
@@ -136,7 +174,7 @@
    "carrosseis": 0,
    "carrosseis_meta": 7,
    "materias": 4,
-   "views_reels": null
+   "views_reels": 2339
   },
   {
    "data": "2026-11-29",
@@ -145,16 +183,25 @@
    "carrosseis": 0,
    "carrosseis_meta": 7,
    "materias": 5,
-   "views_reels": null
+   "views_reels": 2304
   },
   {
    "data": "2026-11-30",
-   "reels": 0,
+   "reels": 1,
    "reels_meta": 17,
    "carrosseis": 0,
    "carrosseis_meta": 7,
    "materias": 0,
-   "views_reels": null
+   "views_reels": 1
+  },
+  {
+   "data": "2026-12-01",
+   "reels": 1,
+   "reels_meta": 17,
+   "carrosseis": 0,
+   "carrosseis_meta": 7,
+   "materias": 0,
+   "views_reels": 0
   }
  ],
  "seguidores_por_dia": [
@@ -201,32 +248,20 @@
   {
    "data": "2026-11-18",
    "seguidores": 102
+  },
+  {
+   "data": "2026-12-01",
+   "seguidores": 115
   }
  ],
  "alertas": [
-  {
-   "nivel": "vermelho",
-   "texto": "13 Reel(s) de hoje atrasado(s): 07:00, 08:00, 09:00, 10:00, 11:00"
-  },
-  {
-   "nivel": "vermelho",
-   "texto": "Carrossel atrasado hoje: 09:00, 11:00, 13:00, 15:00, 17:00, 19:00"
-  },
   {
    "nivel": "amarelo",
    "texto": "4 horário(s) de Reel ainda sem vídeo hoje"
   },
   {
    "nivel": "vermelho",
-   "texto": "Fila de Reels com menos de 1 dia de reserva (0 vídeos)"
-  },
-  {
-   "nivel": "amarelo",
-   "texto": "Não consegui ler o Instagram nesta rodada"
-  },
-  {
-   "nivel": "amarelo",
-   "texto": "Nenhuma matéria nova no site hoje"
+   "texto": "Fila de Reels com menos de 1 dia de reserva (11 vídeos)"
   }
  ]
 }
