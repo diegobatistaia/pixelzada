@@ -19,7 +19,9 @@
     "query": "GTA 6 playtime Circana",
     "alt": "Imagem de GTA 6 usada pelo GamesIndustry.biz",
     "url": "https://assetsio.gnwcdn.com/gta-6-drinks.webp?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-    "credit": "Imagem: GamesIndustry.biz"
+    "credit": "Imagem: GamesIndustry.biz",
+    "path": "/assets/img/gta-6-respondeu-por-mais-de-40-por-cento-81512227.jpg",
+    "source_url": ""
   },
   "sources": [
     {
@@ -41,7 +43,7 @@
       "title": "GTA 6 reportedly captured 40% of all playtime across PS5 and Xbox Series X/S during its launch week"
     }
   ],
-  "status": "draft",
+  "status": "published",
   "body": [
     {
       "type": "p",
@@ -113,5 +115,7 @@
       "text": "Piscatella resumiu a situação com humor, de acordo com o GamesIndustry.biz e o GamesRadar: \"De qualquer forma, Grand Theft Auto VI é meio que uma grande coisa, se você não ficou sabendo.\" Os dados de PlayStation se limitam aos Estados Unidos e os de Xbox são globais, por isso a comparação direta entre as duas plataformas tem limites, e o recorte considera apenas os consoles, sem incluir PC nem outras plataformas. Ainda assim, o tamanho da diferença para o segundo colocado dispensa maiores comparações e ajuda a explicar por que o jogo dominou o noticiário do setor. A Pixelzada atualiza a matéria se a Circana divulgar a semana seguinte.",
       "items": []
     }
-  ]
+  ],
+  "published_at": "2026-12-01T20:39:53+00:00",
+  "updated_at": "2026-12-01T20:39:53+00:00"
 }
