@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-01T18:38:47+00:00",
+  "generated_at": "2026-12-01T20:39:30+00:00",
   "posts_per_language_today": 2,
   "daily_cap_per_language": 10,
-  "already_written_today": 4,
+  "already_written_today": 5,
   "min_independent_sources": 2,
   "official_announcement_alone": true,
   "languages": [
@@ -42,20 +42,78 @@
   ],
   "stories": [
     {
+      "story_id": "50c7e647d9d0ffe2",
+      "title": "There Might Be Hope for Arkane's Blade After All, as Xbox Nears Deal",
+      "summary": "Ever since Xbox started its 'reset,' Marvel's Blade, developed by Arkane, has been hanging in the balance. But while it's still likely that Xbox is going to sell Arkane off, it's starting to look like Blade is actually going to come out.",
+      "owners": [
+        "future-plc",
+        "insider-gaming",
+        "vox-media",
+        "ziff-davis"
+      ],
+      "primary_owners": [],
+      "fingerprints": [
+        "d0bd0ac063c5fc78",
+        "cc18acaeddd33660",
+        "cbdf1f5255d74bd0",
+        "9f3b7fafc0d33b99"
+      ],
+      "sources": [
+        {
+          "name": "IGN",
+          "owner": "ziff-davis",
+          "url": "https://www.ign.com/articles/there-might-be-hope-for-arkanes-blade-after-all-as-xbox-nears-deal",
+          "title": "There Might Be Hope for Arkane's Blade After All, as Xbox Nears Deal",
+          "published_at": "2026-12-01T18:54:09+00:00",
+          "kind": "press",
+          "text": "Ever since Xbox started its big reset, Marvel's Blade, developed by Arkane, has been hanging in the balance. But while it's still likely that Xbox is going to sell Arkane off, it's starting to look like Blade is actually going to come out. Xbox is actively considering a deal to sell Arkane, according to a new report from The Verge , even though it isn't likely to be fully signed until after Xbox's consultation period with Arkane Lyon's union council later this month. According to the report, the deal is with an unnamed party, and would allow the developer to finish Blade and release it, with a day-one launch on Xbox Game Pass. This isn't the first time Microsoft has considered deals to sell off Arkane. Xbox has been trying to offload the studio since June as part of its grand Reset, which has seen the company close down Ninja Theory and offload studios like Double Fine and Compulsion Games. Just last month, a report from Bloomberg highlighted that Ubisoft was one of the likely suitors for Arkane Lyon, but according to this new report from The Verge, that's not the offer that Xbox is considering this time around. Regardless, development on Marvel's Blade has been rocky. The game was first revealed back at The Game Awards in 2023, and at the time, it seemed like a heavy hitter for Xbox. But according to The Verge's sources, the game has run over budget, which the Arkane Lyon union is blaming on Xbox itself. The union shared an open letter about the game's production problems last month , saying, \"Microsoft is actually why those economic reasons even exist. Because after freezing hiring for 19 months, which artificially caused delay and additional cost, Microsoft now use those same delay and additional cost as a reason to close down the studio.\" Only time will tell if this mystery deal will actually happen, though. There's absolutely a chance that it falls through, but given the studio's history with games like Dishonored 2 and Deathloop, this Blade game could end up being incredible . It just needs to make it across the finish line in an era where Xbox is doing everything it can to stem the bleeding. Jackie Thomas is the Senior Tech Editor at IGN and the PC components queen. She's been covering gaming hardware for more than a decade for IGN, TechRadar, Gizmodo, PC Gamer and more. You can follow her @Jackiecobra",
+          "image": "https://assets-prd.ignimgs.com/2026/11/03/blade-blogroll-1702003922219-1793739341910.jpg?width=1280&format=jpg&auto=webp&quality=80"
+        },
+        {
+          "name": "The Verge Games",
+          "owner": "vox-media",
+          "url": "https://www.theverge.com/tech/1047869/xbox-arkane-lyon-blade-buyer-notepad",
+          "title": "Xbox finds a way forward for its Blade game and Arkane",
+          "published_at": "2026-12-01T17:00:00+00:00",
+          "kind": "press",
+          "text": "Microsoft has found a buyer for Arkane Lyon. Microsoft has found a buyer for Arkane Lyon. Microsoft is close to finalizing a deal to divest Arkane Lyon, the development studio behind the Dishonored games and the upcoming Blade title. Sources familiar with Xbox’s plans tell me that Microsoft’s gaming arm has weighed up several options for the French studio, including selling to Ubisoft. Bloomberg reported last month that bidders for Arkane Studios included Ubisoft, but I understand that Xbox is no longer likely to progress with the Ubisoft offer. Xbox has also been weighing up a management buyout of Arkane Studios, led by studio manager Dinga Bakaba . I understand that Xbox is pursuing a different option to sell Arkane Lyon, which isn’t likely to be signed or announced until the consultation period with Arkane Lyon’s union council concludes later this month. The deal that Xbox is considering, which could still fall through before it’s fully signed, would allow Arkane Lyon to complete its upcoming Blade game and still launch it day one on Xbox Game Pass. Blade gameplay was once supposed to be revealed in 2026, but I’m told the actual game release has been pushed into 2028. The Blade game was originally related to Marvel’s Blade movie that was supposed to debut in theaters in 2023. The movie was finally declared dead earlier this year after years of delays and script rewrites, but work on the game has quietly continued. I understand the game will still tie closely to the Marvel Cinematic Universe and will feature several Marvel Comics characters including Deadpool, Punisher, and Doctor Strange. Like many games, Blade has also been running over budget — part of the reason for Xbox wanting to offload the studio. Arkane Lyon’s unionized workers blame Microsoft for the budget issues, though. “After freezing hiring for 19 months, which artificially caused delay and additional cost, Microsoft now use those same delay and additional cost as a reason to close down the studio,” said Arkane Lyon workers in an open letter last month. Microsoft has been trying to sell off Arkane Lyon as part of a big “reset” for Xbox. I originally reported in June that Xbox was considering canceling its Blade game and shuttering Arkane Lyon, but it’s been exploring options to sell the studio for nearly six months now. In July, Microsoft offloaded four Xbox studios: Compulsion Games, Double Fine Productions, Ninja Theory and Undead Labs, with all four returning to independence or new ownership. As it stands, it seems likely that Arkane Lyon will go to new ownership rather than independence under its existing management. Microsoft extended the deadline for the consultation period with Arkane Lyon, required under French law, last month. It’s now due to expire later this month, when we should hear full details about the future of Arkane Lyon and Blade . This is the last Notepad issue for 2026 as I’m traveling next week and then taking a few weeks off over the festive period. Thanks for supporting The Verge and Notepad throughout 2026, and have a happy holidays and a happy new year! As always, I’m still keen to hear from readers while I’m out, so please drop a comment here, or you can reach me at notepad@theverge.com if you want to discuss anything else. If you’ve heard about any of Microsoft’s secret projects, you can reach me via email at notepad@theverge.com or speak to me confidentially on the Signal messaging app, where I’m tomwarren.01 . I’m also tomwarren on Telegram, if you’d prefer to chat there.",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/yXT9Lzrt7E8-HD.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200"
+        },
+        {
+          "name": "GamesRadar",
+          "owner": "future-plc",
+          "url": "https://www.gamesradar.com/games/arkane-and-marvels-blade-may-dodge-the-xbox-graveyard-after-all-microsoft-reportedly-close-to-a-deal-to-sell-the-imm-sim-studio/",
+          "title": "Arkane and Marvel's Blade may dodge Xbox graveyard after all: Microsoft reportedly close to a deal",
+          "published_at": "2026-12-01T17:40:45+00:00",
+          "kind": "press",
+          "text": "Dishonored dev Arkane might escape the fate of many an Xbox studio Microsoft is reportedly approaching a deal to sell off Dishonored developer Arkane Studios that would save the studio and its upcoming game, Marvel's Blade, from closure. The Verge (paywalled) reports that Microsoft has considered several means to divest Arkane. That included a managerial buyout led by studio head Dinga Bakaba, but the company is apparently pursuing a different option. Bidders on Arkane reportedly included Assassin's Creed maker Ubisoft , but it seems the company was passed over. The deal on the table for now would reportedly see Marvel's Blade launch as a day-one Xbox Game Pass title when it eventually releases in 2028. This delay, which has evidently contributed to the game going over budget, is one reason Microsoft was looking to dump Arkane. The Arkane union blamed Microsoft for added costs and delays in a statement released earlier this month, accusing the company of \"sabotaging the game it funded.\" \"Microsoft chose to justify the closure on economic reasons,\" the union wrote. \"But Microsoft is actually why those economic reasons even exist. Because after freezing hiring for 19 months, which artificially caused delay and additional cost, Microsoft now use those same delay and additional cost as a reason to close down the studio.\" The Verge reports that the new Arkane deal won't be disclosed until later this month, after the mandatory consultation period for the French studio. In late October, it was reported that negotiations between Xbox and Arkane had stalled , potentially signaling a shutdown as early as this month. Days later, Microsoft extended the deadline to \"explore options\" for what to do with the studio. Weekly digests, tales from the communities you love, and more In September, Xbox admitted that two separate, similar agreements to save Hellblade studio Ninja Theory had also fallen through as the company cleaved through widespread offloading and layoffs that new CEO Asha Sharma dubbed a \"reset.\" If Arkane does ultimately find a sustainable future post-Xbox, it will be one of few studios to leave Microsoft ownership intact. Psychonauts studio Double Fine successfully navigated an emergency exit earlier this year, but was still forced to lay off nearly two dozen people in order to ensure \"the survival of our studio.\" \"Arkane was about to go under\" before it committed to Dishonored, former lead says: \"We had 4 months of money left\" Austin has been a game journalist for 12 years, having freelanced for the likes of PC Gamer, Eurogamer, IGN, Sports Illustrated, and more while finishing his journalism degree. He's been with GamesRadar+ since 2019. They've yet to realize his position is a cover for his career-spanning Destiny column, and he's kept the ruse going with a lot of news and the occasional feature, all while playing as many roguelikes as possible. You must confirm your public display name before commenting Please logout and then login again, you will then be prompted to enter your display name.",
+          "image": "https://cdn.mos.cms.futurecdn.net/jz6oyPy3zXGEn9tiPEUMDT-1920-80.jpg"
+        },
+        {
+          "name": "Insider Gaming",
+          "owner": "insider-gaming",
+          "url": "https://insider-gaming.com/arkane-could-have-a-deal-to-save-blade/",
+          "title": "Arkane Could Have a Deal to Save Blade",
+          "published_at": "2026-12-01T18:35:35+00:00",
+          "kind": "press",
+          "text": "The development studio behind the upcoming Blade video game, Arkane Lyon , was part of the XBOX layoffs that have been happening this year. In October, Insider Gaming reported that due to French labor laws, Arkane Lyon had until December 13 to find a buyer to prevent a complete shutdown. Ubisoft was named as one of a few bidders interested in buying the studio early last month. While there are now reports from The Verge that a deal with a buyer is underway, it isn’t Ubisoft. The reports state two options are in play for Arkane. One of the two options would be to sell the studio, giving Arkane a chance to finish development on Blade and release it on Xbox Game Pass day one as initially intended. At the moment, there are no official details of who the deal is with or what the deal entails. Just last month , STJV (Syndicat des travailleureuses du jeu vidéo), a union for video game employees in France, said development of the game was “going fine” outside of Microsoft’s decision to close Arkane. The December 13th deadline included a consultation period with the union council. Once this is over, we’re likely to know more. While there isn’t an official announcement on when Blade will be released, The Verge reported a pushback to 2028. The game’s uncertain future adds to the bad news Blade fans have received. Earlier this year, Disney removed the Blade movie from its release calendar. What do you think will happen with the upcoming Blade game? Let us know your thoughts on the Insider Gaming Discord server . For more Insider Gaming news, check out details of the DMZ PvE Toggle , and don’t forget to sign up for our newsletter .",
+          "image": "https://insider-gaming.com/wp-content/uploads/2026/06/Future-of-Marvels-Blade-Addressed-by-Todd-Howard-news.jpg"
+        }
+      ]
+    },
+    {
       "story_id": "22a2a697749119d0",
       "title": "GTA 6 FOMO Is Sending PC Players Back To Red Dead Redemption 2",
       "summary": "A GTA 6 PC port hasn't been officially announced yet, but for now, players on that platform are filling the void by flocking to Red Dead Redemption 2. The game has seen a surge in players since last week, and on Steam, it just hit a new peak concurrent-player record. According to SteamDB , Red Dead Redemption had 105,033 concurrent players on November 28, beating its previous February 2025 record...",
       "owners": [
         "fandom",
         "nzn",
-        "olhar-digital",
         "ziff-davis"
       ],
       "primary_owners": [],
       "fingerprints": [
         "07c448a008684715",
         "cfb15540310713cf",
-        "e3627922bf4c85e8",
         "bb558b9a5bd40e36"
       ],
       "sources": [
@@ -80,132 +138,14 @@
           "image": "https://assetsio.gnwcdn.com/rdr2476298253_epic_games_wishlist_rdr2_2560x1440_v01_2560x1440_2a9ebe1f7ee202102555be202d5632ec.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
         },
         {
-          "name": "Olhar Digital Games",
-          "owner": "olhar-digital",
-          "url": "https://olhardigital.com.br/2026/11/30/games-e-consoles/red-dead-redemption-2-recorde-steam-gta-6-pc/",
-          "title": "Sem GTA 6 no PC, Red Dead Redemption 2 bate recorde histórico de jogadores na Steam",
-          "published_at": "2026-11-30T19:00:00+00:00",
-          "kind": "press",
-          "text": "Enquanto milhões de jogadores exploram Vice City em GTA 6 nos consoles, outro título da Rockstar Games está conquistando números históricos no PC: Red Dead Redemption 2 . Segundo o portal alemão PC Games, o jogo registrou mais de 105 mil jogadores simultâneos na Steam neste domingo (29), estabelecendo um novo recorde desde sua chegada à plataforma, em dezembro de 2019. O resultado acontece em meio à expectativa pelo lançamento de GTA 6 para computadores e às promoções de fim de ano da Steam. O aumento no número de jogadores de Red Dead Redemption 2 coincidiu com a chegada de GTA 6 ao PlayStation 5 e Xbox Series X|S , em 19 de novembro. Desde então, o título apresentou um crescimento expressivo no número de jogadores simultâneos na Steam: Em apenas dez dias, o pico diário de jogadores mais do que dobrou. O recorde anterior havia sido registrado em fevereiro de 2025, quando Red Dead Redemption 2 chegou perto de alcançar a marca de 100 mil jogadores simultâneos. O novo resultado demonstra a longevidade comercial do título, lançado originalmente para consoles em outubro de 2018. Uma das possíveis explicações para o aumento na popularidade de Red Dead Redemption 2 é justamente a ausência de GTA 6 nos computadores. Enquanto aguardam a chegada do novo título da Rockstar, jogadores de PC podem estar retornando à aventura de Arthur Morgan ou experimentando o jogo pela primeira vez. Entretanto, outro fator importante é o preço. Red Dead Redemption 2 está disponível com 75% de desconto na Steam até 7 de dezembro, o que também pode ter contribuído para atrair novos jogadores. Não há dados suficientes para determinar quanto do crescimento está diretamente relacionado ao lançamento de GTA 6 ou à promoção. Até o momento, a Rockstar Games não anunciou oficialmente uma data de lançamento de GTA 6 para computadores. Rumores mencionados pelo PC Games apontam para uma possível estreia no primeiro trimestre de 2027, mas a informação não foi confirmada pela desenvolvedora. O lançamento posterior de versões para PC não é uma novidade na estratégia da Rockstar. GTA 5 e Red Dead Redemption 2 também chegaram inicialmente aos consoles antes de serem disponibilizados para computadores. Enquanto GTA 6 permanece restrito ao PS5 e ao Xbox Series X|S, o novo recorde de Red Dead Redemption 2 mostra que os títulos anteriores da Rockstar continuam atraindo jogadores, mesmo anos após seus lançamentos. Amazon Prime também é feito para jogadores! Todo mês, obtenha itens exclusivos, jogos grátis, uma assinatura gratuita na Twitch.tv e muito mais com sua assinatura Prime . Clique aqui para um teste gratuito de 30 dias . Rachele Victoria é formada em Letras, MBA em Inovação e atua há 10 anos com comunicação e conteúdo gamer.",
-          "image": "https://img.odcdn.com.br/wp-content/uploads/2026/11/Red-dead-redemption-ii-Playstation-1.jpg"
-        },
-        {
           "name": "Voxel",
           "owner": "nzn",
           "url": "https://www.estadao.com.br/tecmundo/voxel/red-dead-redemption-2-bate-recorde-de-jogadores-na-steam-apos-lancamento-de-gta-6/",
           "title": "Red Dead Redemption 2 bate recorde de jogadores na Steam após lançamento de GTA 6",
           "published_at": "2026-11-30T23:15:00+00:00",
           "kind": "press",
-          "text": "GTA 6 é bom? Confira a review do aguardado Grand Theft Auto VI Enquanto a comunidade de PC aguarda novidades sobre uma versão oficial de GTA 6 para a plataforma, muitos jogadores estão voltando a um dos grandes sucessos anteriores da Rockstar. Com isso, Red Dead Redemption 2 registrou seu maior número de usuários simultâneos na Steam desde que chegou aos computadores, em 2019. O jogo de faroeste ultrapassou a marca de 100 mil jogadores conectados ao mesmo tempo no último fim de semana. O crescimento acontece poucos dias após a estreia de GTA 6 , em 19 de novembro, e também coincide com uma promoção especial de Black Friday na plataforma da Valve. De acordo com dados do SteamDB , Red Dead Redemption 2 alcançou um pico de 97.928 jogadores simultâneos no sábado. Já no domingo, o número subiu para 105.033 usuários —estabelecendo um novo recorde para o título na plataforma. Essa foi a primeira vez que o jogo ultrapassou a marca de 100 mil jogadores simultâneos na Steam. O resultado também supera todos os picos registrados desde o lançamento da versão para PC, em novembro de 2019. Parte desse crescimento pode ser explicada pela promoção de Black Friday da loja. Atualmente, a edição padrão de Red Dead Redemption 2 está com 75% de desconto, enquanto a Ultimate Edition recebeu uma redução de 80%. Ambas as ofertas ficarão disponíveis até o dia 7 de dezembro. Com a mobilização dos jogadores, o jogo chegou à quinta posição entre os títulos mais vendidos da Steam, ficando à frente de produções como EA Sports FC 27 , Baldur’s Gate 3 e Crimson Desert . Ainda assim, os dados indicam que o aumento de jogadores já vinha acontecendo desde a chegada de GTA 6 — sugerindo que a promoção não foi o único fator responsável pelo recorde. Até o momento, a Rockstar não confirmou quando GTA 6 será lançado para PC . No entanto, considerando o histórico da desenvolvedora, existe a possibilidade de que a versão para computadores chegue depois das edições de console, como aconteceu com outros jogos do estúdio. Em entrevista ao podcast Kiwi Talkz , o ex-produtor da Rockstar, John Ricchio, que trabalhou em Red Dead Redemption , Max Payne 3 e GTA 5 , explicou que a empresa costuma priorizar os consoles durante o desenvolvimento. Segundo ele, essa estratégia permite que a equipe trabalhe primeiro com as limitações de hardware e depois adapte o projeto para computadores. “É sempre melhor começar com as restrições e depois expandir, porque reduzir é muito mais difícil do que expandir”, explicou Ricchio. O desenvolvedor também comentou que otimizar um jogo para um hardware mais limitado costuma ser mais complicado do que aproveitar recursos adicionais disponíveis em outras plataformas. Enquanto a Rockstar não anuncia uma versão oficial para computadores, grupos de modders continuam trabalhando em maneiras de executar GTA 6 no PC. As iniciativas ganharam força depois que o vazador CyberLeek compartilhou nas redes sociais um suposto executável da versão de Xbox do jogo . Uma das iniciativas que avançaram nesse processo é o ScarlettPort , projeto que adapta os arquivos da versão de Xbox para permitir a execução em computadores. A ferramenta já conta com uma versão pública e pode ser utilizada sem que seja necessário compilar os arquivos manualmente. A versão 0.5.2 trouxe melhorias na inicialização, no carregamento de cenários e na compilação de shaders. Em testes com uma AMD Radeon RX 9060 XT, o projeto apresentou uma taxa de quadros mediana entre 18,9 e 22 FPS, além de oferecer suporte aprimorado a mouse, teclado e controles DualSense e DualShock 4. Apesar dos avanços, o ScarlettPort ainda está em desenvolvimento e exige uma cópia da versão de Xbox Series X de GTA 6 para funcionar. Lembrando que a ferramenta não inclui os arquivos originais do jogo — e a iniciativa não representa um lançamento oficial da Rockstar para PC. E você, já está jogando GTA 6 ou aproveitando Red Dead Redemption 2 no PC enquanto a aventura de Jason e Lucia não chega à plataforma? Conte pra a gente nas redes sociais do VOXL ! Windows 11: atualização 27H2 prepara PCs para criptografia pós-quântica; entenda Pornô gerado por IA: entenda os perigos por trás do DeepNude WhatsApp ganha chave de segurança para controlar quem pode te mandar mensagens Aumento nos ataques cibernéticos com IA sobrecarrega empresas de segurança digital O motivo que fez uma IA da Anthropic a chantagear um funcionário",
+          "text": "GTA 6 é bom? Confira a review do aguardado Grand Theft Auto VI Enquanto a comunidade de PC aguarda novidades sobre uma versão oficial de GTA 6 para a plataforma, muitos jogadores estão voltando a um dos grandes sucessos anteriores da Rockstar. Com isso, Red Dead Redemption 2 registrou seu maior número de usuários simultâneos na Steam desde que chegou aos computadores, em 2019. O jogo de faroeste ultrapassou a marca de 100 mil jogadores conectados ao mesmo tempo no último fim de semana. O crescimento acontece poucos dias após a estreia de GTA 6 , em 19 de novembro, e também coincide com uma promoção especial de Black Friday na plataforma da Valve. De acordo com dados do SteamDB , Red Dead Redemption 2 alcançou um pico de 97.928 jogadores simultâneos no sábado. Já no domingo, o número subiu para 105.033 usuários —estabelecendo um novo recorde para o título na plataforma. Essa foi a primeira vez que o jogo ultrapassou a marca de 100 mil jogadores simultâneos na Steam. O resultado também supera todos os picos registrados desde o lançamento da versão para PC, em novembro de 2019. Parte desse crescimento pode ser explicada pela promoção de Black Friday da loja. Atualmente, a edição padrão de Red Dead Redemption 2 está com 75% de desconto, enquanto a Ultimate Edition recebeu uma redução de 80%. Ambas as ofertas ficarão disponíveis até o dia 7 de dezembro. Com a mobilização dos jogadores, o jogo chegou à quinta posição entre os títulos mais vendidos da Steam, ficando à frente de produções como EA Sports FC 27 , Baldur’s Gate 3 e Crimson Desert . Ainda assim, os dados indicam que o aumento de jogadores já vinha acontecendo desde a chegada de GTA 6 — sugerindo que a promoção não foi o único fator responsável pelo recorde. Até o momento, a Rockstar não confirmou quando GTA 6 será lançado para PC . No entanto, considerando o histórico da desenvolvedora, existe a possibilidade de que a versão para computadores chegue depois das edições de console, como aconteceu com outros jogos do estúdio. Em entrevista ao podcast Kiwi Talkz , o ex-produtor da Rockstar, John Ricchio, que trabalhou em Red Dead Redemption , Max Payne 3 e GTA 5 , explicou que a empresa costuma priorizar os consoles durante o desenvolvimento. Segundo ele, essa estratégia permite que a equipe trabalhe primeiro com as limitações de hardware e depois adapte o projeto para computadores. “É sempre melhor começar com as restrições e depois expandir, porque reduzir é muito mais difícil do que expandir”, explicou Ricchio. O desenvolvedor também comentou que otimizar um jogo para um hardware mais limitado costuma ser mais complicado do que aproveitar recursos adicionais disponíveis em outras plataformas. Enquanto a Rockstar não anuncia uma versão oficial para computadores, grupos de modders continuam trabalhando em maneiras de executar GTA 6 no PC. As iniciativas ganharam força depois que o vazador CyberLeek compartilhou nas redes sociais um suposto executável da versão de Xbox do jogo . Uma das iniciativas que avançaram nesse processo é o ScarlettPort , projeto que adapta os arquivos da versão de Xbox para permitir a execução em computadores. A ferramenta já conta com uma versão pública e pode ser utilizada sem que seja necessário compilar os arquivos manualmente. A versão 0.5.2 trouxe melhorias na inicialização, no carregamento de cenários e na compilação de shaders. Em testes com uma AMD Radeon RX 9060 XT, o projeto apresentou uma taxa de quadros mediana entre 18,9 e 22 FPS, além de oferecer suporte aprimorado a mouse, teclado e controles DualSense e DualShock 4. Apesar dos avanços, o ScarlettPort ainda está em desenvolvimento e exige uma cópia da versão de Xbox Series X de GTA 6 para funcionar. Lembrando que a ferramenta não inclui os arquivos originais do jogo — e a iniciativa não representa um lançamento oficial da Rockstar para PC. E você, já está jogando GTA 6 ou aproveitando Red Dead Redemption 2 no PC enquanto a aventura de Jason e Lucia não chega à plataforma? Conte pra a gente nas redes sociais do VOXL ! Estapar sofre ataque cibernético e expõe cartões de crédito e identidade de clientes Windows 11: atualização 27H2 prepara PCs para criptografia pós-quântica; entenda Pornô gerado por IA: entenda os perigos por trás do DeepNude Loja da Havaianas na Shopee libera cupons e ofertas exclusivas Site vaza as quatro cores disponíveis para o Galaxy S27",
           "image": "https://www.estadao.com.br/resizer/v2/A265Q2DAUBKNXJBWZN6IQTDW2Y.jpg?quality=80&auth=adcabbc6c761f3f41b51d604f073e11a77effe3796e18761b7978a6dfcb38cfc&width=1200&height=630&focal=685,267"
-        }
-      ]
-    },
-    {
-      "story_id": "fcaad140474332ed",
-      "title": "Phantom Blade Zero’s Next Chapter Is Already In The Works",
-      "summary": "Phantom Blade Zero had its work cut out for it when it launched in a packed October, but S-Game's action-heavy title proved a big commercial and critical hit . Unsurprisingly, the studio is working on new Phantom Blade Zero content, though it hasn't specified what form that will take. \"Phantom Blade Zero has laid a solid foundation for an original IP,\" creative director Soulframe Liang wrote in a...",
-      "owners": [
-        "fandom",
-        "future-plc",
-        "keleops",
-        "ziff-davis"
-      ],
-      "primary_owners": [],
-      "fingerprints": [
-        "1299792014942d81",
-        "99e19ea8f48b0e6e",
-        "7a1386feb1a060a8",
-        "305248e8712de96b"
-      ],
-      "sources": [
-        {
-          "name": "GameSpot",
-          "owner": "fandom",
-          "url": "https://www.gamespot.com/articles/phantom-blade-zero-next-chapter-is-already-in-the-works/",
-          "title": "Phantom Blade Zero’s Next Chapter Is Already In The Works",
-          "published_at": "2026-12-01T10:42:52+00:00",
-          "kind": "press",
-          "text": "",
-          "image": ""
-        },
-        {
-          "name": "Eurogamer",
-          "owner": "ziff-davis",
-          "url": "https://www.eurogamer.net/phantom-blade-zero-new-gameplay-content-stories",
-          "title": "Phantom Blade Zero director confirms \"new gameplay content\" is on the way as studio celebrates first-month sales 'exceeding expectations'",
-          "published_at": "2026-11-30T20:12:00+00:00",
-          "kind": "press",
-          "text": "Phantom Blade Zero game director Qiwei Liang has thanked players after first-month sales of the action-RPG \"exceeded\" developer S-Game's expectations, promising \"new gameplay content\" and additional stories are on the way. Liang (who also goes by the name Soulframe Liang) shared the update in a lengthy post on social media , highlighting some of Phantom Blade Zero's post-launch accomplishments. These include a 4.77 user rating on PS5, a 95 percent positive user rating on Steam after over 250,000 reviews, and a peak of 810,000 players on Valve's platform. Liang noted that over 100,000 players are still regularly playing on Steam, writing, \"After more than a decade of making and running live service mobile games, I never imagined that our best long-term player retention would come from a premium single-player game\". Elsewhere, Liang highlighted Phantom Blade Zero's 50 percent completion rate, adding, \"It tells us that the care we put into this game, and what we hoped to achieve with its design, have been seen and appreciated. We're deeply grateful to every one of you. \"There's plenty in Phantom Blade Zero that we could have done better, \" he continued. \"Some ideas never fully came together because we lacked the people, the experience, or budget to realise them as intended. But I believe players have clearly seen the change we're trying to make: rethinking the action genre from the ground up so everyone can enjoy its thrills and sense of accomplishment on equal terms.\" \"All of this is just the beginning, Phantom Blade Zero has laid a solid foundation for an original IP,\" Liang wrote later in the statement, adding \"Just a month ago, the Phantom World and its characters were unknown to most players.\" So what does the positive response mean for the future of Phantom Blade Zero? Liang says the studio will \"keep improving and polishing\" the experience, and - perhaps more excitingly for fans - that \"new gameplay content is already in development.\" Furthermore, \"the stories of Phantom Blade will continue to unfold\". Whether Liang means as part of the in-development content, or in a broader sense, remains to be seen. Eurogamer applauded Phantom Blade Zero's \"wonderfully fluid and cinematic kung fu-style combat\" in our review , despite some balance and quality issues.",
-          "image": "https://assetsio.gnwcdn.com/2-(1)-(1).png?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
-        },
-        {
-          "name": "Kotaku",
-          "owner": "keleops",
-          "url": "https://kotaku.com/phantom-blade-zero-already-has-new-gameplay-content-in-development-the-stories-of-phantom-blade-will-continue-to-unfold-2001001970",
-          "title": "Phantom Blade Zero Already Has ‘New Gameplay Content’ In Development: ‘The Stories Of Phantom Blade Will Continue To Unfold’",
-          "published_at": "2026-11-30T20:18:15+00:00",
-          "kind": "press",
-          "text": "Phantom Blade Zero came out a month ago. Despite Grand Theft Auto 6 releasing just weeks later, the debut martial arts action-RPG from S-Game Studio has stuck around. On Steam, where GTA 6 isn’t yet available, Phantom Blade Zero is still posting daily peak concurrent player counts over 100,000. S-Game now says more content is already in development. “We’ll keep improving and polishing Phantom Blade Zero ,” CEO Soulframe Liang wrote in a letter to fans on November 30. “New gameplay content is already in development, and the stories of Phantom Blade will continue to unfold. Wuxia and kung fu cinema have always been at the heart of Phantom Blade. I believe its stories and characters can stay with players around the world for years to come.” New gameplay content is already in development, and the stories of Phantom Blade will continue to unfold pic.twitter.com/NydweiECVV — Phantom Blade Zero (@pbzero_official) November 30, 2026 While he didn’t specify if this means DLC is coming for Phantom Blade Zero , or merely that we’ll eventually get a sequel, it seems pretty clear that S-Game is invested in building on top of the game’s already very successful foundation for new releases set in that world. Liang noted that the game already has over 250,000 reviews on Steam with a rating that went from 79 percent positive at launch to 96 percent positive a month later. He added that 50 percent of all players have completed the more than 30 hour adventure. “There’s plenty in Phantom Blade Zero that we could have done better,” Liang wrote. “Some ideas never fully came together because we lacked the people, experience, or budget to realize them as we intended. But I believe players have clearly seen the change we’re trying to make: rethinking the action genre from the ground up, so everyone can enjoy its thrills and sense of accomplishment on equal terms.” Donât miss the latest reviews, news and tips. Sign up for our free newsletter. S-Gameâs character action title is the very definition of something great being dragged below the surface by smaller grievances The debut action-RPG from S-Game is living up to its pre-release hype It's currently rated the best action game of 2026 S-Game is finally nearing the release of Phantom Blade Zero , and as part of previewing it one last time, I discovered this game has a whole lot of history The live chat, and then the post-stream comments, were of one furious voice Pre-orders for S-Games Phantom Blade Zero went live last night, but a physical version of the pre-order is nowhere to be found",
-          "image": "https://kotaku.com/app/uploads/2026/10/phantom-blade-0-header-1200x675.jpg"
-        },
-        {
-          "name": "GamesRadar",
-          "owner": "future-plc",
-          "url": "https://www.gamesradar.com/games/action-rpg/phantom-blade-zero-sales-far-exceeded-expectations-new-content-is-already-in-development/",
-          "title": "Phantom Blade Zero sales \"far exceeded\" expectations, new content is \"already in development\"",
-          "published_at": "2026-11-30T20:25:58+00:00",
-          "kind": "press",
-          "text": "Phantom Blade Zero DLC of some kind is expected Phantom Blade Zero creative director \"Soulframe\" Liang says early sales of the wuxia action RPG have \"far exceeded our expectations,\" and developer S-Game hopes to keep that momentum going with new content \"already in development.\" Liang discusses Phantom Blade Zero's launch in a lengthy post shared on Twitter. \"First-month sales have far exceeded our expectations, but that's not what I want to focus on today,\" he begins. \"Mostly because any sales figures would look tiny next to GTA 6.\" We know GTA 6 sold 32.5 million copies before it was even released , and analyst estimates put its total launch window sales north of 40 or even 50 million copies . Phantom Blade Zero isn't in the same weight class – really, no other game is – but S-Game also didn't spend nearly as much time or money on development, so its sales face dramatically different comparisons. On Steam alone, SteamDB estimates collectively put Phantom Blade Zero at 3.5 million to 5.5 million sales. In his post, Liang examines PC as a major platform for the game. Three days after launch, S-Game reported 4 million copies sold total . \"We've passed 250,000 Steam reviews across all languages, with positive reviews climbing from 79% at launch to 95% today,\" he observes. \"Our PS5 rating has held steady at 4.77. Peak concurrent players on Steam grew from 710,000 on day one to 730,000, then 780,000, then 810,000, and finally 830,000. Even now, a month later, our daily peak still exceeds 100,000 players.\" Much like Shift Up's Stellar Blade, Phantom Blade Zero is an ambitious full-fat action game from a studio known for mobile releases. Liang jokes that \"I never imagined that our best long-term player retention would come from a premium single-player game.\" After this successful launch, Liang reckons S-game \"has laid a solid foundation for an original IP.\" He says \"the stories of Phantom Blade will continue to unfold,\" with Phantom Blade Zero itself expecting \"new gameplay content.\" When this content will arrive, and whether it's a free or paid DLC, new bosses or weapons, or an alternative mode like boss rush, remains to be seen. But Phantom Blade Zero has clearly been a roaring success for S-Game. Weekly digests, tales from the communities you love, and more Our Phantom Blade Zero review calls it \"a GOTY contender with combat that looks as good as it feels.\" Austin has been a game journalist for 12 years, having freelanced for the likes of PC Gamer, Eurogamer, IGN, Sports Illustrated, and more while finishing his journalism degree. He's been with GamesRadar+ since 2019. They've yet to realize his position is a cover for his career-spanning Destiny column, and he's kept the ruse going with a lot of news and the occasional feature, all while playing as many roguelikes as possible. You must confirm your public display name before commenting Please logout and then login again, you will then be prompted to enter your display name.",
-          "image": "https://cdn.mos.cms.futurecdn.net/xrF4t8wBAZKyJMgFyeuYjh-1920-80.jpg"
-        }
-      ]
-    },
-    {
-      "story_id": "34bdcb7a08c21a45",
-      "title": "GTA 6 recebe segundo patch oficial com muitas correções",
-      "summary": "GTA 6 completa pouco mais de 10 dias nas lojas com uma lista extensa de atualizações",
-      "owners": [
-        "adrenaline",
-        "gameblast",
-        "nzn"
-      ],
-      "primary_owners": [],
-      "fingerprints": [
-        "9fd4e0ccf9c53f5a",
-        "f50914c661a8c35a",
-        "38824a245074e1e1"
-      ],
-      "sources": [
-        {
-          "name": "Adrenaline",
-          "owner": "adrenaline",
-          "url": "https://www.adrenaline.com.br/games/gta-6-recebe-segundo-patch-oficial-com-muitas-correcoes/",
-          "title": "GTA 6 recebe segundo patch oficial com muitas correções",
-          "published_at": "2026-11-30T12:11:08+00:00",
-          "kind": "press",
-          "text": "Roda a 30 FPS, mas com melhorias notáveis… desta vez GTA 6: configurações gráficas nos consoles vazam e revelam Ray Tracing Ultra no PS5 Pro",
-          "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/11/GTA-6-Patch-Oficial-Melhorias.jpeg"
-        },
-        {
-          "name": "Voxel",
-          "owner": "nzn",
-          "url": "https://www.estadao.com.br/tecmundo/voxel/gta-6-ganha-atualizacao-com-melhorias-e-correcao-de-mais-de-120-bugs-veja-notas-do-update/",
-          "title": "GTA 6 ganha atualização com melhorias e correção de mais de 120 bugs; veja notas do update",
-          "published_at": "2026-11-30T19:15:00+00:00",
-          "kind": "press",
-          "text": "GTA 6 é bom? Confira a review do aguardado Grand Theft Auto VI A Rockstar lançou, nesta segunda-feira (30), uma nova atualização para GTA 6 que corrige mais de 120 bugs e problemas identificados pelos jogadores. O update, que já está disponível para PS5 e Xbox Series X|S, leva o jogo à versão 930.087.001 e ocupa pouco mais de 1 GB no armazenamento. Entre as principais mudanças estão correções de falhas que poderiam impedir o avanço na campanha, bloquear missões opcionais ou até deixar atividades da história indisponíveis. A desenvolvedora também realizou ajustes em diferentes sistemas do jogo, incluindo comportamento de NPCs, gráficos, veículos e interface. Segundo a Rockstar, o pacote resolve “um número significativo de problemas em todos os capítulos que estavam bloqueando o progresso”. A atualização também traz uma correção específica para a taxa de quadros nos consoles Xbox Series X e S. Uma das correções mais importantes do update envolve um problema que fazia GTA 6 apresentar uma taxa de quadros incorreta nos consoles da Microsoft após o jogador retomar a partida. A falha estava relacionada ao recurso Quick Resume — que permite continuar um jogo sem precisar iniciá-lo novamente. O problema aparentemente podia ser provocado ao acessar as configurações do Xbox e alterar a taxa de atualização do console antes de retornar ao jogo pelo Quick Resume. Em determinadas situações, isso fazia GTA 6 rodar a 60 quadros por segundo de forma acelerada, consequentemente afetando a velocidade da experiência. A Rockstar confirmou que corrigiu a falha nas notas oficiais da atualização. O pacote também resolve problemas de travamento, progressão climática, colisões, texturas e outros erros que poderiam comprometer diferentes partes da campanha. Além das correções relacionadas à progressão e à taxa de quadros, a Rockstar também realizou ajustes em praticamente todos os sistemas de GTA 6 . O pacote inclui melhorias na inteligência artificial, no comportamento dos personagens, na física dos veículos e em outros elementos visuais do game. A lista completa é bastante extensa, mas alguns dos principais destaques envolvem falhas que poderiam prejudicar missões, causar travamentos ou impedir o funcionamento adequado de recursos importantes. Confira as principais mudanças: A Rockstar também corrigiu falhas específicas em missões, como problemas na atividade “Catering Truck”, que poderia aparecer duplicada após reiniciar o jogo. Outros ajustes envolvem o desaparecimento de marcadores no mapa, itens de roupa de Lucia e conteúdos da Ultimate Edition. A nova atualização chega poucos dias depois de outro pacote de correções, lançado logo após a estreia do jogo . E você, já está jogando GTA 6 ? O que está achando da experiência até agora? Conte pra gente nas redes sociais do VOXL ! Essa matéria não é patrocinada, mas contém links de parceiros. O TecMundo pode ganhar comissão pelas vendas geradas por meio desses links. Reiteramos nosso compromisso em indicar apenas produtos e promoções curados e selecionados pelos nossos especialistas, sempre levando em consideração a experiência dos nossos leitores. Windows 11: atualização 27H2 prepara PCs para criptografia pós-quântica; entenda Pornô gerado por IA: entenda os perigos por trás do DeepNude Aumento nos ataques cibernéticos com IA sobrecarrega empresas de segurança digital WhatsApp ganha chave de segurança para controlar quem pode te mandar mensagens uTorrent: como adicionar mais provedores de pesquisa na busca",
-          "image": "https://www.estadao.com.br/resizer/v2/P6YOTTBBRRDY3IQ64SLDB5UAGM.jpg?quality=80&auth=ff0f490abc0b98e4bf8f7a9387920f8f2710c3373705c2ca9a56b459a39dce1d&width=1200&height=630&focal=968,349"
-        },
-        {
-          "name": "GameBlast",
-          "owner": "gameblast",
-          "url": "https://www.gameblast.com.br/2026/11/gta-vi-recebe-nova-atualizacao-com-cerca-de-120-correcoes-de-bugs-e-melhorias-de-estabilidade.html",
-          "title": "GTA VI recebe nova atualização com cerca de 120 correções de bugs e melhorias de estabilidade",
-          "published_at": "2026-11-30T23:15:40+00:00",
-          "kind": "press",
-          "text": "O novo pacote corrige erros que bloqueavam missões e aprimora a inteligência artificial do jogo.",
-          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBjSzkNAhjkDrfQlurfle2ov3UJvFwPso0f3ME4ZnHA9MkNePmwgvzXTDGf5Fw42IuZoUWeHi9tyXr82QciQSgn7CzN0xcdSSp04HZ5JCHCsKVxSrBJRJbfRKrOAL3rYuBibG7cxPVMaLzy5Qn1oEe0DUlPkrI4wiihW4hZ6qfUKZ-hAYtKhMWq6gWFUQw/w1200-h630-p-k-no-nu/grand-theft-auto-vi-the-launch-gallery-new-screenshots-v0-DVJccLSzYeh5y4WmMTyCMZ6jldpuxVW0BL6xv3yhSlM.jpeg"
         }
       ]
     },
@@ -258,6 +198,54 @@
       ]
     },
     {
+      "story_id": "fcaad140474332ed",
+      "title": "Phantom Blade Zero’s Next Chapter Is Already In The Works",
+      "summary": "Phantom Blade Zero had its work cut out for it when it launched in a packed October, but S-Game's action-heavy title proved a big commercial and critical hit . Unsurprisingly, the studio is working on new Phantom Blade Zero content, though it hasn't specified what form that will take. \"Phantom Blade Zero has laid a solid foundation for an original IP,\" creative director Soulframe Liang wrote in a...",
+      "owners": [
+        "fandom",
+        "future-plc",
+        "ziff-davis"
+      ],
+      "primary_owners": [],
+      "fingerprints": [
+        "1299792014942d81",
+        "99e19ea8f48b0e6e",
+        "305248e8712de96b"
+      ],
+      "sources": [
+        {
+          "name": "GameSpot",
+          "owner": "fandom",
+          "url": "https://www.gamespot.com/articles/phantom-blade-zero-next-chapter-is-already-in-the-works/",
+          "title": "Phantom Blade Zero’s Next Chapter Is Already In The Works",
+          "published_at": "2026-12-01T10:42:52+00:00",
+          "kind": "press",
+          "text": "",
+          "image": ""
+        },
+        {
+          "name": "Eurogamer",
+          "owner": "ziff-davis",
+          "url": "https://www.eurogamer.net/phantom-blade-zero-new-gameplay-content-stories",
+          "title": "Phantom Blade Zero director confirms \"new gameplay content\" is on the way as studio celebrates first-month sales 'exceeding expectations'",
+          "published_at": "2026-11-30T20:12:00+00:00",
+          "kind": "press",
+          "text": "Phantom Blade Zero game director Qiwei Liang has thanked players after first-month sales of the action-RPG \"exceeded\" developer S-Game's expectations, promising \"new gameplay content\" and additional stories are on the way. Liang (who also goes by the name Soulframe Liang) shared the update in a lengthy post on social media , highlighting some of Phantom Blade Zero's post-launch accomplishments. These include a 4.77 user rating on PS5, a 95 percent positive user rating on Steam after over 250,000 reviews, and a peak of 810,000 players on Valve's platform. Liang noted that over 100,000 players are still regularly playing on Steam, writing, \"After more than a decade of making and running live service mobile games, I never imagined that our best long-term player retention would come from a premium single-player game\". Elsewhere, Liang highlighted Phantom Blade Zero's 50 percent completion rate, adding, \"It tells us that the care we put into this game, and what we hoped to achieve with its design, have been seen and appreciated. We're deeply grateful to every one of you. \"There's plenty in Phantom Blade Zero that we could have done better, \" he continued. \"Some ideas never fully came together because we lacked the people, the experience, or budget to realise them as intended. But I believe players have clearly seen the change we're trying to make: rethinking the action genre from the ground up so everyone can enjoy its thrills and sense of accomplishment on equal terms.\" \"All of this is just the beginning, Phantom Blade Zero has laid a solid foundation for an original IP,\" Liang wrote later in the statement, adding \"Just a month ago, the Phantom World and its characters were unknown to most players.\" So what does the positive response mean for the future of Phantom Blade Zero? Liang says the studio will \"keep improving and polishing\" the experience, and - perhaps more excitingly for fans - that \"new gameplay content is already in development.\" Furthermore, \"the stories of Phantom Blade will continue to unfold\". Whether Liang means as part of the in-development content, or in a broader sense, remains to be seen. Eurogamer applauded Phantom Blade Zero's \"wonderfully fluid and cinematic kung fu-style combat\" in our review , despite some balance and quality issues.",
+          "image": "https://assetsio.gnwcdn.com/2-(1)-(1).png?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+        },
+        {
+          "name": "GamesRadar",
+          "owner": "future-plc",
+          "url": "https://www.gamesradar.com/games/action-rpg/phantom-blade-zero-sales-far-exceeded-expectations-new-content-is-already-in-development/",
+          "title": "Phantom Blade Zero sales \"far exceeded\" expectations, new content is \"already in development\"",
+          "published_at": "2026-11-30T20:25:58+00:00",
+          "kind": "press",
+          "text": "Phantom Blade Zero DLC of some kind is expected Phantom Blade Zero creative director \"Soulframe\" Liang says early sales of the wuxia action RPG have \"far exceeded our expectations,\" and developer S-Game hopes to keep that momentum going with new content \"already in development.\" Liang discusses Phantom Blade Zero's launch in a lengthy post shared on Twitter. \"First-month sales have far exceeded our expectations, but that's not what I want to focus on today,\" he begins. \"Mostly because any sales figures would look tiny next to GTA 6.\" We know GTA 6 sold 32.5 million copies before it was even released , and analyst estimates put its total launch window sales north of 40 or even 50 million copies . Phantom Blade Zero isn't in the same weight class – really, no other game is – but S-Game also didn't spend nearly as much time or money on development, so its sales face dramatically different comparisons. On Steam alone, SteamDB estimates collectively put Phantom Blade Zero at 3.5 million to 5.5 million sales. In his post, Liang examines PC as a major platform for the game. Three days after launch, S-Game reported 4 million copies sold total . \"We've passed 250,000 Steam reviews across all languages, with positive reviews climbing from 79% at launch to 95% today,\" he observes. \"Our PS5 rating has held steady at 4.77. Peak concurrent players on Steam grew from 710,000 on day one to 730,000, then 780,000, then 810,000, and finally 830,000. Even now, a month later, our daily peak still exceeds 100,000 players.\" Much like Shift Up's Stellar Blade, Phantom Blade Zero is an ambitious full-fat action game from a studio known for mobile releases. Liang jokes that \"I never imagined that our best long-term player retention would come from a premium single-player game.\" After this successful launch, Liang reckons S-game \"has laid a solid foundation for an original IP.\" He says \"the stories of Phantom Blade will continue to unfold,\" with Phantom Blade Zero itself expecting \"new gameplay content.\" When this content will arrive, and whether it's a free or paid DLC, new bosses or weapons, or an alternative mode like boss rush, remains to be seen. But Phantom Blade Zero has clearly been a roaring success for S-Game. Weekly digests, tales from the communities you love, and more Our Phantom Blade Zero review calls it \"a GOTY contender with combat that looks as good as it feels.\" Austin has been a game journalist for 12 years, having freelanced for the likes of PC Gamer, Eurogamer, IGN, Sports Illustrated, and more while finishing his journalism degree. He's been with GamesRadar+ since 2019. They've yet to realize his position is a cover for his career-spanning Destiny column, and he's kept the ruse going with a lot of news and the occasional feature, all while playing as many roguelikes as possible. You must confirm your public display name before commenting Please logout and then login again, you will then be prompted to enter your display name.",
+          "image": "https://cdn.mos.cms.futurecdn.net/xrF4t8wBAZKyJMgFyeuYjh-1920-80.jpg"
+        }
+      ]
+    },
+    {
       "story_id": "3a65256017a67fb8",
       "title": "Next Week on XBOX: New Games for November 30 to December 4",
       "summary": "Welcome to Next Week on XBOX! In this weekly feature we cover all the games coming soon to XBOX Series X|S, XBOX One, XBOX on PC, and Game Pass! Get more details on these upcoming games below and click their profiles for further info (release dates subject to change). Let’s jump in! Hela: of Mice […] The post Next Week on XBOX: New Games for November 30 to December 4 appeared first on XBOX Wire .",
@@ -292,6 +280,53 @@
           "kind": "press",
           "text": "Xbox has revealed the first wave of games coming to Game Pass in December 2026, with The Outer Worlds 2, Schedule I, The Outlast Trials, and Doki Doki Literature Club Plus! among the additions. Microsoft announced the lineup on Tuesday, December 1, confirming that several games will join the Game Pass Premium library throughout the month, while others will be available on day one for subscribers. The Outer Worlds 2 is arguably the biggest addition in the first wave, arriving on December 2 for Cloud, Xbox Series X|S, handheld devices, and PC. The sequel from Obsidian Entertainment originally launched with Game Pass Ultimate and PC Game Pass, but will now also be available to Premium subscribers. Schedule I is another notable addition, arriving on December 10 for Cloud, Xbox Series X|S, and PC. The popular crime simulation game puts players in the role of a small-time drug dealer looking to build an empire in the fictional city of Hyland Point. Other additions include The Outlast Trials, which is available today for Game Pass Ultimate, Premium, and PC Game Pass subscribers, and The Precinct, which arrives on December 8. December’s first wave also includes several day-one releases. Hela: of Mice & Magic is available today, while FreeStyle Football 2 arrives on December 3, A Game About Digging A Hole Together launches on December 4, and There Are No Ghosts at the Grand enters Game Preview on December 9. Here’s the full list of games coming to Xbox Game Pass in December 2026 Wave 1: Microsoft also confirmed that several Bethesda expansions and DLC packs will be made available to Game Pass subscribers on December 17 as part of the company’s 40th anniversary celebrations. These include Starfield: Shattered Space, DOOM Eternal’s The Ancient Gods expansions, Wolfenstein II: The Freedom Chronicles Season Pass, Prey’s Mooncrash, The Evil Within Season Pass, and additional RAGE content. Additionally, Rainbow Six Siege players can jump into Operation Vital Signal, which introduces a remastered Doc, a new defender SMG, and changes to Ranked matchmaking. What do you think of the additions coming to Xbox Game Pass in December? Let us know down in the comments, and join the official Insider Gaming Discord server . In other news, read about EA using generative AI to add John Motson back into EA Sports FC 27 as a commentator. Also, don’t forget to sign up for our weekly newsletter . Mike has been covering the gaming industry since 2012, and has reported on some of the largest events in the industry while also working as an investigative reporter. Outside of…",
           "image": "https://insider-gaming.com/wp-content/uploads/2025/09/the-outer-worlds-2.jpg"
+        }
+      ]
+    },
+    {
+      "story_id": "f0074175502a6159",
+      "title": "Hack '95 será lançado para PC via Steam em 2027",
+      "summary": "Hack '95 , jogo de aventura e hacking baseado em cartas, será lançado em 2027 para PC (via Steam), anunciou a publicadora PQube em parceria com a desenvolvedora Village Studio. A equipe de desenvolvimento do jogo conta com profissionais veteranos da indústria que já trabalharam em empresas como Rovio, Disney, TikTok, SEGA e Adult Swim. O roteiro tem a supervisão de Keith Stuart, autor do...",
+      "owners": [
+        "gameblast",
+        "gematsu"
+      ],
+      "primary_owners": [],
+      "fingerprints": [
+        "b2f75912a5d49737",
+        "abf09f37aa3b3ca9",
+        "8123eda61e3059a3"
+      ],
+      "sources": [
+        {
+          "name": "GameBlast",
+          "owner": "gameblast",
+          "url": "https://www.gameblast.com.br/2026/11/hack-95-sera-lancado-para-pc-via-steam-em-2027.html",
+          "title": "Hack '95 será lançado para PC via Steam em 2027",
+          "published_at": "2026-11-30T13:35:44+00:00",
+          "kind": "press",
+          "text": "A aventura mistura hacking e batalhas de cartas em um sistema operacional fictício inspirado na internet dos anos 1990.",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhevvWBkJ5IuQ3OuSdGnotYRlYe96EEmSSqwIT3K6FGE88p6jyrXqBCXyAYqa1tLJWhv84V1dgecYd1yyUClrhHbimOfTmNlFDF81hatc-188KzorNrcSWnpf5tvf_EeahOZ-BLs5XY4L8UbPaUcFa8WC7dikRDf-yc6SLzLpgb-6zZB78UcnToI0rMPQ8/w1200-h630-p-k-no-nu/gameblast-hack-95-pc.jfif"
+        },
+        {
+          "name": "Gematsu",
+          "owner": "gematsu",
+          "url": "https://www.gematsu.com/2026/12/voivod-the-nuclear-warrior-launches-january-26-2027",
+          "title": "Voivod: The Nuclear Warrior launches January 26, 2027",
+          "published_at": "2026-12-01T13:42:04+00:00",
+          "kind": "press",
+          "text": "Metroidvania / side-scrolling action adventure game Voivod: The Nuclear Warrior will launch for PlayStation 5 , Xbox Series , Switch , and PC via Steam on January 26, 2027, developer Chaosmonger Studio announced. Here is an overview of the game, via Chaosmonger Studio: Inspired by the band’s dystopian, sci-fi universe, the game is a retro-style action-adventure, bringing the twisted world of Voivod’s music and concept albums to life in a unique interactive experience. Inspired by the band’s concept albums and classic gaming aesthetics, Voivod: The Nuclear Warrior immerses players in a post-apocalyptic world filled with biomechanical mutants, cybernetic fortresses, and war-torn wastelands. Featuring pixel-art visuals reminiscent of the golden era of action platformers, the game aims to capture both the intensity of classic run-and-gun combat and the depth of exploration found in Metroidvania titles. A Story Deeply Rooted in Voivod’s Universe In Voivod: The Nuclear Warrior , players assume the role of the Voivod, a warrior lost in a surreal nightmare. Due to his constantly mutating form, he has lost his head and is guided by his own disembodied mind, Nothingface. To escape his torment, he must traverse a fractured reality, collecting scattered fragments of his consciousness while battling bizarre entities drawn from Voivod’s legendary album artwork and sci-fi-infused narratives. To ensure an authentic representation of their artistic vision, Voivod is actively involved in the game’s development. The band will oversee the creative direction, ensuring that the world, characters, and music align perfectly with the band’s deep and intricate lore. Furthermore, each member of Voivod has a dedicated role in shaping the project: The game’s soundtrack will feature reworked versions of Voivod’s music from the band’s current lineup, carefully adapted to fit the early ‘90s video game aesthetic. The adaptation will be led by Canadian composer Yann Latour, who has previously collaborated with Chaosmonger Studio on multiple projects. Working closely with Daniel Mongrain, Yann will ensure that the soundtrack remains unmistakably Voivodian while embracing the retro-gaming soundscape. A Passionate Team Bringing the Vision to Life Voivod: The Nuclear Warrior is being developed by Nicola Piovesan and Chaosmonger Studio, a production company with over 20 years of experience in creating films and games. The name Chaosmonger itself is inspired by Voivod’s lyrics, further reinforcing the deep connection between the studio and the band. Nicola and Chaosmonger Studio previously created the acclaimed music video for Voivod’s Target Earth, a visually stunning 3D animation that captured the band’s aesthetic long before AI-generated content became mainstream. Bringing this ambitious project to life is a global effort, with talented artists and freelancers from around the world contributing to the development. Their combined expertise ensures that Voivod: The Nuclear Warrior will deliver an immersive, high-quality experience that pays tribute to Voivod’s legacy while appealing to both longtime fans and new players alike.",
+          "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Voivod-Dated_11-11-26.jpg"
+        },
+        {
+          "name": "GameBlast",
+          "owner": "gameblast",
+          "url": "https://www.gameblast.com.br/2026/12/voivod-the-nuclear-warrior-metroidvania-de-acao-sera-lancado-em-26-de-janeiro.html",
+          "title": "Voivod: The Nuclear Warrior, metroidvania de ação, será lançado em 26 de janeiro de 2027",
+          "published_at": "2026-12-01T20:35:49+00:00",
+          "kind": "press",
+          "text": "",
+          "image": ""
         }
       ]
     },
@@ -364,42 +399,6 @@
           "kind": "press",
           "text": "",
           "image": ""
-        }
-      ]
-    },
-    {
-      "story_id": "3966c7efeeec042f",
-      "title": "Arc Raiders PvE returns as a permanent map condition in December, after 86% of surveyed players asked for it to stay",
-      "summary": "Embark Studios' famously PvPvE extraction shooter Arc Raiders is adding a permanent PvE map condition next month, after the vast majority of surveyed players asked for a less aggressive way to play the game. Read more",
-      "owners": [
-        "insider-gaming",
-        "ziff-davis"
-      ],
-      "primary_owners": [],
-      "fingerprints": [
-        "b7425aa682b5ac1b",
-        "8d574dce350f71fb"
-      ],
-      "sources": [
-        {
-          "name": "Eurogamer",
-          "owner": "ziff-davis",
-          "url": "https://www.eurogamer.net/arc-raiders-pve-returns-permanent-map",
-          "title": "Arc Raiders PvE returns as a permanent map condition in December, after 86% of surveyed players asked for it to stay",
-          "published_at": "2026-11-30T17:59:30+00:00",
-          "kind": "press",
-          "text": "\"A lower-tension way to play ARC Raiders, between your PvPvE sessions.\" Embark Studios' famously PvPvE extraction shooter Arc Raiders is adding a permanent PvE map condition next month, after the vast majority of surveyed players asked for a less aggressive way to play the game. \"PvE returns on December 8th as a new major map condition called Ceasefire,\" the developer announced earlier today, while emphasising that it's \"not a separate mode\" and will always be live on at least one map on a rotating basis. \"Pick that map for PvE, or any other map for classic PvPvE.\" Ceasefire is balanced quite differently to regular Arc Raiders matches, too. Loot value is \"adjust downward a bit,\" the studio explained in a new blog post . \"The rarest drops are replaced with more instances of items one tier down,\" so an epic weapon drop in PvPvE would be replaced with two rare weapons in PvE, to account for the 90 to 95 percent of successful extractions Embark noticed during its test sessions. Ceasefire Arcs are also tougher to deal with, and there'll be fewer raiders in the session depending on the map. Embark is making it tougher to grief fellow players, as well - some bad apples got creative during the tests and found ways to knock players off ledges or block them from extracting. Many of the changes seen in Ceasefire come from Embark Studios' week-long PvE test from October, which saw the game's concurrent player numbers bounce back . \"Nearly half of all raids during the test were played in PvE and 86% of survey respondents want it to stay,\" the dev said, before noting that \"not everyone was convinced.\" Around 30% of surveyed raiders who prefer PvP said they felt neutral or against keeping the more peaceful mode around. Common player requests supposedly centered around \"bigger and harder Arcs, boss fights, co-op raids, multi-squad events and more story.\" Embark explained that raids and PvE-specific content are a sizable undertaking. While the developer is \"not ruling them out\" in the future, it's still thinking about what that content might look like without taking resources \"away from features that improve the whole game.\" \"There was a cost to classic PvPvE, too. Many of you noticed that when friendlier players moved to PvE, PvPvE lobbies got more aggressive and queues got longer, especially in smaller regions. Our data showed the same. Some of that was probably novelty since the test only ran for a week, and a lot of you wanted to try PvE while you could. Either way, classic PvPvE has to stay healthy, and it remains our primary focus,\" Embark said. \"As always, we listened to three things: the data, your feedback, and our gut. What stood out most was how you used PvE. Most of you didn't use it to replace PvPvE. You jumped in for a calmer raid to finish a quest, try a new weapon, or just enjoy the world, and then headed back for the intensity of a normal PvPvE round,\" it continued. \"That's what we want this version of PvE to be: a lower-tension way to play ARC Raiders, between your PvPvE sessions.\" Arc Raiders executive producer Aleksander Grøndal said he could eventually see the game being split into PvE and PvP modes .",
-          "image": "https://assetsio.gnwcdn.com/arc-raiders-headline.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
-        },
-        {
-          "name": "Insider Gaming",
-          "owner": "insider-gaming",
-          "url": "https://insider-gaming.com/arc-raiders-pve-map-condition-ceasefire-coming/",
-          "title": "When is PvE Coming to ARC Raiders? Ceasefire Map Condition, Explained",
-          "published_at": "2026-12-01T17:05:57+00:00",
-          "kind": "press",
-          "text": "Embark Studios has confirmed that ARC Raiders is getting PvE , but it’s not the deal that everyone was hoping for. Soon enough, there will be a PvE function in the hyper-popular extraction adventure title, and it’s going to be called ‘Ceasefire’, but how does it work, and when is it being added to the game? If you’re waiting and hoping to learn more about the PvE update coming to ARC Raiders, simply scroll down. I’ve mapped out everything you need to know. Ceasefire, the new PvE-based map condition , is coming to ARC Raiders on December 8th, 2026 . It’s set to arrive with a major update that will change the face of the game ( kind of ) for people who don’t want to face other players in gritty PvP battles, which is what you tend to get in the PvPvE world. Embark Studios hasn’t said what else is coming with the update that introduces Ceasefire, but there’s a festive event on the way that mirrors last year’s Flickering Flames LTE. PvE is coming back to Topside, but it’s not in the way that everyone wanted. ARC Raiders fans were hoping for a separate mode or a second character that they could use to play only PvE, but that’s absolutely not the case. Embark Studios has offered a ‘band-aid solution’ for anyone interested in PvE gameplay in the form of Ceasefire, a new map condition. This map condition is a permanent fixture that will rotate through the maps, which means when you log on, you’ll have to just deal with whatever map is currently available in the rotation. You’ll load up, load in, and explore a world without the risk of being attacked by other players. But the team at Embark Studios has made several changes to account for the new PvE setting. For instance, loot value has dropped, and it’ll be much harder to find Epic-tier items in ARC Raiders’ PvE raids. Additionally, ARC enemies have been made tougher and more plentiful, to account for how much easier it is to extract in PvE. Players can no longer grief as much as they did during the PvE test, but they can still steal your loot and rob your key rooms, so that’s something to watch out for. Aside from that, Embark Studios has advised that this is the ‘first step’ for PvE in ARC Raiders, so you can expect further changes. Are you looking forward to PvE arriving in ARC Raiders? Let us know your thoughts on the Insider Gaming Discord server . For more Insider Gaming coverage, check out the latest GTA 6 money glitch , and don’t forget to sign up for our free weekly newsletter Grant has been gaming for 30+ years and in the industry for 10+. You'll probably find him playing a post-apocalyptic game or an extraction shooter somewhere.",
-          "image": "https://insider-gaming.com/wp-content/uploads/2026/02/ARC-Raiders-Shared-Watch-1.jpg"
         }
       ]
     },
