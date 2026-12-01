@@ -18,7 +18,9 @@
     "query": "GTA 6 first person glitch",
     "alt": "Imagem de GTA 6 divulgada pelo IGN",
     "url": "https://assets-prd.ignimgs.com/2026/12/01/vintage-vice-city-pack-exclusive-looks-05-1796127531523.jpg?width=1280&format=jpg&auto=webp&quality=80",
-    "credit": "Imagem: IGN"
+    "credit": "Imagem: IGN",
+    "path": "/assets/img/menos-de-24-horas-apos-patch-da-rockstar-40678a52.jpg",
+    "source_url": ""
   },
   "sources": [
     {
@@ -40,7 +42,7 @@
       "title": "Just hours after Rockstar patched out a first-person glitch in GTA 6, intrepid players have found another one"
     }
   ],
-  "status": "draft",
+  "status": "published",
   "body": [
     {
       "type": "p",
@@ -107,5 +109,7 @@
       "text": "A Kotaku acredita que o novo método também deve ser corrigido, possivelmente em uma semana, já que muitos jogadores podem acionar a falha sem querer. A Rockstar não comentou o assunto até as publicações dos três veículos. A pergunta que o IGN deixa é se o estúdio continuará eliminando cada nova falha de primeira pessoa. A Pixelzada atualiza a matéria se houver correção ou anúncio oficial.",
       "items": []
     }
-  ]
+  ],
+  "published_at": "2026-12-01T16:40:28+00:00",
+  "updated_at": "2026-12-01T16:40:28+00:00"
 }

@@ -18,7 +18,9 @@
     "query": "Kirby and the World Beyond release date",
     "alt": "Cena do trailer de Kirby and the World Beyond com a data de lançamento",
     "url": "https://www.videogameschronicle.com/files/2026/12/Screenshot-2026-12-01-140146.jpg",
-    "credit": "Imagem: Video Games Chronicle"
+    "credit": "Imagem: Video Games Chronicle",
+    "path": "/assets/img/kirby-and-the-world-beyond-ganha-data-de-ce3ea91f.jpg",
+    "source_url": ""
   },
   "sources": [
     {
@@ -40,7 +42,7 @@
       "title": "Kirby and the World Beyond release date set for March, and will be on a Game Key Card"
     }
   ],
-  "status": "draft",
+  "status": "published",
   "body": [
     {
       "type": "p",
@@ -107,5 +109,7 @@
       "text": "A Pixelzada atualiza a matéria se a Nintendo divulgar novos detalhes.",
       "items": []
     }
-  ]
+  ],
+  "published_at": "2026-12-01T16:40:27+00:00",
+  "updated_at": "2026-12-01T16:40:27+00:00"
 }
