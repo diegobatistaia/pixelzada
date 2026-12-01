@@ -18,7 +18,9 @@
     "query": "Professor Layton Moon Princess Kaguya",
     "alt": "Arte do novo Professor Layton, com a princesa Kaguya em uma ponte sobre uma cidade japonesa à noite",
     "url": "https://www.videogameschronicle.com/files/2026/12/professor-layton-kaguya.jpg",
-    "credit": "Imagem: Video Games Chronicle"
+    "credit": "Imagem: Video Games Chronicle",
+    "path": "/assets/img/level-5-anuncia-novo-professor-layton-am-2584190c.jpg",
+    "source_url": ""
   },
   "sources": [
     {
@@ -40,7 +42,7 @@
       "title": "Level-5 Announces New Professor Layton Game Set In Japan"
     }
   ],
-  "status": "draft",
+  "status": "published",
   "body": [
     {
       "type": "p",
@@ -107,5 +109,7 @@
       "text": "Como o jogo está no começo, a Polygon diz que ainda não está claro se a Level-5 continuará usando IA, apesar da reação dos fãs. A Pixelzada atualiza a matéria se houver novos detalhes.",
       "items": []
     }
-  ]
+  ],
+  "published_at": "2026-12-01T18:39:23+00:00",
+  "updated_at": "2026-12-01T18:39:23+00:00"
 }
