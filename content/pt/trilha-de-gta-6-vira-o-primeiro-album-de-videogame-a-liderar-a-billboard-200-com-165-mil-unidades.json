@@ -18,7 +18,10 @@
     "query": "GTA 6 The Album Billboard 200",
     "alt": "Jason e Lucia, protagonistas de GTA 6, em imagem do jogo",
     "url": "https://assetsio.gnwcdn.com/Jason_and_Lucia_08.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-    "credit": "Imagem: GamesIndustry.biz"
+    "credit": "Imagem: GamesIndustry.biz",
+    "path": "/assets/img/trilha-de-gta-6-vira-o-primeiro-album-de-5eaece0e.jpg",
+    "source_url": "",
+    "foco": "50% 15%"
   },
   "sources": [
     {
@@ -40,7 +43,7 @@
       "title": "GTA 6 soundtrack becomes first video game album to ever top Billboard 200"
     }
   ],
-  "status": "draft",
+  "status": "published",
   "body": [
     {
       "type": "p",
@@ -107,5 +110,7 @@
       "text": "O PC Gamer ressalta ainda que, para quem joga no PC e ainda não pode rodar GTA 6, é possível ao menos ouvir a trilha. O álbum pode ser acessado a partir da página de música da Rockstar, que reúne links para as plataformas de streaming. A Pixelzada atualiza a matéria se a Billboard ou a Rockstar divulgarem novos números.",
       "items": []
     }
-  ]
+  ],
+  "published_at": "2026-12-01T16:08:08+00:00",
+  "updated_at": "2026-12-01T16:08:08+00:00"
 }

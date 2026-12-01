@@ -18,7 +18,9 @@
     "query": "Steam Next Fest February 2027 cancelled",
     "alt": "Logo do Steam Next Fest em arte ligada ao cancelamento da edição de fevereiro de 2027",
     "url": "https://assetsio.gnwcdn.com/steam-cancels-the-february-2027-next-fest-cover6b0df1f410960.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-    "credit": "Imagem: GamesIndustry.biz"
+    "credit": "Imagem: GamesIndustry.biz",
+    "path": "/assets/img/valve-cancela-o-steam-next-fest-de-fever-fb0c72ec.jpg",
+    "source_url": ""
   },
   "sources": [
     {
@@ -40,7 +42,7 @@
       "title": "Valve Cancels Steam Next Fest, Leaving Game Developers Scrambling"
     }
   ],
-  "status": "draft",
+  "status": "published",
   "body": [
     {
       "type": "p",
@@ -107,5 +109,7 @@
       "text": "A Polygon diz que a Valve pretende compartilhar detalhes das melhorias no futuro e espera estar pronta para a edição de junho. A Pixelzada atualiza a matéria quando a empresa divulgar novidades.",
       "items": []
     }
-  ]
+  ],
+  "published_at": "2026-12-01T16:08:08+00:00",
+  "updated_at": "2026-12-01T16:08:08+00:00"
 }
