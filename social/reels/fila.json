@@ -20017,7 +20017,7 @@
     "slug": "gta6-corte-caseoh",
     "data": "2026-12-01",
     "horario": "19:00",
-    "status": "agendado",
+    "status": "publicado",
     "estilo": "Dividido (modelo 1)",
     "legenda": "🎮 caseoh_ jogando GTA 6\n📺 twitch.tv/caseoh_\n\n#gta6 #gtavi #caseoh_ #pixelzada",
     "tentativas": 0,
@@ -20040,6 +20040,19 @@
       "motivo": "imagens mostram um streamer e cenas de gameplay com personagens vestidos com macacão completo",
       "por": "imagem",
       "em": "2026-11-21T11:45:25-03:00"
+    },
+    "publicado": {
+      "em": "2026-12-01T19:00:13-03:00",
+      "media_id": "17963034192012096",
+      "permalink": "https://www.instagram.com/reel/DgbAP3hBsGt/"
+    },
+    "redes": {
+      "tiktok": {
+        "pulado": "rede pausada (buffer.json: pausadas)"
+      },
+      "youtube": {
+        "pulado": "rede pausada (buffer.json: pausadas)"
+      }
     }
   },
   {
