@@ -18,7 +18,9 @@
     "query": "Arkane Blade Xbox deal",
     "alt": "Imagem de Marvel's Blade, jogo da Arkane Lyon",
     "url": "https://assets-prd.ignimgs.com/2026/11/03/blade-blogroll-1702003922219-1793739341910.jpg?width=1280&format=jpg&auto=webp&quality=80",
-    "credit": "Imagem: IGN"
+    "credit": "Imagem: IGN",
+    "path": "/assets/img/microsoft-estaria-perto-de-vender-a-arka-abd63fea.jpg",
+    "source_url": ""
   },
   "sources": [
     {
@@ -46,7 +48,7 @@
       "title": "Arkane Could Have a Deal to Save Blade"
     }
   ],
-  "status": "draft",
+  "status": "published",
   "body": [
     {
       "type": "p",
@@ -113,5 +115,7 @@
       "text": "Para o Verge, parece provável que a Arkane Lyon passe a ter novos donos, em vez de ficar independente sob a gestão atual. O IGN pondera que, dado o histórico do estúdio com Dishonored 2 e Deathloop, Blade pode ser um grande jogo, desde que consiga cruzar a linha de chegada. A Pixelzada atualiza a matéria quando houver confirmação oficial.",
       "items": []
     }
-  ]
+  ],
+  "published_at": "2026-12-01T22:39:06+00:00",
+  "updated_at": "2026-12-01T22:39:06+00:00"
 }

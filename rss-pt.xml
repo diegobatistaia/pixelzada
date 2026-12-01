@@ -5,8 +5,16 @@
     <link>https://pixelzada.com.br/pt/</link>
     <description>Notícias, guias e lançamentos de games. Tudo checado, sempre com fonte.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 01 Dec 2026 20:39:55 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 22:39:08 +0000</lastBuildDate>
     <atom:link href="https://pixelzada.com.br/rss-pt.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Microsoft estaria perto de vender a Arkane Lyon e salvar Marvel's Blade, diz The Verge</title>
+      <link>https://pixelzada.com.br/pt/microsoft-estaria-perto-de-vender-a-arkane-lyon-e-salvar-marvel-s-blade-diz-the-verge/</link>
+      <guid isPermaLink="true">https://pixelzada.com.br/pt/microsoft-estaria-perto-de-vender-a-arkane-lyon-e-salvar-marvel-s-blade-diz-the-verge/</guid>
+      <description>A Microsoft estaria perto de vender a Arkane Lyon, o que permitiria terminar Marvel's Blade para o Game Pass em 2028, segundo o The Verge. Nada foi confirmado.</description>
+      <category>Indústria</category>
+      <pubDate>Tue, 01 Dec 2026 22:39:06 +0000</pubDate>
+    </item>
     <item>
       <title>GTA 6 respondeu por mais de 40% do tempo jogado no PS5 nos EUA e no Xbox Series no mundo na semana de lançamento</title>
       <link>https://pixelzada.com.br/pt/gta-6-respondeu-por-mais-de-40-por-cento-do-tempo-jogado-no-ps5-nos-eua-e-no-xbox-series-na-semana-de-lancamento/</link>
@@ -238,14 +246,6 @@
       <description>Guia com spoilers de GTA 6: volte à casa de Jason em Key Lento e ache 5 mil dólares, fotos e a cobra Dolores. Veja quando a polícia deixa de vigiar o lugar.</description>
       <category>Guias</category>
       <pubDate>Wed, 25 Nov 2026 20:39:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>PlayStation Plus de dezembro de 2026 tem Tony Hawk's Pro Skater 3+4, Dragon Ball Xenoverse 2 e Amnesia: The Bunker</title>
-      <link>https://pixelzada.com.br/pt/playstation-plus-dezembro-2026-tony-hawk-s-pro-skater-3-4-dragon-ball-xenoverse-2-e-amnesia-the-bunker/</link>
-      <guid isPermaLink="true">https://pixelzada.com.br/pt/playstation-plus-dezembro-2026-tony-hawk-s-pro-skater-3-4-dragon-ball-xenoverse-2-e-amnesia-the-bunker/</guid>
-      <description>PS Plus de dezembro de 2026: Tony Hawk's Pro Skater 3+4, Dragon Ball Xenoverse 2 e Amnesia: The Bunker, de 1º de dezembro a 4 de janeiro. Veja os três jogos.</description>
-      <category>Consoles e PC</category>
-      <pubDate>Wed, 25 Nov 2026 18:48:09 +0000</pubDate>
     </item>
   </channel>
 </rss>
