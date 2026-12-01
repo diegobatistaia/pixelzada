@@ -19765,7 +19765,7 @@
     "slug": "gta6-corte-bisteconee-20",
     "data": "2026-12-01",
     "horario": "13:00",
-    "status": "agendado",
+    "status": "publicado",
     "estilo": "Dividido (modelo 1)",
     "legenda": "🎮 Bisteconee jogando GTA 6\n📺 twitch.tv/bisteconee\n\n#gta6 #gtavi #bisteconee #pixelzada",
     "tentativas": 0,
@@ -19788,6 +19788,19 @@
       "motivo": "streamer com fone e cenas de gameplay noturna de moto, sem nudez",
       "por": "imagem",
       "em": "2026-11-21T13:16:54-03:00"
+    },
+    "publicado": {
+      "em": "2026-12-01T13:09:39-03:00",
+      "media_id": "18040483208850147",
+      "permalink": "https://www.instagram.com/reel/DgaYH9-BeZh/"
+    },
+    "redes": {
+      "tiktok": {
+        "pulado": "rede pausada (buffer.json: pausadas)"
+      },
+      "youtube": {
+        "pulado": "rede pausada (buffer.json: pausadas)"
+      }
     }
   },
   {
