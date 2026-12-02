@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-02T10:40:31+00:00",
+  "generated_at": "2026-12-02T12:01:20+00:00",
   "posts_per_language_today": 2,
   "daily_cap_per_language": 10,
-  "already_written_today": 0,
+  "already_written_today": 1,
   "min_independent_sources": 2,
   "official_announcement_alone": true,
   "languages": [
@@ -42,50 +42,61 @@
   ],
   "stories": [
     {
-      "story_id": "b5066b8b0b1d8bd5",
-      "title": "Attack on Titan 3 receberá demo no dia 1º de dezembro",
-      "summary": "A Koei Tecmo e a Omega Force anunciaram que a demo de Attack on Titan 3 será disponibilizada em 1º de dezembro. Os jogadores poderão criar personagens que poderão ser transferidos para a versão completa do jogo. A demonstração permitirá experimentar um trecho adaptado da história do jogo completo, com batalhas que exploram o sistema de movimentação e combate do Dispositivo de Manobra...",
+      "story_id": "30f3fe43278e51e5",
+      "title": "Rayman Legends Retold will \"set up new foundations for future Rayman projects\"",
+      "summary": "When Ubisoft announced a remake of Rayman Legends earlier this year, the first question from a lot of people was: why? Read more",
       "owners": [
-        "adrenaline",
-        "gameblast",
-        "meups"
+        "meups",
+        "valnet",
+        "ziff-davis"
       ],
       "primary_owners": [],
       "fingerprints": [
-        "546150dd98a1be23",
-        "dbbe34826ef9398b",
-        "b200b78dc9ca55e8"
+        "4f528a19fed965e4",
+        "90357ff807985119",
+        "6dc095cc37043896",
+        "f6a20f70c1467882"
       ],
       "sources": [
         {
-          "name": "GameBlast",
-          "owner": "gameblast",
-          "url": "https://www.gameblast.com.br/2026/11/attack-on-titan-3-recebera-demo-dia-1-dezembro.html",
-          "title": "Attack on Titan 3 receberá demo no dia 1º de dezembro",
-          "published_at": "2026-11-30T18:44:59+00:00",
+          "name": "GamesIndustry.biz",
+          "owner": "ziff-davis",
+          "url": "https://www.gamesindustry.biz/rayman-legends-retold-will-set-up-new-foundations-for-future-rayman-projects",
+          "title": "Rayman Legends Retold will \"set up new foundations for future Rayman projects\"",
+          "published_at": "2026-11-30T13:10:10+00:00",
           "kind": "press",
-          "text": "",
-          "image": ""
-        },
-        {
-          "name": "Adrenaline",
-          "owner": "adrenaline",
-          "url": "https://www.adrenaline.com.br/games/attack-on-titan-3-libera-demo-gratuita-amanha-dia-1-de-dezembro/",
-          "title": "Attack on Titan 3 libera demo gratuita amanhã, dia 1 de dezembro",
-          "published_at": "2026-11-30T19:59:03+00:00",
-          "kind": "press",
-          "text": "Confira as principais ofertas de hardware, componentes e outros eletrônicos que encontramos pela internet. Placa de vídeo, placa-mãe, memória RAM e tudo que você precisa para montar o seu PC. Ao participar do nosso grupo, você recebe promoções diariamente e tem acesso antecipado a cupons de desconto.",
-          "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/11/attack-on-titan-3-demo.jpg"
+          "text": "Ubisoft Montpellier brand producer Loïc Gounon explains how the latest game goes \"beyond a remake\" and why Ubisoft sees potential in Rayman's future When Ubisoft announced a remake of Rayman Legends earlier this year, the first question from a lot of people was: why? The original debuted in 2013 and, thanks to its stylised visuals and platforming gameplay, it hasn't visibly aged in the same way that games targeting a higher visual fidelity have done, such as Sony's first-party line-up (notably, The Last of Us was released in the same year as Rayman Legends, and it was remastered in 2014 before receiving a full remake in 2022). According to Ubisoft Montpellier brand producer Loïc Gounon, the aim of Rayman Legends Retold, which launches on December 3, was to kickstart the franchise again – the 13-year-old original was the last mainline Rayman release, although the limbless hero has appeared in a handful of browser and mobile games since then. It wasn't a simple case of getting the band back together for the remake; the people who made Legends and Origins have dispersed across Ubisoft, while some have left the company. So the French firm felt it had to \"re-establish a team capable of making new Rayman games.\" \"It was like: 'Can we reassemble a team capable of making those games, those quality games for that franchise, having the right spirit and so on?',\" Gounon says. \"Alongside that, we asked ourselves what the right project to set up new foundations for future Rayman projects would be. We thought about the need to refresh the direction a bit, the need to deepen the adventure part, and to consolidate the world-building of Rayman.\" Rayman Legends Retold started life at Ubisoft Montpellier, where a small team of \"less than five people\" created a proof of concept. The studio was then joined by Ubisoft Milan, and now the team numbers \"more than 100 people\" across the two locations. The original Rayman Legends was built in the 2.5D game engine UbiArt Framework, a technology the remake uses alongside Ubisoft's proprietary Snowdrop engine. Framework is important, because it gives the two games a similar feeling, while Snowdrop handles the 3D aspect of the remake. \"Rayman Legends is very well established in terms of its core gameplay experience,\" Gounon says. \"We talked a lot about muscle memory, like how you remember a game because you like it so much and you know you like the feel of it. We did not want to lose the feel.\" That's where UbiArt Framework comes in. \"The best solution we found was actually to get the same feel – not reproduce it, but make it exactly. All the collision, all the game logic, all the physics of the game are handled by UbiArt Framework. That's also a great tool to create levels. The objective was to bring back new 2.5D levels, but basically they are built in 2D originally before introducing 3D. It's super flexible, and our level designers know UbiArt very well.\" Snowdrop provided the 3D icing on the cake. \"We wanted to have a new direction, new sense of immersion, more storytelling, more cutscenes, then for that we needed a full tech, and that's how we ended up using Snowdrop, mainly because we started in conception with Ubisoft Milan.\" There's not exactly a shortage of remakes in the games industry right now. Crystal Dynamics is currently remaking the original Tomb Raider for the second time , and until Grand Theft Auto 6 came out, The Legend of Zelda: Ocarina of Time remake was the highest-rated game of 2026. Then there's Capcom, which has done very nicely from comprehensively reimagining its Resident Evil titles from the bottom up . It's this latter approach that Gounon appreciates. \"We looked at remakes that either modernised or expanded on what their original game was, not just do the good exercise of remaking a game in terms of a bit more fleshed out, a bit more detail, a bit more modern,\" Gounon says. For Rayman Legends Retold, the aim was to bring in a lot of new content. \"We don't want to lose the spirit, but we are going a bit beyond a remake,\" he says. \"We looked a bit more at those types of remakes that were pushing the limits between a remake and almost the reimagination or, you know, an expansion of a game.\" Rayman Legends Retold enters a games industry that's very different from when Ubisoft's limbless hero first debuted. Back then, platformers were one of the core genres on the market. But in the intervening years, the number of big budget platformers has diminished, while action adventure titles have become ubiquitous. (It's notable, however, that platformers remain a constant in the indie sphere.) \"Look at the trajectory of Naughty Dog as a studio, for example, going from Jak and Daxter to Uncharted and sort of never coming back,\" Gounon says. \"Ubisoft, too, went from Prince of Persia to Assassin's Creed. There were similar trajectories for many studios. Apart from Nintendo, the rest of the market is starting to look back at the golden age of platformers thinking 'I have kids now, I love certain game genres', and I think that's the case in the platformer genre. \"Also on Steam, there's lots of innovation at the moment with games that are more co-op or physics-based, or maybe more arcadey. Those cool mechanics are still super strong, and they're enjoyed in a different way in new titles. People who have managed to modernise the formula – for example, Astro Bot and It Takes Two, who have done so through modernisation and co-op aspects – show that there's still room for modernisation and innovation in the platformer genre. It's what we believe in. We've shown some of that in the current game, and we have more ideas for the future, but it's a space we like to be in.\" Ubisoft recently partnered with Evil Empire to produce a new Prince of Persia game entitled The Rogue Prince of Persia. This isn't necessarily a model that Ubisoft is open to when it comes to Rayman, however. Although he says you \"never know what the future is going to hold\", Gounon affirms that R",
+          "image": "https://assetsio.gnwcdn.com/Loic-Headshot.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
         },
         {
           "name": "MeuPlayStation",
           "owner": "meups",
-          "url": "https://meups.com.br/noticias/attack-on-titan-3-recebe-demo-antes-do-lancamento/",
-          "title": "Attack on Titan 3 recebe demo antes do lançamento",
-          "published_at": "2026-12-01T12:53:10+00:00",
+          "url": "https://meups.com.br/review/rayman-legends-retold-vale-a-pena/",
+          "title": "Rayman Legends Retold: vale a pena?",
+          "published_at": "2026-12-02T11:00:07+00:00",
           "kind": "press",
           "text": "",
-          "image": "https://meups.com.br/wp-content/uploads/2026/12/maxresdefault.jpg"
+          "image": "https://meups.com.br/wp-content/uploads/2026/11/Rayman-Legends-Retold-1.jpg"
+        },
+        {
+          "name": "Polygon",
+          "owner": "valnet",
+          "url": "https://www.polygon.com/rayman-legends-retold-review/",
+          "title": "Rayman Legends Retold Is Exactly What We Don’t Want From Remakes",
+          "published_at": "2026-12-02T11:00:18+00:00",
+          "kind": "press",
+          "text": "Ubisoft's latest remake is a puzzling double dip Some video game remakes, like The Legend of Zelda: Ocarina of Time , show players a beloved classic in a new light. Others feel like desperate attempts to keep an IP relevant in the absence of new ideas. Rayman Legends Retold , 2026’s most peculiar remake, is more of an existential project for Ubisoft: It’s an attempt to solve a 30-year identity crisis. Ever since the series debuted in 1995, Ubisoft has struggled to lock down what exactly makes Rayman stand out from its platforming peers. Mario has the iconic power-ups. Sonic has the speed. Rayman? Its defining feature is mostly that its hero lacks arms. The series’ true calling card is that it has delivered tightly designed adventures packed with style and attitude over three decades, but there are increasingly more high-quality platformers that check the same boxes these days. To fight for a spot on the genre’s Mount Rushmore, a reintroduction was in order. Rayman Legends Retold is a statement remake in that sense. The total reimagining of 2013’s critically acclaimed Rayman Legends aims to more clearly define the series’ personality. It takes a rock-solid platforming foundation and embellishes it with visual pizzazz, a grander story, and a few new gameplay experiments that creatively elevate an otherwise traditional 2D platformer. With all of that in place, Rayman Legends Retold does redefine a series that’s been treading water for 13 years — but that overeager reinvention finds Ubisoft completing the total Minionification of the series in an attempt to capture the hearts of young players. You can’t say that Rayman doesn’t have a firm identity anymore, but you might not like what it has become. As a remake, Rayman Legends Retold is more drastic than your typical double dip. Rather than tossing a new coat of paint over some reliable platforming levels, Ubisoft goes all out to give an already great game a full creative rework. The characters are fully voiced, there’s an entirely new story, and the cutscenes reach the quality of an animated movie. Even the names of the worlds you explore have changed in order to make Legends feel less like a collection of random levels, and more like a coherent world. To Ubisoft’s credit, it’s arguably 2026’s most high-effort remake. Fundamentally, Retold starts with a leg up because it's building on an all-time great platformer. The original Rayman Legends found the series reaching its peak in 2013 thanks to its wealth of creative 2D levels bursting with clever gameplay twists. Retold is, unsurprisingly, at its best when it leaves that core strength as-is. Its best moments are familiar ones, where I’m using Rayman’s sidekick Murphy to move platforms and cut ropes while I run and jump. There’s still a childhood wonder to be found in levels that shrink Rayman and send him walking through a hidden path in the center of a watermelon. It has all the creative energy of a Donkey Kong Country game , with lively levels that tempt you to poke around for hidden passageways to find challenge rooms and save kidnapped Teensies. The remake even carries that approach forward with the addition of brand-new levels that slot in naturally with the old ones. Retold features an entirely original world full of stages, for instance. These enjoyable levels give Rayman a new long-distance energy blast that can grow and disperse vines, creating some fresh platforming puzzles that require quick thinking. Retold even invents something in the form of Dragon Rides, new on-rails flying levels that have you dodging obstacles on the back of a fireball-shooting dragon. Though they’re unlike anything in the original game, the fun interludes successfully amplify the fairy-tale nature of Rayman Legends in a way that feels consistent with the 2013 release. As spirited as the overhaul is, I’m less convinced by the big-picture creative direction of Retold. It feels as though Ubisoft’s primary goal is to set Rayman up as a multimedia icon that could headline a Hollywood movie as well as Mario. That starts with a snazzy visual overhaul that replaces the illustrative 2D visuals of Legends with a facelift that doesn’t look too far off from what you’d see in a modern animated movie. It looks perfectly vibrant, especially in Dragon Ride levels built to show it all off in 3D, but it’s a little too overeager to up the production value at the expense of visibility and satisfying gameplay. Levels are much busier now, which makes it easy to lose sight of Rayman in a sea of nitty-gritty details and moving parts. That makes it tougher to play a platformer that already had some frustrating floaty physics, a problem that’s even more pronounced in Retold ’s move to the Snowdrop engine. ( Retold ’s speed trial levels are especially unwieldy this time around.) Ubisoft’s attempt to rework Rayman Legends into a narrative-heavy game feels similarly misguided, like trying to turn a square into a triangle. Retold does a lot of heavy lifting to force a story into Legends . There’s a forgettable new antagonist who is shoehorned in to create the illusion that there’s an epic fantasy conflict happening in the Glade of Dreams, rather than a little cartoon mischief at the hands of the pint-sized Magician. There are loads of expensive-looking cutscenes that try to make it feel like you’re in the middle of a grand animated movie, but all the wordy lore goes in one ear and out the other. Somehow, Retold is more incoherent than its predecessor as a piece of storytelling by daring to have a story at all. Retold ’s biggest problem is that it puts the cart before the horse. All of this feels like it’s in service of trying to give the Rayman series an unmissable personality, something that will definitively distinguish the series from its peers. Retold certainly does have that identity: it’s Minionscore. It has the same sugar-rush energy of Illumination Studios’ tentpole Minions film series , with slapstick shenanigans and squealing",
+          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/rayman-legends-retold-luchador-boss-battle.jpg?w=1600&h=900&fit=crop"
+        },
+        {
+          "name": "MeuPlayStation",
+          "owner": "meups",
+          "url": "https://meups.com.br/noticias/confira-notas-rayman-legends-retold-metacritic/",
+          "title": "Foi bem? Confira as notas de Rayman Legends Retold no Metacritic",
+          "published_at": "2026-12-02T11:31:24+00:00",
+          "kind": "press",
+          "text": "",
+          "image": "https://meups.com.br/wp-content/uploads/2026/06/Rayman-Legends-Retold_1.jpg"
         }
       ]
     },
@@ -134,8 +145,8 @@
           "title": "The Game Awards 2026: veja os 30 indicados ao prêmio popular Players' Voice",
           "published_at": "2026-12-01T23:00:06+00:00",
           "kind": "press",
-          "text": "",
-          "image": ""
+          "text": "Categoria decidida pelo público acontece em três rodadas eliminatórias começando com 30 concorrentes.",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg6_mnyxXcoRZjWuuAKvelAMXnCNHoohtJ3aLtDSpR1c_GslpR6SX-uiHgPJce-bqxd_DbpqRSEreuzm7kfpM3kkQ8INwKncrfDuKpVyhfd4NjN4zAZZu6ij8BoRZfrPMwDISnQk4yob_C4NyjUMJkIdK_gaj2vYiRcICgEzm_eDj0rD11nju3KLNeK/w1200-h630-p-k-no-nu/tga-goty.jpeg"
         }
       ]
     },
@@ -182,8 +193,8 @@
           "title": "XBOX Game Pass: confira os jogos adicionados em dezembro de 2026",
           "published_at": "2026-12-02T10:25:13+00:00",
           "kind": "press",
-          "text": "",
-          "image": ""
+          "text": "The Precinct, Hela: of Mice & Magic e The Outlast Trials serão alguns dos títulos disponibilizados.",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDkzOaDn8UrRFXAvr7NMeqp5p1GRpa_s5nLiF3osKLavm2S3Fp4FmS4hh1SUK0r-8lnZLITXTieUCTRNaOcRJhX0wXyk7cmVdlqaQvPKTvBbkAl9fH4U-Iwn74MQPY7q7BtLfGNZes16a8nM4DvbiVLSH7wSOUERD6c3fNc-ZRxAwe08SwxS4H_OXo-YeI/w1200-h630-p-k-no-nu/xbox_game_pass_confira_jogos_adicionados_dezembro_2026.jpg"
         }
       ]
     },
@@ -232,42 +243,6 @@
           "kind": "press",
           "text": "The Pentagram in Capri can trigger a hidden event in GTA 6 Have you found the Satanic Ritual in GTA 6 and you’re wondering how to trigger the event? One of GTA 6’s creepiest secrets players can stumble across is an unmarked Satanic ritual hidden inside an abandoned warehouse in Capri, complete with a blood-drawn pentagram, a possessed protagonist hallucination, and a demon immune to standard gunfire. In this guide we’ll explain how to trigger the Satanic Ritual, how to beat the demons, and more. Need more GTA 6 guides? Check out our GTA 6 walkthrough hub for everything you need to know . Guides: If you're playing Grand Theft Auto 6, make sure to checkÂ out ourÂ complete walkthrough hub , featuringÂ beginner tips , navigation experience explained , GTA 6 cheats , and more. The ritual takes place inside an abandoned industrial warehouse in Capri, located on the northwest bank of Tortoise Lake. Once inside the warehouse, you will find a dark room featuring a blood pentagram with a chalk-style body outline in the centre, surrounded by candles and a small altar table. Inspecting the journal on the table reveals a drawing of a burning figure alongside the warning: “The only escape is to burn.” Approaching the pentagram alone will not start the hidden event. To start the ritual, you must bring a human sacrifice to the centre of the circle. Thankfully, there’s one outside. Go backoutside the warehouse and walk to the left. You’ll see a vagrant against the wall, next to a sledgehammer. Knock them out and carry them back into the warehouse. Drop them onto the pentagram and the ritual will begin. You will hear your other character (whichever character you are not currently controlling) calling for help from the upper floor. Climb the metal stairs and enter the purple glowing office with “FIRE CLEANSES” written across the windows. Head inside. Your partner will be floating in mid-air before lunging at you. Complete the on-screen button prompts immediately to break free from the grab. If you fail this, a demon version of Cal will appear and you’ll have to do the same thing again. When you break free of the grab, go back downstairs. When you’re back at the pentagram, the demons will start attacking you. You can’t damage the demons with bullets. It’s only possible to kill them with fire, either via molotov, or the jerrycan that’s sitting on the table next to the book. Once you’ve lit the demons on fire, they’ll explode, your character will be sick, and the hidden mission will end. We didn’t see any rewards tied to this event. Do let us know if we missed something, but from exploring the warehouse after finishing the event there doesn’t seem to be anything associated with it.",
           "image": "https://www.videogameschronicle.com/files/2026/12/gta-6-pentagram-satanic-ritual-2.jpg"
-        }
-      ]
-    },
-    {
-      "story_id": "22a2a697749119d0",
-      "title": "GTA 6 FOMO Is Sending PC Players Back To Red Dead Redemption 2",
-      "summary": "A GTA 6 PC port hasn't been officially announced yet, but for now, players on that platform are filling the void by flocking to Red Dead Redemption 2. The game has seen a surge in players since last week, and on Steam, it just hit a new peak concurrent-player record. According to SteamDB , Red Dead Redemption had 105,033 concurrent players on November 28, beating its previous February 2025 record...",
-      "owners": [
-        "fandom",
-        "nzn"
-      ],
-      "primary_owners": [],
-      "fingerprints": [
-        "07c448a008684715",
-        "bb558b9a5bd40e36"
-      ],
-      "sources": [
-        {
-          "name": "GameSpot",
-          "owner": "fandom",
-          "url": "https://www.gamespot.com/articles/gta-6-fomo-is-sending-pc-players-back-to-red-dead-redemption-2/",
-          "title": "GTA 6 FOMO Is Sending PC Players Back To Red Dead Redemption 2",
-          "published_at": "2026-11-30T11:11:29+00:00",
-          "kind": "press",
-          "text": "",
-          "image": ""
-        },
-        {
-          "name": "Voxel",
-          "owner": "nzn",
-          "url": "https://www.estadao.com.br/tecmundo/voxel/red-dead-redemption-2-bate-recorde-de-jogadores-na-steam-apos-lancamento-de-gta-6/",
-          "title": "Red Dead Redemption 2 bate recorde de jogadores na Steam após lançamento de GTA 6",
-          "published_at": "2026-11-30T23:15:00+00:00",
-          "kind": "press",
-          "text": "GTA 6 é bom? Confira a review do aguardado Grand Theft Auto VI Enquanto a comunidade de PC aguarda novidades sobre uma versão oficial de GTA 6 para a plataforma, muitos jogadores estão voltando a um dos grandes sucessos anteriores da Rockstar. Com isso, Red Dead Redemption 2 registrou seu maior número de usuários simultâneos na Steam desde que chegou aos computadores, em 2019. O jogo de faroeste ultrapassou a marca de 100 mil jogadores conectados ao mesmo tempo no último fim de semana. O crescimento acontece poucos dias após a estreia de GTA 6 , em 19 de novembro, e também coincide com uma promoção especial de Black Friday na plataforma da Valve. De acordo com dados do SteamDB , Red Dead Redemption 2 alcançou um pico de 97.928 jogadores simultâneos no sábado. Já no domingo, o número subiu para 105.033 usuários —estabelecendo um novo recorde para o título na plataforma. Essa foi a primeira vez que o jogo ultrapassou a marca de 100 mil jogadores simultâneos na Steam. O resultado também supera todos os picos registrados desde o lançamento da versão para PC, em novembro de 2019. Parte desse crescimento pode ser explicada pela promoção de Black Friday da loja. Atualmente, a edição padrão de Red Dead Redemption 2 está com 75% de desconto, enquanto a Ultimate Edition recebeu uma redução de 80%. Ambas as ofertas ficarão disponíveis até o dia 7 de dezembro. Com a mobilização dos jogadores, o jogo chegou à quinta posição entre os títulos mais vendidos da Steam, ficando à frente de produções como EA Sports FC 27 , Baldur’s Gate 3 e Crimson Desert . Ainda assim, os dados indicam que o aumento de jogadores já vinha acontecendo desde a chegada de GTA 6 — sugerindo que a promoção não foi o único fator responsável pelo recorde. Até o momento, a Rockstar não confirmou quando GTA 6 será lançado para PC . No entanto, considerando o histórico da desenvolvedora, existe a possibilidade de que a versão para computadores chegue depois das edições de console, como aconteceu com outros jogos do estúdio. Em entrevista ao podcast Kiwi Talkz , o ex-produtor da Rockstar, John Ricchio, que trabalhou em Red Dead Redemption , Max Payne 3 e GTA 5 , explicou que a empresa costuma priorizar os consoles durante o desenvolvimento. Segundo ele, essa estratégia permite que a equipe trabalhe primeiro com as limitações de hardware e depois adapte o projeto para computadores. “É sempre melhor começar com as restrições e depois expandir, porque reduzir é muito mais difícil do que expandir”, explicou Ricchio. O desenvolvedor também comentou que otimizar um jogo para um hardware mais limitado costuma ser mais complicado do que aproveitar recursos adicionais disponíveis em outras plataformas. Enquanto a Rockstar não anuncia uma versão oficial para computadores, grupos de modders continuam trabalhando em maneiras de executar GTA 6 no PC. As iniciativas ganharam força depois que o vazador CyberLeek compartilhou nas redes sociais um suposto executável da versão de Xbox do jogo . Uma das iniciativas que avançaram nesse processo é o ScarlettPort , projeto que adapta os arquivos da versão de Xbox para permitir a execução em computadores. A ferramenta já conta com uma versão pública e pode ser utilizada sem que seja necessário compilar os arquivos manualmente. A versão 0.5.2 trouxe melhorias na inicialização, no carregamento de cenários e na compilação de shaders. Em testes com uma AMD Radeon RX 9060 XT, o projeto apresentou uma taxa de quadros mediana entre 18,9 e 22 FPS, além de oferecer suporte aprimorado a mouse, teclado e controles DualSense e DualShock 4. Apesar dos avanços, o ScarlettPort ainda está em desenvolvimento e exige uma cópia da versão de Xbox Series X de GTA 6 para funcionar. Lembrando que a ferramenta não inclui os arquivos originais do jogo — e a iniciativa não representa um lançamento oficial da Rockstar para PC. E você, já está jogando GTA 6 ou aproveitando Red Dead Redemption 2 no PC enquanto a aventura de Jason e Lucia não chega à plataforma? Conte pra a gente nas redes sociais do VOXL ! HP lança no Brasil notebooks com chips Snapdragon e bateria de até 33 horas Mercado Livre: conheça a história do gigante do e-commerce Estapar sofre ataque cibernético e expõe cartões de crédito e identidade de clientes WhatsApp ganha chave de segurança para controlar quem pode te mandar mensagens Windows 11: atualização 27H2 prepara PCs para criptografia pós-quântica; entenda",
-          "image": "https://www.estadao.com.br/resizer/v2/A265Q2DAUBKNXJBWZN6IQTDW2Y.jpg?quality=80&auth=adcabbc6c761f3f41b51d604f073e11a77effe3796e18761b7978a6dfcb38cfc&width=1200&height=630&focal=685,267"
         }
       ]
     },
@@ -355,47 +330,9 @@
       ]
     },
     {
-      "story_id": "569db740090b92dd",
-      "title": "Where Winds Meet’s Jiangnan expansion launches Dec 25",
-      "summary": "Hello, PlayStation players! Today, we’re thrilled to share a first look at Jiangnan, the largest expansion for Where Winds Meet since launch. Opening its gates on December 25 with its first gateway, Hangzhou, Jiangnan invites you into an “Eastern Venice”-style living metropolis built on water – a world as poetic as it is unpredictable. Before […]",
-      "owners": [
-        "gameblast",
-        "sony"
-      ],
-      "primary_owners": [
-        "sony"
-      ],
-      "fingerprints": [
-        "520107b0a4f79dfb",
-        "b34533cd1b3caa7a"
-      ],
-      "sources": [
-        {
-          "name": "PlayStation Blog",
-          "owner": "sony",
-          "url": "https://blog.playstation.com/2026/11/30/where-winds-meets-jiangnan-expansion-launches-dec-25/",
-          "title": "Where Winds Meet’s Jiangnan expansion launches Dec 25",
-          "published_at": "2026-11-30T15:00:58+00:00",
-          "kind": "primary",
-          "text": "Find out how the Wuxia open world is evolving with a living metropolis built on water. Hello, PlayStation players! Today, we’re thrilled to share a first look at Jiangnan, the largest expansion for Where Winds Meet since launch. Opening its gates on December 25 with its first gateway, Hangzhou, Jiangnan invites you into an “Eastern Venice”-style living metropolis built on water – a world as poetic as it is unpredictable. Before you set sail, mark your calendar for our year-end flagship livestream, Where Winds Meet – Beyond Showcase 2027, airing December 4, where we’ll pull back the curtain on even bigger surprises ahead. In Jiangnan, water isn’t just scenery – it shapes the rhythm of life, the thrill of exploration, and the currents of destiny. With this expansion, we set out to rethink the Wuxia open world through multi-layered aquatic exploration, a unique cinematic Eastern aesthetic, and truly player-driven consequences. Your journey into Jiangnan begins in Hangzhou, a boundless water city where every canal, dock, and rooftop tells a story. Across the city’s multi-layered water towns, more than 15,000 reactive NPCs carry out their daily lives – trading, gathering, and responding organically to your presence – while over 500 boats navigate its waterways. Whether you’re weaving through crowded canalside markets or drifting across open waters, every corner of Hangzhou breathes with constant, living motion. To bring Jiangnan’s unmistakable visual identity to life, we collaborated with Oscar-winning production designer Tim Yip. Empowered by PS5’s visual immersion, the world unfolds like a living martial arts film: morning mist rolling over tranquil lakes, lantern-lit water towns mirrored on quiet ripples, swaying bamboo groves, and intricately composed classical Eastern gardens. Every frame is crafted to draw you deeper into the poetic soul of the Jianghu. Yet beneath Jiangnan’s serene surface, unseen currents are always stirring. Jiangnan introduces a deeply interconnected narrative structure where no decision happens in isolation. A single choice – who you trust, when you intervene, or what you leave behind – can ripple outward across the region, actively redirecting storylines, shifting relationships, and rewriting ultimate outcomes. Here, the legend of Jiangnan unfolds actively by your hand. Beyond Hangzhou’s bustling canals, darker trials await across two aesthetically elevated Campaigns: • Blood and Silk: Blending silkworm folklore with eerie folk horror, this haunting tale draws you into an unsettling mountain village to unravel a 20-year-old massacre. • Into the Green: Walk into a deadly bamboo-forest ambush featuring concept art by Tim Yip. Chart your own path across the mysterious bamboo zones, leaping between swaying stalks with a new aerial Mystic Art as you face Jiangnan’s deadliest assassin. Want an even closer look before launch? Tune in to our year-end flagship livestream, Where Winds Meet – Beyond Showcase 2027, airing December 4 at 12:30 PM (UTC) on the official YouTube, X and Twitch channels. “Beyond” represents the ambitious goals we’ve set for the year ahead: breaking new ground and pushing the boundaries of open-world experiences with greater freedom and immersion. We’ll also drop surprise updates and news about the game that you won’t want to miss. This holiday season is the perfect time to lose yourself in the world of Jiangnan. Set a reminder for the Beyond Showcase 2027 livestream on December 4 for all the details, and get ready to enjoy the holiday fun on PS5 when Jiangnan arrives on December 25. We’ll see you on the water!",
-          "image": "https://blog.playstation.com/tachyon/2048/11/6b4ad0b2311cf04ed08dc93f4e04b19f053c7477.jpg"
-        },
-        {
-          "name": "GameBlast",
-          "owner": "gameblast",
-          "url": "https://www.gameblast.com.br/2026/12/where-winds-meet-recebera-jiangnan-sua-maior-expansao-ate-o-momento-no-dia-25-de-dezembro.html",
-          "title": "Where Winds Meet receberá Jiangnan, sua \"maior expansão até o momento\", no dia 25 de dezembro",
-          "published_at": "2026-12-01T23:30:13+00:00",
-          "kind": "press",
-          "text": "Adicionando novos conteúdos e melhorando ainda mais o visual do jogo, a expansão promete ser a maior já lançada para o RPG.",
-          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimDsvdrj9eFMBbtEvTOuPpsSPoOlVQHt43zeFLb_uHHJuSMrx8stw41PtDZeTVr3gwW4VxACsILmH7WXKQHzAPHgqPPuo6Uwkn1sa5HAKazGjJPI25o9hIhYeZEvts7Rl1B33LxCuFdlO4zR7FhV-rvQ-izGE7-j6JIqm62MwC4WuMCsmebdxylDUO/w1200-h630-p-k-no-nu/Where-Winds-Meet-expansao-Jiangnan.jpg"
-        }
-      ]
-    },
-    {
       "story_id": "abf7007f03f36888",
       "title": "Spec Ops The Line dev Yager files for bankruptcy",
-      "summary": "Yager Development, the German studio behind acclaimed shooter Spec Ops: The Line, has filed a preliminary notice of insolvency with the German authorities. The studio, which revealed a new brand identity as part of its 25 anniversary celebrations last year, is one of the country's largest game development studios and has been majority-owned by Tencent Games since 2021 . Read more",
+      "summary": "Original story, November 30, 2026: Yager Development, the German studio behind acclaimed shooter Spec Ops: The Line, has filed a preliminary notice of insolvency with the German authorities. The studio, which revealed a new brand identity as part of its 25 anniversary celebrations last year, is one of the country's largest game development studios and has been majority-owned by Tencent Games...",
       "owners": [
         "fandom",
         "ziff-davis"
@@ -413,7 +350,7 @@
           "title": "Spec Ops The Line dev Yager files for bankruptcy",
           "published_at": "2026-11-30T16:43:50+00:00",
           "kind": "press",
-          "text": "26-year-old studio, one of Germany's largest, is majority owned by Tencent Games and had recently focused on co-development for Dune: Awakening Yager Development, the German studio behind acclaimed shooter Spec Ops: The Line, has filed a preliminary notice of insolvency with the German authorities. The studio, which revealed a new brand identity as part of its 25 anniversary celebrations last year, is one of the country's largest game development studios and has been majority-owned by Tencent Games since 2021 . Following the acclaimed release of Spec Ops: The Line for 2K Games in 2012, the studio lead development on Dead Island 2 for three years before being removed from the project by publisher Deep Silver in 2015 after the firms' \" respective visions of the project fell out of alignment \". A former Deep Silver staff member later said the game as developed would have \" killed the franchise \". Development was then passed to Sumo Digital, before finally to Deep Silver's own Dambuster studio which shipped the game in 2023. Yager subsequently co-developed 2017 combat flight sim Dreadnought before self-publishing PvE/PvP multiplayer shooter The Cycle: Frontier, which pivoted to PvE midway through development and was shut down in 2023 as \"financially unviable\". The studio had also carried out co-development work on titles including Outriders and Creative Assembly's ill-fated Hyenas . Its most recent work was on Dune: Awakening for Tencent-owned Funcom, on which it has been working since 2022 according to German outlet GamesWirtschaft . Funcom announced layoffs in October as part of a pivot to focusing solely on Dune: Awakening and Conan Exiles.",
+          "text": "UPDATE: The business remains operational while the insolvency administrator explores restructuring options Original story, November 30, 2026: Yager Development, the German studio behind acclaimed shooter Spec Ops: The Line, has filed a preliminary notice of insolvency with the German authorities. The studio, which revealed a new brand identity as part of its 25 anniversary celebrations last year, is one of the country's largest game development studios and has been majority-owned by Tencent Games since 2021 . Following the acclaimed release of Spec Ops: The Line for 2K Games in 2012, the studio lead development on Dead Island 2 for three years before being removed from the project by publisher Deep Silver in 2015 after the firms' \" respective visions of the project fell out of alignment \". A former Deep Silver staff member later said the game as developed would have \" killed the franchise \". Development was then passed to Sumo Digital, before finally to Deep Silver's own Dambuster studio which shipped the game in 2023. Yager subsequently co-developed 2017 combat flight sim Dreadnought before self-publishing PvE/PvP multiplayer shooter The Cycle: Frontier, which pivoted to PvE midway through development and was shut down in 2023 as \"financially unviable\". The studio had also carried out co-development work on titles including Outriders and Creative Assembly's ill-fated Hyenas . Its most recent work was on Dune: Awakening for Tencent-owned Funcom, on which it has been working since 2022 according to German outlet GamesWirtschaft . Funcom announced layoffs in October as part of a pivot to focusing solely on Dune: Awakening and Conan Exiles. Update, December 2, 2026: Lawyer Christian Otto at HWW Hermann Wienberg Wilhelm has been appointed as the provisional insolvency administrator for Yager, and he plans to keep the business operational while exploring restructuring options, according to a press release from the law firm. \"The studio continues to operate and employees will continue to be paid,\" said Otto in a statement. Under Germany's insolvency wage protection scheme, the wages and salaries of around 60 employees are secured until the end of January. Otto is exploring restructuring options with Yager's creditors and the firm's managing directors, Timo Ullmann and Philipp Schellbach. Options on the table include bringing in an investor or reaching an agreement with the company's creditors. \"Yager has a long and successful history and some of the most experienced and talented game developers in the industry,\" Otto said. \"That gives us a strong foundation to build on.\" The press release notes that Yager ran into financial difficulties after talks over a new funding round failed to produce an agreement.",
           "image": "https://assetsio.gnwcdn.com/yager-new-logo.webp?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
         },
         {
@@ -425,6 +362,78 @@
           "kind": "press",
           "text": "",
           "image": ""
+        }
+      ]
+    },
+    {
+      "story_id": "e8a0b5389a4505aa",
+      "title": "Attack on Titan 3 receberá demo no dia 1º de dezembro",
+      "summary": "A Koei Tecmo e a Omega Force anunciaram que a demo de Attack on Titan 3 será disponibilizada em 1º de dezembro. Os jogadores poderão criar personagens que poderão ser transferidos para a versão completa do jogo. A demonstração permitirá experimentar um trecho adaptado da história do jogo completo, com batalhas que exploram o sistema de movimentação e combate do Dispositivo de Manobra...",
+      "owners": [
+        "gameblast",
+        "meups"
+      ],
+      "primary_owners": [],
+      "fingerprints": [
+        "546150dd98a1be23",
+        "b200b78dc9ca55e8"
+      ],
+      "sources": [
+        {
+          "name": "GameBlast",
+          "owner": "gameblast",
+          "url": "https://www.gameblast.com.br/2026/11/attack-on-titan-3-recebera-demo-dia-1-dezembro.html",
+          "title": "Attack on Titan 3 receberá demo no dia 1º de dezembro",
+          "published_at": "2026-11-30T18:44:59+00:00",
+          "kind": "press",
+          "text": "Jogadores com dados salvos da demo poderão resgatar o item \"Óculos das Asas da Liberdade\" na versão completa.",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBbCEfnrP0Engcj2F59XfgmTmh5D0pD-LKD6QfQb9Db8OO-XMqVamFO9Rc6OJuC8gs-Z6mZJkJHTLbbf1v3UV5eSsfPAOIGyRglTtw8c8dF7dvpZGhnPmBS52H8VdeAvQ2S4JbMSJpiYaknXcs9lS3sbj7AVmjFOP3wZ5q2tPqLStXUX5qkhunyAHbxqPw/w1200-h630-p-k-no-nu/attackontitan3blast.jpg"
+        },
+        {
+          "name": "MeuPlayStation",
+          "owner": "meups",
+          "url": "https://meups.com.br/noticias/attack-on-titan-3-recebe-demo-antes-do-lancamento/",
+          "title": "Attack on Titan 3 recebe demo antes do lançamento",
+          "published_at": "2026-12-01T12:53:10+00:00",
+          "kind": "press",
+          "text": "",
+          "image": "https://meups.com.br/wp-content/uploads/2026/12/maxresdefault.jpg"
+        }
+      ]
+    },
+    {
+      "story_id": "d82f84b3c8debffb",
+      "title": "Build a Rocket Boy allegedly sues YouTuber for nearly $200 million over MindsEye's failure",
+      "summary": "A UK YouTuber says MindsEye developer Build a Rocket Boy (BARB) is suing him for $200 million (£150 million), as the studio's administrators look to litigation to help repay its creditors. Read more",
+      "owners": [
+        "future-plc",
+        "ziff-davis"
+      ],
+      "primary_owners": [],
+      "fingerprints": [
+        "02b252fc0c4553b5",
+        "660bd93dccec07b3"
+      ],
+      "sources": [
+        {
+          "name": "GamesIndustry.biz",
+          "owner": "ziff-davis",
+          "url": "https://www.gamesindustry.biz/build-a-rocket-boy-allegedly-sues-youtuber-for-nearly-200-million-over-mindseyes-failure",
+          "title": "Build a Rocket Boy allegedly sues YouTuber for nearly $200 million over MindsEye's failure",
+          "published_at": "2026-11-30T20:53:30+00:00",
+          "kind": "press",
+          "text": "The administered studio is pursuing litigation against alleged \"saboteurs\" to repay £61.7 million in debt A UK YouTuber says MindsEye developer Build a Rocket Boy (BARB) is suing him for $200 million (£150 million), as the studio's administrators look to litigation to help repay its creditors. In a video posted to his YouTube channel, CyberBoi denied all of BARB's claims against him, and said he is at risk of losing his home as a result of the case. BARB, which entered administration in September , owes £61.7 million, including £36.4 million to NetEase and £4.2 million to the Diameter Dislocation Master Fund. In a proposal filed with Companies House , administrators Opus Advisory Group said BARB's directors had commenced litigation against third parties they believed were involved in \"a coordinated campaign of negative online reviews and commentary\" against MindsEye, and that any such claims \"may be substantial in value\". GamesIndustry.biz reported earlier this month that BARB plans to use that litigation to recoup its debts. According to CyberBoi, solicitors from London law firm Brandsmiths, acting for BARB, arrived at his home on August 20 with a High Court imaging order and 1,300 pages of claims, and spent two days copying all of his electronic devices. \"Essentially, they made untrue allegations to the court about many things,\" he said, including that his discussion of MindsEye's frame rates revealed confidential information. He also claims that a Discord conversation submitted to the court as evidence was \"literally a screenshot of the chat in ChatGPT\", and that \"there was an admission from Brandsmiths that Mr Gerhard had formatted this document\", which they claimed came from an anonymous whistleblower. Some of the allegations have since been withdrawn, he says. CyberBoi also claims that when BARB applied for the order, \"they told the court that they had a certain amount of money in the bank. Now, it's turned out that what they told the court was incorrect. The court was misled on this and it turned out the company only had a fraction of that amount.\" He added that BARB \"didn't tell the courts that they had £60 million worth of debt\". Companies seeking such orders must show they can cover the other side's costs and damages if the order is later found to be unjustified. As a result, he says, he's unlikely to recover his legal costs or lost earnings even if he wins. A return hearing over the imaging order took place on November 26 and 27. CyberBoi says the judge described much of BARB's evidence as hearsay or not first-hand, and has reserved judgment, with a decision expected before the end of January. Until then, the copied files are held by a third party, and BARB doesn't have access to them. Even if the ruling goes his way, the case could still proceed to trial. CyberBoi says his legal costs and lost earnings already run to \"hundreds and hundreds of thousands of pounds\", much of it borrowed, and estimates a trial would cost him a further £200,000 to £500,000. He also claims the administrators' proposal shows they would receive a percentage of any proceeds from the claim, and that new investors are being sought to fund the litigation. He's also planning to sue BARB co-CEO Mark Gerhard over MindsEye's Blacklisted DLC, which he says put him in the game so players could \"kill\" him, along with references to his personal details. In an internal call earlier this year, obtained by Insider Gaming , Gerhard told staff: \"We will use these people, these names and these facts for our own fun. We're gonna put some of these names into our upcoming spy mission.\" Ritual Network, a multi-channel network that previously managed CyberBoi, has also been named in the case. CyberBoi says that is its only connection to it. Insider Gaming reports that Ritual Network's latest filing, from February 2025, showed £812,586 in the bank, and understands BARB's creditors can vote on whether the litigation goes ahead. GamesIndustry.biz has reached out to Build a Rocket Boy for comment and will update if/when we receive a response. After MindsEye's release in 2025, staff expressed concerns to GamesIndustry.biz about the company's future . \"I believe the end is coming for BARB, and it's not heralded by saboteurs, but by Mark and Leslie [Benzies] themselves.\"",
+          "image": "https://assetsio.gnwcdn.com/mindseye-update.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+        },
+        {
+          "name": "PC Gamer",
+          "owner": "future-plc",
+          "url": "https://www.pcgamer.com/games/action/mindseye-studio-reportedly-sues-youtuber-for-nearly-usd200-million-over-sabotage-allegations/",
+          "title": "MindsEye studio reportedly sues YouTuber for nearly $200 million over sabotage allegations",
+          "published_at": "2026-12-01T21:05:39+00:00",
+          "kind": "press",
+          "text": "Cyber Boi says defending himself could cost him \"hundreds of thousands\" of pounds, regardless of the outcome. Just a couple weeks after MindsEye developer Build a Rocket Boy revealed its plan to essentially sue its way out of debt (at least partly, anyway), the other shoe has dropped. Cyber Boi, the YouTuber at the center of the studio's allegations of sabotage, says Build a Rocket Boy has sued him for £150 million—nearly $200 million—over claims that he shared confidential information about MindsEye as part of a coordinated effort to torpedo it. Allegations of MindsEye sabotage date back more than a year: Former BARB co-CEO Mark Gerhard said in May 2025 that he was aware of \" bot farms posting negative comments and dislikes ,\" a position he reiterated a few months later after the game launched to scathing reviews. MindsEye publisher IO Interactive didn't seem to agree (and ultimately washed its hands of the whole thing), while former developers made claims of mismanagement and crunch at the studio. Still, BARB persisted, promising to \" share some of the evidence of the sabotage\" in an expansion. No such evidence was forthcoming , but threats of legal action against Cyber Boi and Ritual Network are proceeding. \"So I'm being sued for £150 million, which is about $200 million,\" Cyber Boi said in a new video. \"They came into my home over a period of two days, copied all of my electronic devices, phones, computers, everything. And then I got deprived of access to the tools of my trade to make videos for you guys. So, for those that have been watching my gaming channel and wondering where I've been, well, that's where I've been.\" The \"they\" in question are solicitors from a legal firm representing BARB, who Cyber Boi said presented him with a court order granting them access to his devices, as well as a 1,300 page claim against him. He shared a rundown of those claims, as well as his response to him, in the video: The most obvious obstacle to BARB's claims of sabotage is that MindsEye was almost universally panned by critics. It holds a 39% aggregate score on Metacritic and a \" mixed \" rating on Steam. We didn't review it but I played it, and it was fun for a while but entirely accidentally so, and absolutely not something I'd recommend to anyone who wasn't specifically looking for a \"so bad it's good\" gaming experience. (And even then, only if it was on sale.) The expansion that promised to provide evidence of Cyber Boi's subterfuge was, by comparison, just flat-out bad by my reckoning: an utterly joyless exercise lacking any sort of creative ambition. Keep up to date with the most important stories and the best deals, as picked by the PC Gamer team. It's possible that BARB is hoping that the specificity of Cyber Boi's alleged actions are sufficient to pursue its case, although whether that adds up to £150 million—and Cyber Boi confirmed with PC Gamer that the quoted amount is correct based on the papers he was originally serviced—is another question entirely. For practical purposes, though, it may not matter, as Cyber Boi said in his video that it could cost anywhere from £200-500,000 to defend himself in a trial, and that he's already had to borrow money just to get to this point. As for how BARB is paying for its end of the legal action, Cyber Boi said the litigation is being funded by \"investors\" who will receive a percentage of the claim. A proposal filed earlier this month by administrators managing the company's finances said the company \"had commenced litigation against several third parties,\" presumably including Cyber Boi, which was potentially \"the largest asset of the Administration.\" Cyber Boi said he plans to file his own lawsuit against Gerhard, the former BARB CEO, although no further details were provided. Gerhard's LinkedIn page indicates he left BARB in November 2026. BARB has not responded to a request for comment. GTA 6 guide : One-stop info shop GTA 6 PC release : When's it happening? GTA 6 online : Is it happening? GTA 6 characters : Characters and cast GTA 6 achievements : How to check off the list Andy has been gaming on PCs from the very beginning, starting as a youngster with text adventures and primitive action games on a cassette-based TRS80. From there he graduated to the glory days of Sierra Online adventures and Microprose sims, ran a local BBS, learned how to build PCs, and developed a longstanding love of RPGs, immersive sims, and shooters. He began writing videogame news in 2007 for The Escapist and somehow managed to avoid getting fired until 2014, when he joined the storied ranks of PC Gamer. He covers all aspects of the industry, from new game announcements and patch notes to legal disputes, Twitch beefs, esports, and Henry Cavill. Lots of Henry Cavill. You must confirm your public display name before commenting Please logout and then login again, you will then be prompted to enter your display name.",
+          "image": "https://cdn.mos.cms.futurecdn.net/wVNDmKCJ4JNVAVdzfHU5Gd-2560-80.jpg"
         }
       ]
     }
