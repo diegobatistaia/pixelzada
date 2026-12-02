@@ -18,7 +18,10 @@
     "query": "Blizzard StarCraft legacy games",
     "alt": "Arte de StarCraft ligada à criação da equipe de jogos clássicos da Blizzard",
     "url": "https://assetsio.gnwcdn.com/starcraft-2030-blizzard-dan-hay.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-    "credit": "Imagem: Eurogamer"
+    "credit": "Imagem: Eurogamer",
+    "path": "/assets/img/holly-longdale-deixa-world-of-warcraft-p-9b445103.jpg",
+    "source_url": "",
+    "foco": "50% 37%"
   },
   "sources": [
     {
@@ -34,7 +37,7 @@
       "title": "Diablo and StarCraft to receive new love from Blizzard as World of Warcraft exec steps into role leading dedicated team overseeing legacy games"
     }
   ],
-  "status": "draft",
+  "status": "published",
   "body": [
     {
       "type": "p",
@@ -96,5 +99,7 @@
       "text": "Por enquanto, o que está confirmado é a troca de comando em WoW e a criação do time dos jogos clássicos. Projetos, datas e plataformas ainda não foram revelados. A Pixelzada acompanha o assunto e atualiza a matéria quando a Blizzard detalhar o que essa nova equipe vai produzir.",
       "items": []
     }
-  ]
+  ],
+  "published_at": "2026-12-02T14:40:05+00:00",
+  "updated_at": "2026-12-02T14:40:05+00:00"
 }
