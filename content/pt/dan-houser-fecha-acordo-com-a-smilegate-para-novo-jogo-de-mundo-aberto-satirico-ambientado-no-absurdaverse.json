@@ -18,7 +18,10 @@
     "query": "Dan Houser Absurdaverse",
     "alt": "Personagens do Absurdaverse, universo de comédia de Dan Houser e da Absurd Ventures",
     "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/01/ABSURDAVERSE_Characters.jpg?w=1600&h=900&fit=crop",
-    "credit": "Imagem: Polygon"
+    "credit": "Imagem: Polygon",
+    "path": "/assets/img/dan-houser-fecha-acordo-com-a-smilegate--34b1bb41.jpg",
+    "source_url": "",
+    "foco": "52% 32%"
   },
   "sources": [
     {
@@ -46,7 +49,7 @@
       "title": "Former GTA Rockstar dev Dan Houser working on satirical AAA open-world game"
     }
   ],
-  "status": "draft",
+  "status": "published",
   "body": [
     {
       "type": "p",
@@ -113,5 +116,7 @@
       "text": "O IGN também aponta que a sátira de Americana, de Hollywood à indústria farmacêutica, é marca registrada de GTA, e que o rótulo \"satírico\" do novo jogo remete inevitavelmente à franquia. Por ora, porém, o que existe é um anúncio de publicação sem título, plataformas ou data. A Pixelzada atualiza a matéria quando a Absurd Ventures e a Smilegate revelarem mais.",
       "items": []
     }
-  ]
+  ],
+  "published_at": "2026-12-02T16:49:04+00:00",
+  "updated_at": "2026-12-02T16:49:04+00:00"
 }
