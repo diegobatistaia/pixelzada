@@ -18,7 +18,9 @@
     "query": "Itch.io festival",
     "alt": "Logotipo da Itch.io, plataforma de jogos independentes",
     "url": "https://assetsio.gnwcdn.com/Itch.io_logo.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-    "credit": "Imagem: GamesIndustry.biz"
+    "credit": "Imagem: GamesIndustry.biz",
+    "path": "/assets/img/itch-io-anuncia-festival-de-jogos-novos--00950f17.jpg",
+    "source_url": ""
   },
   "sources": [
     {
@@ -46,7 +48,7 @@
       "title": "Itch.io festival after Steam Next Fest cancelled"
     }
   ],
-  "status": "draft",
+  "status": "published",
   "body": [
     {
       "type": "p",
@@ -108,5 +110,7 @@
       "text": "Ainda não há data exata para o festival da Itch.io, além de ser \"pouco depois\" do fim das inscrições. A Pixelzada atualiza a matéria quando a plataforma divulgar o calendário completo.",
       "items": []
     }
-  ]
+  ],
+  "published_at": "2026-12-02T22:39:22+00:00",
+  "updated_at": "2026-12-02T22:39:22+00:00"
 }
