@@ -18,7 +18,9 @@
     "query": "Rayman Legends Retold",
     "alt": "Cena de Rayman Legends Retold, remake da Ubisoft, com uma batalha de chefe",
     "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/rayman-legends-retold-luchador-boss-battle.jpg?w=1600&h=900&fit=crop",
-    "credit": "Imagem: Polygon"
+    "credit": "Imagem: Polygon",
+    "path": "/assets/img/rayman-legends-retold-chega-em-3-de-deze-71e705e8.jpg",
+    "source_url": ""
   },
   "sources": [
     {
@@ -34,7 +36,7 @@
       "title": "Rayman Legends Retold review"
     }
   ],
-  "status": "draft",
+  "status": "published",
   "body": [
     {
       "type": "p",
@@ -106,5 +108,7 @@
       "text": "Com o lançamento marcado para 3 de dezembro, o jogo chega com duas visões diferentes sobre ele: a de quem fez, que o vê como alicerce para o futuro da franquia, e a de uma crítica que gosta do miolo clássico e desconfia do verniz novo. Detalhes de preço e plataformas não aparecem nos textos analisados, e a Pixelzada atualiza a matéria quando houver mais informações.",
       "items": []
     }
-  ]
+  ],
+  "published_at": "2026-12-02T12:40:45+00:00",
+  "updated_at": "2026-12-02T12:40:45+00:00"
 }
