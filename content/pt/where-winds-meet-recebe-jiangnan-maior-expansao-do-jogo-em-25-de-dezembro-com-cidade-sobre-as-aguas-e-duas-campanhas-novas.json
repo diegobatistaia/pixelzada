@@ -19,7 +19,10 @@
     "query": "Where Winds Meet Jiangnan",
     "alt": "Arte promocional da expansão Jiangnan, de Where Winds Meet",
     "url": "https://blog.playstation.com/tachyon/2048/11/6b4ad0b2311cf04ed08dc93f4e04b19f053c7477.jpg",
-    "credit": "Imagem: PlayStation Blog"
+    "credit": "Imagem: PlayStation Blog",
+    "path": "/assets/img/where-winds-meet-recebe-jiangnan-maior-e-f5aea140.jpg",
+    "source_url": "",
+    "foco": "22% 25%"
   },
   "sources": [
     {
@@ -29,7 +32,7 @@
       "title": "Where Winds Meet’s Jiangnan expansion launches Dec 25"
     }
   ],
-  "status": "draft",
+  "status": "published",
   "body": [
     {
       "type": "p",
@@ -101,5 +104,7 @@
       "text": "O texto do PlayStation Blog destaca ainda a versão de PS5, citando a imersão visual do console, e coloca a expansão como uma opção para as festas de fim de ano. Como todas as informações acima partem do comunicado oficial, valores, requisitos e outros detalhes devem aparecer só nos próximos dias. A Pixelzada atualiza a matéria quando houver mais informações confirmadas.",
       "items": []
     }
-  ]
+  ],
+  "published_at": "2026-12-02T10:48:59+00:00",
+  "updated_at": "2026-12-02T10:48:59+00:00"
 }
