@@ -18,7 +18,10 @@
     "query": "Xbox Game Pass dezembro 2026",
     "alt": "Arte do Xbox Game Pass com a seleção de jogos de dezembro de 2026",
     "url": "https://img.odcdn.com.br/wp-content/uploads/2026/12/Xbox-Game-Pass-Dezembro-Xbox-1-1.png",
-    "credit": "Imagem: Olhar Digital"
+    "credit": "Imagem: Olhar Digital",
+    "path": "/assets/img/xbox-game-pass-dezembro-2026-the-outlast-aeb08c16.jpg",
+    "source_url": "",
+    "foco": "34% 65%"
   },
   "sources": [
     {
@@ -40,7 +43,7 @@
       "title": "The next batch of Xbox Game Pass titles include a number of paid DLC expansions for Bethesda games"
     }
   ],
-  "status": "draft",
+  "status": "published",
   "body": [
     {
       "type": "p",
@@ -107,5 +110,7 @@
       "text": "Datas exatas de cada lançamento e a lista completa dos treze jogos que saem devem ser conferidas no comunicado da Microsoft. A Pixelzada atualiza a matéria se houver mudança no calendário.",
       "items": []
     }
-  ]
+  ],
+  "published_at": "2026-12-02T20:49:03+00:00",
+  "updated_at": "2026-12-02T20:49:03+00:00"
 }
