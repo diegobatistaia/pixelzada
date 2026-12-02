@@ -20143,7 +20143,7 @@
     "slug": "gta6-corte-korviktv",
     "data": "2026-12-01",
     "horario": "22:00",
-    "status": "agendado",
+    "status": "publicado",
     "estilo": "Dividido (modelo 1)",
     "legenda": "🎮 korviktv jogando GTA 6\n📺 twitch.tv/korviktv\n\n#gta6 #gtavi #korviktv #pixelzada",
     "tentativas": 0,
@@ -20166,6 +20166,19 @@
       "motivo": "Pessoas vestidas em ambiente interno de jogo, sem nudez ou conteúdo inadequado.",
       "por": "imagem",
       "em": "2026-11-21T11:21:37-03:00"
+    },
+    "publicado": {
+      "em": "2026-12-01T21:59:57-03:00",
+      "media_id": "17916767049480090",
+      "permalink": "https://www.instagram.com/reel/DgbU1UnBgOj/"
+    },
+    "redes": {
+      "tiktok": {
+        "pulado": "rede pausada (buffer.json: pausadas)"
+      },
+      "youtube": {
+        "pulado": "rede pausada (buffer.json: pausadas)"
+      }
     }
   }
 ]
