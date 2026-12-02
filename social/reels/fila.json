@@ -20101,7 +20101,7 @@
     "slug": "gta6-corte-sashagrey",
     "data": "2026-12-01",
     "horario": "21:00",
-    "status": "agendado",
+    "status": "publicado",
     "estilo": "Dividido (modelo 1)",
     "legenda": "🎮 sashagrey jogando GTA 6\n📺 twitch.tv/sashagrey\n\n#gta6 #gtavi #sashagrey #pixelzada",
     "tentativas": 0,
@@ -20124,6 +20124,19 @@
       "motivo": "streamer vestida e gameplay de jogo de mundo aberto",
       "por": "imagem",
       "em": "2026-11-21T11:21:33-03:00"
+    },
+    "publicado": {
+      "em": "2026-12-01T20:59:44-03:00",
+      "media_id": "17888757411512170",
+      "permalink": "https://www.instagram.com/reel/DgbN2dIICW3/"
+    },
+    "redes": {
+      "tiktok": {
+        "pulado": "rede pausada (buffer.json: pausadas)"
+      },
+      "youtube": {
+        "pulado": "rede pausada (buffer.json: pausadas)"
+      }
     }
   },
   {
