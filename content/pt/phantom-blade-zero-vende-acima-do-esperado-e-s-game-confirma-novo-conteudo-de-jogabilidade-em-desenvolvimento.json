@@ -18,7 +18,10 @@
     "query": "Phantom Blade Zero new content",
     "alt": "Imagem de Phantom Blade Zero, jogo de ação da S-Game",
     "url": "https://cdn.mos.cms.futurecdn.net/xrF4t8wBAZKyJMgFyeuYjh-1920-80.jpg",
-    "credit": "Imagem: GamesRadar"
+    "credit": "Imagem: GamesRadar",
+    "path": "/assets/img/phantom-blade-zero-vende-acima-do-espera-59ebc72a.jpg",
+    "source_url": "",
+    "foco": "59% 45%"
   },
   "sources": [
     {
@@ -34,7 +37,7 @@
       "title": "Phantom Blade Zero sales \"far exceeded\" expectations, new content is \"already in development\""
     }
   ],
-  "status": "draft",
+  "status": "published",
   "body": [
     {
       "type": "p",
@@ -101,5 +104,7 @@
       "text": "Na crítica, o Eurogamer elogiou o combate de kung fu \"maravilhosamente fluido e cinematográfico\", apesar de alguns problemas de equilíbrio e de qualidade, e o GamesRadar chamou o jogo de candidato a jogo do ano. A Pixelzada acompanha o assunto e atualiza a matéria quando a S-Game revelar o que vem por aí.",
       "items": []
     }
-  ]
+  ],
+  "published_at": "2026-12-02T00:40:50+00:00",
+  "updated_at": "2026-12-02T00:40:50+00:00"
 }
