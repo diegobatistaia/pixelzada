@@ -7,16 +7,28 @@
   "site": "https://pixelzada.com.br",
   "repo": "diegobatistaia/pixelzada"
  },
- "atualizado": "2026-12-01T08:49-03:00",
+ "atualizado": "2026-12-02T07:52-03:00",
  "hoje": {
-  "data": "2026-12-01",
+  "data": "2026-12-02",
   "reels": {
    "meta": 17,
-   "publicados": 1,
-   "deviam_ter_saido": 2,
+   "publicados": 0,
+   "deviam_ter_saido": 1,
    "atrasados": [],
    "horarios_vazios_hoje": [
+    "08:00",
     "09:00",
+    "10:00",
+    "11:00",
+    "12:00",
+    "13:00",
+    "14:00",
+    "15:00",
+    "16:00",
+    "17:00",
+    "18:00",
+    "19:00",
+    "20:00",
     "21:00",
     "22:00",
     "23:00"
@@ -31,31 +43,25 @@
   }
  },
  "fila_reels": {
-  "agendados": 11,
+  "agendados": 0,
   "meta_por_dia": 17,
-  "dias_de_reserva": 0.6,
+  "dias_de_reserva": 0.0,
   "grade_cheia_ate": null,
-  "sem_revisao": 11,
-  "por_dia": [
-   {
-    "data": "2026-12-01",
-    "agendados": 11,
-    "meta": 17
-   }
-  ]
+  "sem_revisao": 0,
+  "por_dia": []
  },
  "site": {
-  "total": 311,
-  "hoje": 0,
+  "total": 320,
+  "hoje": 1,
   "meta_dia": 8,
   "ultima": {
-   "titulo": "Red Dead Redemption 2 bate recorde no Steam com 105 mil jogadores enquanto fãs esperam GTA 6 no PC",
-   "url": "https://pixelzada.com.br/pt/red-dead-redemption-2-bate-recorde-de-jogadores-no-steam-com-105-mil-simultaneos-enquanto-fas-esperam-gta-6-no-pc/",
-   "em": "2026-11-29T19:48:37-03:00"
+   "titulo": "Where Winds Meet recebe Jiangnan, a maior expansão do jogo, em 25 de dezembro, com cidade sobre as águas e duas campanhas novas",
+   "url": "https://pixelzada.com.br/pt/where-winds-meet-recebe-jiangnan-maior-expansao-do-jogo-em-25-de-dezembro-com-cidade-sobre-as-aguas-e-duas-campanhas-novas/",
+   "em": "2026-12-02T07:48:59-03:00"
   }
  },
  "pesquisa": {
-  "ultima_coleta": "01/12/2026 07:27",
+  "ultima_coleta": "02/12/2026 06:05",
   "perfis_lidos": 37,
   "perfis_com_falha": 3
  },
@@ -63,23 +69,22 @@
   "usuario": "pixelzada.br",
   "seguidores": 115,
   "seguindo": 6,
-  "posts": 655,
-  "alcance_7d": 9373,
-  "views_7d": 12173,
+  "posts": 666,
+  "alcance_7d": 8084,
+  "views_7d": 10291,
   "reels_7d": {
-   "quantidade": 99,
-   "views_total": 13705,
-   "views_mediana": 144,
+   "quantidade": 94,
+   "views_total": 12426,
+   "views_mediana": 145,
    "acima_de_1000": 0,
    "views_por_dia": {
-    "2026-12-01": 0,
-    "2026-11-30": 1,
-    "2026-11-29": 2304,
-    "2026-11-28": 2339,
+    "2026-12-01": 1006,
+    "2026-11-30": 3,
+    "2026-11-29": 2312,
+    "2026-11-28": 2340,
     "2026-11-27": 1997,
     "2026-11-26": 2442,
-    "2026-11-25": 2463,
-    "2026-11-24": 2159
+    "2026-11-25": 2326
    },
    "melhores": [
     {
@@ -99,14 +104,6 @@
      "em": "2026-11-29T14:02:39-03:00"
     },
     {
-     "legenda": "🎮 TheBurntPeanut jogando GTA 6",
-     "views": 196,
-     "alcance": 140,
-     "curtidas": 1,
-     "link": "https://www.instagram.com/reel/DgIBB-XDDns/",
-     "em": "2026-11-24T10:02:42-03:00"
-    },
-    {
      "legenda": "🎮 alanzoka jogando GTA 6",
      "views": 194,
      "alcance": 137,
@@ -121,34 +118,40 @@
      "curtidas": 4,
      "link": "https://www.instagram.com/reel/DgL4TmUJLLM/",
      "em": "2026-11-25T22:03:22-03:00"
+    },
+    {
+     "legenda": "🎮 TheDarkness jogando GTA 6",
+     "views": 188,
+     "alcance": 138,
+     "curtidas": 1,
+     "link": "https://www.instagram.com/reel/DgVNnomxZ7l/",
+     "em": "2026-11-29T13:03:09-03:00"
     }
    ]
   }
  },
  "falhas": {
-  "rodadas_24h": 22,
-  "falhas_24h": 0,
+  "rodadas_24h": 68,
+  "falhas_24h": 1,
   "sem_resolver": 0,
-  "lista": []
+  "lista": [
+   {
+    "workflow": "Reels",
+    "em": "2026-12-01T13:01:18-03:00",
+    "link": "https://github.com/diegobatistaia/pixelzada/actions/runs/46686116740",
+    "resolvido": true
+   }
+  ]
  },
  "buffer": {
   "ativo": true,
   "uso": {
    "mes": "2026-12",
-   "youtube": 1
+   "youtube": 2
   },
   "erros_hoje": 0
  },
  "ultimos_dias": [
-  {
-   "data": "2026-11-25",
-   "reels": 17,
-   "reels_meta": 17,
-   "carrosseis": 0,
-   "carrosseis_meta": 7,
-   "materias": 6,
-   "views_reels": 2463
-  },
   {
    "data": "2026-11-26",
    "reels": 17,
@@ -174,7 +177,7 @@
    "carrosseis": 0,
    "carrosseis_meta": 7,
    "materias": 4,
-   "views_reels": 2339
+   "views_reels": 2340
   },
   {
    "data": "2026-11-29",
@@ -183,7 +186,7 @@
    "carrosseis": 0,
    "carrosseis_meta": 7,
    "materias": 5,
-   "views_reels": 2304
+   "views_reels": 2312
   },
   {
    "data": "2026-11-30",
@@ -192,16 +195,25 @@
    "carrosseis": 0,
    "carrosseis_meta": 7,
    "materias": 0,
-   "views_reels": 1
+   "views_reels": 3
   },
   {
    "data": "2026-12-01",
-   "reels": 1,
+   "reels": 12,
    "reels_meta": 17,
    "carrosseis": 0,
    "carrosseis_meta": 7,
-   "materias": 0,
-   "views_reels": 0
+   "materias": 8,
+   "views_reels": 1006
+  },
+  {
+   "data": "2026-12-02",
+   "reels": 0,
+   "reels_meta": 17,
+   "carrosseis": 0,
+   "carrosseis_meta": 7,
+   "materias": 1,
+   "views_reels": null
   }
  ],
  "seguidores_por_dia": [
@@ -252,16 +264,20 @@
   {
    "data": "2026-12-01",
    "seguidores": 115
+  },
+  {
+   "data": "2026-12-02",
+   "seguidores": 115
   }
  ],
  "alertas": [
   {
    "nivel": "amarelo",
-   "texto": "4 horário(s) de Reel ainda sem vídeo hoje"
+   "texto": "16 horário(s) de Reel ainda sem vídeo hoje"
   },
   {
    "nivel": "vermelho",
-   "texto": "Fila de Reels com menos de 1 dia de reserva (11 vídeos)"
+   "texto": "Fila de Reels com menos de 1 dia de reserva (0 vídeos)"
   }
  ]
 }
