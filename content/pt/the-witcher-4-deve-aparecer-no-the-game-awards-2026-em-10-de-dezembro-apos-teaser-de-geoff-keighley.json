@@ -18,7 +18,10 @@
     "query": "The Witcher 4 Ciri",
     "alt": "Imagem de Ciri, protagonista de The Witcher 4",
     "url": "https://assetsio.gnwcdn.com/ciri-witcher-4-(1).jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-    "credit": "Imagem: Eurogamer"
+    "credit": "Imagem: Eurogamer",
+    "path": "/assets/img/the-witcher-4-deve-aparecer-no-the-game--b52b395b.jpg",
+    "source_url": "",
+    "foco": "50% 39%"
   },
   "sources": [
     {
@@ -40,7 +43,7 @@
       "title": "Witcher 4 Game Awards CD Projekt Red"
     }
   ],
-  "status": "draft",
+  "status": "published",
   "body": [
     {
       "type": "p",
@@ -102,5 +105,7 @@
       "text": "O Eurogamer acrescenta que o estúdio pretende lançar dois novos jogos da série logo depois de The Witcher 4, com uma ambição de trilogia em seis anos, e que será interessante ver como os planos da empresa são afetados em um mundo pós-GTA 6. A Pixelzada atualiza a matéria quando a CD Projekt Red confirmar a aparição.",
       "items": []
     }
-  ]
+  ],
+  "published_at": "2026-12-03T18:49:50+00:00",
+  "updated_at": "2026-12-03T18:49:50+00:00"
 }

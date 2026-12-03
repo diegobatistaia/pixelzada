@@ -18,7 +18,9 @@
     "query": "Methodical Games Halo",
     "alt": "Imagem de Halo, franquia que será desenvolvida pela Methodical Games",
     "url": "https://www.gematsu.com/wp-content/uploads/2026/12/Methodical-Activision_12-03-26.jpg",
-    "credit": "Imagem: Gematsu"
+    "credit": "Imagem: Gematsu",
+    "path": "/assets/img/activision-anuncia-methodical-games-como-683ed1c3.jpg",
+    "source_url": ""
   },
   "sources": [
     {
@@ -52,7 +54,7 @@
       "title": "Activision acquires Methodical Games to develop next Halo game"
     }
   ],
-  "status": "draft",
+  "status": "published",
   "body": [
     {
       "type": "p",
@@ -114,5 +116,7 @@
       "text": "O VGC informa que nenhum prazo foi dado para novas informações sobre o futuro da franquia, e o Kotaku, citando relatos, diz que o próximo Halo estaria nos estágios mais iniciais de desenvolvimento. A Pixelzada atualiza a matéria quando a Activision revelar mais detalhes.",
       "items": []
     }
-  ]
+  ],
+  "published_at": "2026-12-03T18:49:50+00:00",
+  "updated_at": "2026-12-03T18:49:50+00:00"
 }
