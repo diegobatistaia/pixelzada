@@ -18,7 +18,9 @@
     "query": "Marvel's Iron Man trailer",
     "alt": "Tony Stark com a armadura de Homem de Ferro em imagem de Marvel's Iron Man",
     "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/marvel-s-iron-man-screenshot-invincible-protrait.jpg?w=1600&h=900&fit=crop",
-    "credit": "Imagem: Polygon"
+    "credit": "Imagem: Polygon",
+    "path": "/assets/img/marvel-s-iron-man-ganha-primeiro-trailer-8a86b4fd.jpg",
+    "source_url": ""
   },
   "sources": [
     {
@@ -52,7 +54,7 @@
       "title": "First Marvel's Iron Man gameplay trailer 2027"
     }
   ],
-  "status": "draft",
+  "status": "published",
   "body": [
     {
       "type": "p",
@@ -114,5 +116,7 @@
       "text": "O Kotaku lembra que a Marvel tem acelerado nos games, com resultados mistos, citando o jogo do Wolverine, da Insomniac, e Marvel Tokon: Fighting Souls, e que Marvel 1943: The Rise of Hydra segue em desenvolvimento na Skydance. A Polygon destaca que Iron Man já estrelou jogos como o de 2008, da Sega, e Iron Man VR, de 2020, e que o título da Motive deve ser o maior do personagem até agora. A Pixelzada atualiza a matéria quando houver data de lançamento.",
       "items": []
     }
-  ]
+  ],
+  "published_at": "2026-12-03T16:40:59+00:00",
+  "updated_at": "2026-12-03T16:40:59+00:00"
 }
