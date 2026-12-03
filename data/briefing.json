@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-02T20:39:57+00:00",
+  "generated_at": "2026-12-03T10:39:49+00:00",
   "posts_per_language_today": 2,
   "daily_cap_per_language": 10,
-  "already_written_today": 5,
+  "already_written_today": 0,
   "min_independent_sources": 2,
   "official_announcement_alone": true,
   "languages": [
@@ -103,146 +103,120 @@
       ]
     },
     {
-      "story_id": "3d9eaedd314795fb",
-      "title": "XBOX Game Pass recebe 11 jogos em dezembro — veja lista!",
-      "summary": "Confira todos os jogos que estão chegando ao XBOX Game Pass em novembro e saiba também quem deixa o catálogo neste mês",
+      "story_id": "4bb260940138600c",
+      "title": "Lumora: Mistbreakers será lançado no PC e PlayStation 5 em 2027",
+      "summary": "A Acme Gamestudio, desenvolvedora do jogo Asterigos: Curse of the Stars, anunciou que o jogo Lumora: Mistbreakers será lançado no PC e PlayStation 5 em 2027. Confira a sinopse e o trailer do jogo: Quatro heróis. Quatro desejos. Um mundo misterioso além da névoa. Lumora: Mistbrakers é um roguelite de ação com temática de alquimia. Combine elementos, lance o poder deles e forje sua combinação...",
       "owners": [
         "adrenaline",
-        "nzn",
-        "olhar-digital"
+        "gameblast",
+        "gematsu"
       ],
       "primary_owners": [],
       "fingerprints": [
-        "d24d439386499665",
-        "f928e813c7903799",
-        "09425ac58405ef84"
+        "2721e1d1977bbd06",
+        "9f7d545619defc02",
+        "72f159bfe3fde842",
+        "949440cc846128ac"
       ],
       "sources": [
+        {
+          "name": "GameBlast",
+          "owner": "gameblast",
+          "url": "https://www.gameblast.com.br/2026/12/lumora-mistbreakers-e-anunciado-no-pc-e-playstation-5-em-2027.html",
+          "title": "Lumora: Mistbreakers será lançado no PC e PlayStation 5 em 2027",
+          "published_at": "2026-12-01T22:45:55+00:00",
+          "kind": "press",
+          "text": "Se aventure em um labirinto que sempre muda nesse rogueite de ação.",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgHusuDURHNRoDtDyXIctHRAo0jG5ZYeMXoi6PHDTxK-ZWbV2kQSdiBxDqPM-iyRyKLYNyXqPMALoxZZfsMbE5loayUQuXA9tLEbUyIbCvNsq6jOlGR5t6OeWqQm-uVJMwwm-YvLRyQd2PVwhkwoTeRxQ2EM1nExW2ANuKmHE-hRMFyN_f_KXf7yMMBnqI/w1200-h630-p-k-no-nu/Lumora-Ann_12-01-26-1024x576.jpg"
+        },
+        {
+          "name": "Gematsu",
+          "owner": "gematsu",
+          "url": "https://www.gematsu.com/2026/12/marvels-iron-man-announced-for-ps5-xbox-series-and-pc",
+          "title": "Marvel’s Iron Man announced for PS5, Xbox Series, and PC",
+          "published_at": "2026-12-02T16:10:12+00:00",
+          "kind": "press",
+          "text": "Publisher Electronic Arts and developer Motive have officially announced Marvel’s Iron Man for PlayStation 5 , Xbox Series , and PC . A release date was not announced. The single-player, third-person, action adventure game was first confirmed to be in development in September 2022. A teaser trailer was released today, but a full reveal trailer will premiere on December 3 at 8:00 a.m. PT / 11:00 a.m. ET .",
+          "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Marvel-Iron-Man-Ann_12-02-26.jpg"
+        },
         {
           "name": "Adrenaline",
           "owner": "adrenaline",
-          "url": "https://www.adrenaline.com.br/games/xbox/xbox-game-pass-recebe-11-jogos-em-dezembro-veja-lista/",
-          "title": "XBOX Game Pass recebe 11 jogos em dezembro — veja lista!",
-          "published_at": "2026-12-01T20:19:38+00:00",
+          "url": "https://www.adrenaline.com.br/games/marvels-iron-man-anunciado-ps5-xbox-series-pc-teaser-trailer-revelacao/",
+          "title": "Marvel’s Iron Man é anunciado para PS5, Xbox Series e PC; trailer de revelação sai nesta quinta (3)",
+          "published_at": "2026-12-02T18:16:41+00:00",
           "kind": "press",
-          "text": "The Game Awards 2026: veja a lista completa de indicados ao Jogo do Ano",
-          "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/07/the-outlast-trials.webp"
-        },
-        {
-          "name": "Olhar Digital Games",
-          "owner": "olhar-digital",
-          "url": "https://olhardigital.com.br/2026/12/02/games-e-consoles/xbox-game-pass-dezembro-2026-jogos-catalogo/",
-          "title": "Xbox Game Pass de dezembro: confira os jogos que chegam e deixam o catálogo",
-          "published_at": "2026-12-02T16:00:00+00:00",
-          "kind": "press",
-          "text": "A Microsoft anunciou os jogos que chegam ao Xbox Game Pass em dezembro de 2026. A última seleção do ano reúne títulos de terror, RPG, simulação, aventura e experiências cooperativas, além de lançamentos disponíveis desde o primeiro dia no serviço. Entre os destaques estão The Outlast Trials, Schedule I, There Are No Ghosts at the Grand e Doki Doki Literature Club Plus!. O Game Pass Premium também receberá títulos anteriormente disponíveis nos planos Ultimate e PC Game Pass, como The Outer Worlds 2 e Luna Abyss. Além disso, em comemoração aos 40 anos da Bethesda , assinantes terão acesso a uma seleção de expansões e conteúdos adicionais de jogos da desenvolvedora. Os títulos adicionados exclusivamente ao plano Premium já estavam disponíveis no Ultimate e no PC Game Pass. O jogo de terror psicológico coloca os participantes em experimentos conduzidos pela Corporação Murkoff. Com suporte ao multiplayer cooperativo, o título desafia os jogadores a sobreviver a situações extremas enquanto enfrentam ameaças e resolvem objetivos. Disponível em acesso antecipado (Game Preview) para PC, o jogo combina restauração de ambientes, investigação sobrenatural, humor e elementos musicais. Durante o dia, o jogador precisa reformar um hotel na Inglaterra, enquanto à noite enfrenta criaturas inspiradas no terror lovecraftiano. O simulador coloca o jogador no comando de uma operação criminosa fictícia na cidade de Hyland Point. A experiência combina gerenciamento de recursos, expansão de negócios e exploração, enquanto o protagonista enfrenta organizações rivais e a polícia. A versão expandida da visual novel combina elementos de romance escolar com terror psicológico. Conhecido por subverter as expectativas dos jogadores, o título utiliza sua narrativa e a própria estrutura do jogo para construir uma experiência perturbadora. Com temática natalina, o jogo de plataforma em 3D acompanha o Grinch e seu cachorro Max em uma aventura por cenários cobertos de neve. O título oferece suporte ao modo cooperativo local. Em comemoração aos 40 anos da Bethesda, a Microsoft disponibilizará seis pacotes de conteúdos adicionais a partir de 17 de dezembro. Os conteúdos de The Evil Within e Rage estarão disponíveis apenas para consoles. Ao todo, 13 títulos deixarão o catálogo do serviço até o encerramento de 2026. Os assinantes interessados em continuar jogando esses títulos poderão aproveitar os descontos oferecidos pelo serviço para adquiri-los antes da remoção. Segundo a Microsoft, este é o último anúncio de novidades do Xbox Game Pass em 2026. A divulgação de novas seleções será retomada em janeiro de 2027. Amazon Prime também é feito para jogadores! Todo mês, obtenha itens exclusivos, jogos grátis, uma assinatura gratuita na Twitch.tv e muito mais com sua assinatura Prime . Clique aqui para um teste gratuito de 30 dias . Rachele Victoria é formada em Letras, MBA em Inovação e atua há 10 anos com comunicação e conteúdo gamer.",
-          "image": "https://img.odcdn.com.br/wp-content/uploads/2026/12/Xbox-Game-Pass-Dezembro-Xbox-1-1.png"
-        },
-        {
-          "name": "Voxel",
-          "owner": "nzn",
-          "url": "https://www.estadao.com.br/tecmundo/voxel/xbox-game-pass-recebe-schedule-i-e-mais-jogos-no-inicio-de-dezembro-confira-a-lista/",
-          "title": "Xbox Game Pass recebe Schedule I e mais jogos no início de dezembro! Confira a lista",
-          "published_at": "2026-12-02T19:15:00+00:00",
-          "kind": "press",
-          "text": "Xbox 25 anos: a história de uma marca que mudou os videogames Dos primeiros consoles ao Game Pass, controvérsias e mudanças de estratégia, relembre os 25 anos do Xbox e entenda o que pode definir o futuro da marca. Crédito: Derek Keller O catálogo do Xbox Game Pass continua recebendo grandes novidades — e ficará ainda maior em dezembro. A Microsoft acaba de revelar mais uma leva de jogos de peso que chegarão ao serviço de assinatura da casa na primeira metade do mês. Vale lembrar que a Microsoft também disponibilizou títulos como High on Life 2 , Sniper Ghost Warrior Contracts 2 e Patrulha Canina: O Mundo dos Dinossauros em novembro. Quer dar uma olhada lista completa com os jogos que chegam em dezembro ao Game Pass? Então confira abaixo os títulos que estão prestes a estrear no serviço da Microsoft! Por fim, mas não menos importante, o comunicado no site oficial da Microsoft também revelou que 13 jogos deixarão o catálogo do Xbox Game Pass nos disa 15 e 31 de dezembro. Confira abaixo a lista completa! Curtiu os jogos de dezembro do Xbox Game Pass? Qual deles você pretende jogar primeiro? Comente nas redes sociais do VOXL ! OpenAI libera agente de IA Dots para assinantes ChatGPT Plus Estapar sofre ataque cibernético e expõe cartões de crédito e identidade de clientes Fim das bets no Brasil aumenta golpes de phishing com sites falsos WhatsApp ganha chave de segurança para controlar quem pode te mandar mensagens Pornô gerado por IA: entenda os perigos por trás do DeepNude",
-          "image": "https://www.estadao.com.br/resizer/v2/CYOWKSFKFBELVJUOLR6Q2KJ6IY.jpg?quality=80&auth=1de12d1d4b8183d1e2e18318a23cd628679136949d68c4f0f75f077aa8b151cb&width=1200&height=630&focal=975,500"
-        }
-      ]
-    },
-    {
-      "story_id": "211ac7785dcbca21",
-      "title": "Star Wars: Starfighter Trailer Sparks Tons Of Questions And Fan Theories",
-      "summary": "Is Matt Smith a clone? Is Mara Jade back? Is Kade actually a Skywalker?",
-      "owners": [
-        "future-plc",
-        "keleops",
-        "valnet"
-      ],
-      "primary_owners": [],
-      "fingerprints": [
-        "a0d0322b9b7f5051",
-        "f60aa5086fcf4a12",
-        "be6ed318b78cd0f7"
-      ],
-      "sources": [
-        {
-          "name": "Kotaku",
-          "owner": "keleops",
-          "url": "https://kotaku.com/star-wars-starfighter-trailer-sparks-tons-of-questions-and-fan-theories-2001002175",
-          "title": "Star Wars: Starfighter Trailer Sparks Tons Of Questions And Fan Theories",
-          "published_at": "2026-12-01T22:30:48+00:00",
-          "kind": "press",
-          "text": "Ryan Gosling Star Wars Star Wars Episode X Star Wars: Starfighter Yesterday, Lucasfilm and Disney surprised the internet by releasing the first trailer for Star Wars: Starfighter , the next Star Wars movie . And while the trailer showed quite a bit, it left me with plenty of questions. Thankfully Star Wars fans, including myself, are very good at taking a few moments from a trailer and building out multiple, elaborate theories. And you better believe fans are doing that following Starfighter’ s big trailer reveal. So here are some questions, as well as theories that possibly answer those same questions, from the Star Wars community and me. Keep in mind this is all speculation, and we won’t know the answers to most of these questions until Starfighter arrives in theaters next year. Like much about this movie, Lucasfilm hasn’t shared much about Gosling’s character, Kade Auberon. The movie’s official summary from Disney says he’s a “cynical rogue” who has to deal with his “mysterious past” and go on a “dangerous adventure.” That roughly describes many Star Wars characters, so it’s not much to go on. The first thing some Star Wars fans have really latched onto is Kade’s first name. While it is spelled differently, he shares a name with Cade Skywalker. In the old Legends continuity, Cade was a descendant of Luke Skywalker who lived around 100 years after the original trilogy. He did train to become a Jedi, but eventually became a smuggler that you could describe as cynical and even roguish. One popular theory online is that in this version of Star Wars , the timeline is different and Cade is secretly a Skywalker; maybe he doesn’t even know it. While I do think Kade (Gosling) is a nod to Cade Skywalker, I don’t think it’s going to be the same character. That would require some big retcons for Luke that explained how he had a kid and where that kid was post- Return of the Jedi.Â However, I do think it’s possible Kade has a connection to the Jedi and the Force. At one particularly interesting moment in the trailer, Kade pulls back a blanket to reveal a lightsaber hilt. It doesn’t look like a lightsaber we’ve seen before, so I’m assuming it’s not been previously owned by someone we might have already met, like * throws a dart at a wall of Jedi characters …uh…Yarael Poof. That raises the question: Whose lightsaber is it? Some online are jumping to it being Kade’s, but I think that’s too obvious. I get that the Cade/Kade connection I mentioned already makes that an easy leap, but I think it’s the kid’s saber. Or at least a laser sword the kid was given. More on that in a bit. Does that mean Kade isn’t a former Jedi or has never used a lightsaber before? Well, I didn’t say that, either. I do think Gosling’s mysterious rogue might have been training to be a Jedi at one point in the past or was at least connected to the Force in some way and recognizes what a lightsaber is. That might explain why he’s been trusted with protecting Rone, the kid we see in the trailer. Speaking of Rone… Rone’s mom seems to have a lot of faith in Kade, and has trusted him to protect her son on some big adventure. We don’t exactly know what that adventure entails, but there are some theories. One popular idea is that Rone, played by Flynn Grey , is Force-sensitive and is being shipped off to Rey’s Jedi training academy for protection and guidance. Keep in mind that Starfighter is set about five years after Rise of Skywalker. That’s enough time for Rey to have set up some sort of place to start training the next generation of Jedi and rebuilding the order. Having Rey show up at the very end, similar to Luke showing up at the end of The Force Awakens, would be nice. It’s like poetry; it rhymes. And Rey popping up in a trailer before the movie releases would get a big pop online. Assuming the kid is Force-sensitive and that is his lightsaber, I do wonder if this kid is just a nobody or has some connections to Star Wars ‘ past. I’ve seen some wild speculation. Some suggest he’s Luke’s son (nah); others are claiming he might be Ezra Bridger’s kid (Hmmm…), and still others have theorized he’s a new “Chosen One” created by the Force and has no dad, like Anakin. Personally, I think he’s a nobody, but his mom might very well be a big somebody. Amy Adams is playing Rone’s mom, and we don’t know her name. Officially, Lucasfilm has not shared the character’s name online. That has got a lot of people buzzing and wondering who she’s playing. And one very popular theory is that Amy Adams is playing Mara Jade . In Legends, Mara Jade worked for the Emperor as one of his powerful Force-sensitive assassins. She would eventually disobey the Emperor’s last order to kill Luke and, over time, develop a relationship with the Jedi Master before eventually becoming his wife. They had a kid, Ben Skywalker, who kicked off a big Skywalker family tree. Anyway, Mara Jade is a fan favorite, and her only mention in canon so far came up in a LEGO Star Wars TV show whose canonical status is dubious. So she’s very much still in play in terms of being brought into the main Star Wars universe. If Adams is playing Jade, I doubt this version of the character had a relationship with Luke. But perhaps she had a relationship with Kade? A lot of people think Kade is Rone’s father, which seems a bit too obvious, but also isn’t out of the realm of possibility. It would explain why Rone’s mom trusts Kade with this mission. Maybe Kade and Mara were training under Luke before Kylo screwed that all up, and they stuck together for a bit before drifting apart. She kept up her training and now wants Rone to do the same under Rey’s tutelage? It’s possible! I don’t think fans of Mara Jade would be happy to see her demoted to a random mom who dated a random former Jedi for a bit. But maybe there’s more to Kade and her than we know. This is my wild theory that is probably not true, but go with me on this. What if Amy Adams is playing Imperial pilot, defector, and Starkiller love",
-          "image": "https://kotaku.com/app/uploads/2026/11/Star-wars-teaser.jpg"
-        },
-        {
-          "name": "GamesRadar",
-          "owner": "future-plc",
-          "url": "https://www.gamesradar.com/entertainment/star-wars-movies/reports-of-star-wars-demise-are-greatly-exaggerated-as-starfighter-becomes-the-franchises-most-viewed-trailer-ever/",
-          "title": "Star Wars: Starfighter becomes the franchise's most-viewed trailer ever",
-          "published_at": "2026-12-02T11:57:57+00:00",
-          "kind": "press",
-          "text": "The Star Wars: Starfighter trailer has become the most-watched in franchise history in its first 24 hours. The Force, it seems, is strong with this one. The latest figures (via The Hollywood Reporter ) show Starfighter's debut teaser trailer garnering 126 million views in its first day. That's beaten the previous record of 120 million, held by The Last Jedi and also sped past the likes of The Force Awakens (112 million), The Rise of Skywalker (112 million) and this year's The Mandalorian and Grogu (119 million). Culturally, Star Wars has been on the wane ever since the end of the Skywalker Saga. The Mandalorian helped it regain relevancy on Disney Plus, but its big-screen outing was a relative flop, grossing only $345 million, a figure even lower than Solo. Could this turnaround be the Ryan Gosling effect? The Barbie and Project Hail Mary actor once again takes to the stars as Kade Auberon, a hotshot pilot who is tasked with protecting Rone Acroline (Flynn Gray). The cast also includes Matt Smith, Mia Goth, Amy Adams, and Aaron Pierre – and its Star Wars connections in its post-Rise of Skywalker spot on the timeline could run deeper than just the few lightsabers that crop up in the trailer. One fan theory that won't die is the idea that Kade is actually Cade Skywalker , a descendant of Luke Skywalker from (the now non-canon) Star Wars expanded universe. Whether or not he is a Skywalker, Starfighter still had help from one of the biggest names in the galaxy – as Tom Cruise came to set and helped direct a fight scene on the Shawn Levy-directed production. Weekly digests, tales from the communities you love, and more Star Wars: Starfighter hits cinemas on May 28, 2027. For more, check out the upcoming Star Wars movies and shows currently in the works. I'm the Senior Entertainment Writer here at GamesRadar+, focusing on news, features, and interviews with some of the biggest names in film and TV. On-site, you'll find me marveling at Marvel and providing analysis and room temperature takes on the newest films, Star Wars and, of course, anime. Outside of GR, I love getting lost in a good 100-hour JRPG, Warzone, and kicking back on the (virtual) field with Football Manager. My work has also been featured in OPM, FourFourTwo, and Game Revolution. You must confirm your public display name before commenting Please logout and then login again, you will then be prompted to enter your display name.",
-          "image": "https://cdn.mos.cms.futurecdn.net/U8ueyb9ddo6qTQNwbVbsvc-1920-80.jpg"
-        },
-        {
-          "name": "Polygon",
-          "owner": "valnet",
-          "url": "https://www.polygon.com/star-wars-starfighter-trailer-views-record-lucasfilm/",
-          "title": "Star Wars Starfighter Officially Sets a New Record for Lucasfilm",
-          "published_at": "2026-12-02T18:35:01+00:00",
-          "kind": "press",
-          "text": "Ryan Gosling stars in Disney’s next theatrical outing in a galaxy far, far away The next Star Wars feature film isn't even out in theaters yet, but it's already setting records for the franchise. Star Wars: Starfighter 's first trailer racked up a massive number of views in just one day after Disney released. That's a good sign for the Shawn Levy-directed movie starring Ryan Gosling ( Project Hail Mary , Barbie ), which is due to be released on May 28, 2027. As shared by The Hollywood Reporter , Starfighter earned 126 million views across various platforms in the first 24 hours after it went live. This makes it the most-viewed trailer in both Star Wars and Lucasfilm history . That's pretty impressive considering the previous record was held by 2017's Star Wars: The Last Jedi , which garnered 120 million views. Most recently, The Mandalorian and Grogu got close to breaking The Last Jedi 's record, but fell just short at 119 million views. The Hollywood Reporter also notes that Starfighter blew up on social media with 167,000 mentions and became a trending topic on X. By comparison, Gosling's own Project Hail Mary only received 46,000 mentions in similar circumstances. The trailer gives audiences a lot to get excited about, introducing Gosling as Kade Auberon , a Han Solo-esque rogue with a heart of gold. Starfighter will be set around 40 ABY (After the Battle of Yavin), or five years after the events of 2019's The Rise of Skywalker , placing it at the latest point in the timeline shown on the big screen​​​​​​​ . It follows Gosling's charming pilot as he finds himself looking after the young Rone Acroline (Flynn Gray). The film also stars Matt Smith, Mia Goth, Aaron Pierre, Jamael Westman, Daniel Ings, Amy Adams, and Dave Bautista. Disney already seems to have a lot of confidence in the film Levy and Gosling have made, as the pair will team up​​​​​​​ once again for the MCU's Ghost Rider . That is currently set to be released in 2028, so Gosling will have back-to-back blockbuster years with Disney projects​​​​​​​ , following 2026's massive success that is Project Hail Mary .",
-          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/star-wars-starfighter-ryan-gosling.jpeg?w=1600&h=900&fit=crop"
-        }
-      ]
-    },
-    {
-      "story_id": "e987cfc5b521594f",
-      "title": "Xbox Game Pass Loses These 13 Games In December 2026",
-      "summary": "With the year drawing to a close, Xbox Game Pass is getting a final batch of games for 2026 later this month, while also cleaning up some space for all those new arrivals. December will see two batches of games depart, the first lot leaving on December 15 and the next batch leaving on December 31. Some of the games that will be packing their bags in the first wave include narrative-heavy...",
-      "owners": [
-        "fandom",
-        "gameblast",
-        "vgc"
-      ],
-      "primary_owners": [],
-      "fingerprints": [
-        "591b090d9df1f5b6",
-        "8993e5a771664008",
-        "9b3f1e08a95f95f3"
-      ],
-      "sources": [
-        {
-          "name": "GameSpot",
-          "owner": "fandom",
-          "url": "https://www.gamespot.com/articles/xbox-game-pass-loses-these-13-games-in-december-2026/",
-          "title": "Xbox Game Pass Loses These 13 Games In December 2026",
-          "published_at": "2026-12-02T10:09:59+00:00",
-          "kind": "press",
-          "text": "",
-          "image": ""
+          "text": "Marvel's Iron Man da EA tem seu gameplay revelado em vazamento de vídeo",
+          "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/marvels-iron-man-anunciado-ps5-xbox-series-pc-teaser-trailer-revelacao.jpg"
         },
         {
           "name": "GameBlast",
           "owner": "gameblast",
-          "url": "https://www.gameblast.com.br/2026/12/xbox-game-pass-confira-jogos-adicionados-dezembro-2026.html",
-          "title": "XBOX Game Pass: confira os jogos adicionados em dezembro de 2026",
-          "published_at": "2026-12-02T10:25:13+00:00",
+          "url": "https://www.gameblast.com.br/2026/12/marvels-iron-man-sera-lancado-no-playstation-5-xbox-series-e-pc.html",
+          "title": "Marvel's Iron Man será lançado no PlayStation 5, Xbox Series e PC",
+          "published_at": "2026-12-02T21:34:15+00:00",
           "kind": "press",
-          "text": "The Precinct, Hela: of Mice & Magic e The Outlast Trials serão alguns dos títulos disponibilizados.",
-          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDkzOaDn8UrRFXAvr7NMeqp5p1GRpa_s5nLiF3osKLavm2S3Fp4FmS4hh1SUK0r-8lnZLITXTieUCTRNaOcRJhX0wXyk7cmVdlqaQvPKTvBbkAl9fH4U-Iwn74MQPY7q7BtLfGNZes16a8nM4DvbiVLSH7wSOUERD6c3fNc-ZRxAwe08SwxS4H_OXo-YeI/w1200-h630-p-k-no-nu/xbox_game_pass_confira_jogos_adicionados_dezembro_2026.jpg"
+          "text": "A trama trará mais riqueza a história do Homem de Ferro, trazendo a complexidade do bilionário Tony Stark.",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjaQmyIrNrtf542dWYndXCbXlXaYpxyUxVEo4b5JR-UeyYWAc3Z_az22MeoqjgOVE62cp38TLw_qEkwNRT_knyUlFGhIeGYcRwGh7GckIVEuiyFDjqSZUMSGZJBWjwdOx56nYq_VePpYvZwBXMtwbfwcqVc4zPOqmtWa1C6xxHyhyphenhyphenh4IaSdxA7RlYDCw-U/w1200-h630-p-k-no-nu/Marvel-Iron-Man-Ann_12-02-26-1024x576.jpg"
+        }
+      ]
+    },
+    {
+      "story_id": "94125f4ac091f89d",
+      "title": "GTA 6 Legendary Animals: How to find the unique buck",
+      "summary": "Where to find the first Snapmatic animal for Bret Vogel's hunting missions.",
+      "owners": [
+        "future-plc",
+        "insider-gaming",
+        "vgc"
+      ],
+      "primary_owners": [],
+      "fingerprints": [
+        "cbfe8d192db531ab",
+        "5820ad667423a168",
+        "59133751f6c1d9f8",
+        "b8d250425603aa49"
+      ],
+      "sources": [
+        {
+          "name": "PC Gamer",
+          "owner": "future-plc",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-legendary-animals-unique-buck/",
+          "title": "GTA 6 Legendary Animals: How to find the unique buck",
+          "published_at": "2026-12-02T00:19:07+00:00",
+          "kind": "press",
+          "text": "Where to find the first Snapmatic animal for Bret Vogel's hunting missions. Hunting legendary animals in GTA 6 for Bret Vogel will take you all over the map, but the first Snapmatic animal he texts you about, the unique buck, can be found near the coastal town of Grayson. Vogel mentions he thought he saw a deer with massive antlers while he was on shrooms northeast of Grayson. You won't get an icon on your map pointing you to that spot, so you'll have to search for the unique buck yourself. Bret says to search between the water and the highway, but I found it right along the coastline, as you can see in the video above and the maps below. This doesn't mean it'll show up in that exact spot for you, but I'd definitely stick close to the water when you begin your search, and only move inland if you don't see it. The unique buck stands out from the other deer in the area due to its huge horns, so it's not hard to spot. Unlike other deer, you won't have to carry it to your car: Bret will pick it up once you've shot it. GTA 6 guide : One-stop info shop GTA 6 cars : The garage lineup GTA 6 characters : Your anti-hero cast GTA 6 map : Confirmed Vice City locales GTA 6 PC release : When's it going to happen? Keep up to date with the most important stories and the best deals, as picked by the PC Gamer team. Chris started playing PC games in the 1980s, started writing about them in the early 2000s, and (finally) started getting paid to write about them in the late 2000s. Following a few years as a regular freelancer, PC Gamer hired him in 2014, probably so he'd stop emailing them asking for more work. Chris has a love-hate relationship with survival games and an unhealthy fascination with the inner lives of NPCs. He's also a fan of offbeat simulation games, mods, and ignoring storylines in RPGs so he can make up his own. You must confirm your public display name before commenting Please logout and then login again, you will then be prompted to enter your display name.",
+          "image": "https://cdn.mos.cms.futurecdn.net/59wUMHG5fdoeJbPeQ5oaBf-2560-80.jpg"
+        },
+        {
+          "name": "Insider Gaming",
+          "owner": "insider-gaming",
+          "url": "https://insider-gaming.com/arthur-morgans-hat-gta-6/",
+          "title": "How to Find Arthur Morgan’s Hat in GTA 6",
+          "published_at": "2026-12-02T22:16:42+00:00",
+          "kind": "press",
+          "text": "GTA 6 has tons of fun things packed into its world. From Dexter Morgan’s apartment to a year-round Christmas-themed beach house , there are surprises on every street corner in Leonida. One of the most fun is a nod to Arthur Morgan, the protagonist of Rockstar’s other masterpiece, Red Dead Redemption 2 . For a small fee, you can purchase and wear Arthur’s iconic cowboy hat. Here’s how it’s done, partner. You can purchase Grand Theft Auto 6 here if you want to track down the hat yourself. Arthur Morgan’s famous cowboy hat is inconspicuously tucked away at one of Leonida’s many yard sales. In my own testing, as well as others found online, it only becomes available once you reach Chapter 2 of the game. Luckily, it’s also in the neighborhood of where most of the action takes place in this chapter. The yard sale is in Kelly County, more specifically on the southern edge of Port Gellhorn. Use the maps above to drop your marker, then mosey on over. You’ll also want to make sure you’re traveling to this location during the daytime. It’s important to note that some players have reported the yard sale doesn’t happen every day, so you may have to check more than once. It will show up, though. Once you arrive at the yard sale, you’ll know you’re in the right spot when you see the baloons and cardboard cutout of a scantily clad cowboy figure (sadly, not Arthur). There are some other items for sale here, like some vintage shoes and a button down shirt, so make sure to pick up anything else that catches your eye. At the back of the yard sale is a couch, which has a guitar case resting on it. On top of the guitat case, you’ll see Arthur’s hat. Interact with the “Genuine Cowboy Hat,” and you can purchase it for $35, which is quite the steal. Arthur’s hat is pretty much an exact replica of the RDR 2 version, though perhaps a slightly lighter shade of brown. Still, it features the same double rope banding, as well as a rope tassle at the back. Nice to see you again, cowboy. What’s your favorite Easter Egg so far in GTA 6? Let us know in the Insider Gaming Discord server . Looking for more to do in the game? Check out our GTA 6 guides and tips . For more, make sure you’re subscribed to the Insider Gaming weekly newsletter . NOTE: Insider Gaming may earn affiliate commission if you purchase items through links on Insider Gaming. Read more about affiliate commission here . Ethan Krieger got started as a sports journalist covering the NBA, but video games have always been his main passion. Since then, he's edited and written for multiple gaming outlets,…",
+          "image": "https://insider-gaming.com/wp-content/uploads/2026/12/IMG_9559.jpeg"
         },
         {
           "name": "Video Games Chronicle",
           "owner": "vgc",
-          "url": "https://www.videogameschronicle.com/news/the-next-batch-of-xbox-game-pass-titles-include-a-number-of-paid-dlc-expansions-for-bethesda-games/",
-          "title": "The next batch of Xbox Game Pass titles includes a number of paid DLC expansions for Bethesda games",
-          "published_at": "2026-12-02T12:22:16+00:00",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-janjaks-garage-safe-code/",
+          "title": "GTA 6 Janjak’s Garage safe code: How to find and open the safe",
+          "published_at": "2026-12-03T01:16:15+00:00",
           "kind": "press",
-          "text": "Paid DLC for Starfield, Doom Eternal and others are now part of Game Pass Xbox has announced the next batch of titles coming to Game Pass on consoles, PC and cloud streaming, and this time it includes some Bethesda DLC. New releases planned for December include Freestyle Football 2, an online 5v5 football game which will be available on Game Pass on day one. Also added are inKonbini â which has players running a convenience store in a small Japanese town â and disturbing visual novel Doki Doki Literature Club Plus. As well as new games being added to Game Pass, Xbox is also adding a selection of paid DLC expansions from Bethesda games to all Game Pass tiers, to celebrate the company’s 40th anniversary. This includes the Shattered Space expansion for Starfield , the Ancient Gods Part 1 + 2 expansion pack for DoomEternal, and The Freedom Chronicles Season Pass for Wolfenstein 2. The full list of games and Bethesda DLC confirmed to be coming to Game Pass in the next two weeks is as follows: Xbox has also announced that the following games will be leaving the service later this month:",
-          "image": "https://www.videogameschronicle.com/files/2024/09/starfield-shattered-space-b-1.jpg"
+          "text": "Open the Janjak’s Garage safe with this guide What is the Janjak’s Garage safe code in GTA 6? If you’re looking to crack the safe at Janjak’s Garage in GTA 6, you’ll need to know the safe code. Fortunately, finding the code is relatively straightforward once you’ve located the garage and dealt with the San4San gang members guarding the property. Here’s everything you need to know about Janjak’s Garage, including its location, safe combination and the valuable items you can find inside. Need more GTA 6 guides? Check out our GTA 6 walkthrough hub for everything you need to know about GTA 6. Guides: If you're playing Grand Theft Auto 6, make sure to checkÂ out ourÂ complete walkthrough hub , featuringÂ beginner tips , navigation experience explained , GTA 6 cheats , and more. The safe code for Janjak’s Garage is 4444. Once you’ve gained access to the garage, locate the office and check the fridge for a sticky note containing the four-digit combination. You’ll find the safe in the adjoining room. Approach it, select the option to enter the code and input 4444 to unlock it. Janjak’s Garage is located in the La Perle area of Vice City, towards the south of the neighbourhood. The property is operated by the San4San gang and serves as one of their illegal operations. You’ll recognise the building by its garage workshop and prominent automotive signage. You can find it at the map marker in the image above. If you’ve not been here yet, just go to the spot on the map and it will automatically ping. Once you’ve found the garage, you’ll need to work your way inside before accessing the office and its safe. There are several ways to approach Janjak’s Garage, but entering via the roof offers a way to get the drop on most of the gangsters. Opening the safe is only one part of clearing out Janjak’s Garage. There are several other valuable items worth collecting while you’re inside. The most obvious reward is the cash stored inside the office safe. Enter the combination 4444 to unlock it and collect the money. You can also find the San4San KZ-59 assault rifle. You’ll find the weapon inside a display case in the office, next to the television. There’s also a distinctive pink Declasse Gin Tulip parked inside the workshop. This vehicle is another of the location’s key valuables and can be taken as part of the robbery.",
+          "image": "https://www.videogameschronicle.com/files/2026/12/gta-6-janjaks-garage-safe-code-1.jpg"
+        },
+        {
+          "name": "Video Games Chronicle",
+          "owner": "vgc",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-nova-auto-junkyard-safe-code/",
+          "title": "GTA 6 Nova Auto Junkyard safe code: How to find and open the safe",
+          "published_at": "2026-12-03T01:36:53+00:00",
+          "kind": "press",
+          "text": "Open the Nova Auto Junkyard safe with this guide What is the Nova Auto Junkyard safe code in GTA 6? Players can find the safe inside the garage office at the M7 compound in Hamlet. The junkyard also contains a unique Marabunta Grande KZ-59 assault rifle and an Albany Teniente Manana lowrider, making it a worthwhile stop for players looking to collect every valuable item. Here’s everything you need to know about the Nova Auto Junkyard Safe Code. Do you need more GTA 6 guides? Check out our GTA 6 walkthrough hub for everything you need to know about GTA 6. Guides: If you're playing Grand Theft Auto 6, make sure to checkÂ out ourÂ complete walkthrough hub , featuringÂ beginner tips , navigation experience explained , GTA 6 cheats , and more. The safe combination for Nova Auto Junkyard is: 7777 Enter this code into the keypad to unlock the safe and collect the cash inside. You don’t need to find a separate note for the code to work, this is one of the set combinations in the game. The number is written on the wall directly behind the safe, while the same digits can also be found on the number plate of the Albany Teniente Manana parked nearby. Nova Auto Junkyard is located in Hamlet, in Mariana County, and is operated by M7. The compound is situated in the north-eastern part of Hamlet, close to the Layin’ Ink tattoo parlour. Look for the Robbery Opportunity marker on your map to identify the location. Once you’ve discovered the compound, you can approach the yard and begin the M7 robbery. Opening the safe is only part of the robbery. There are three main valuables worth collecting before leaving the compound. The unique KZ-59 assault rifle can be found underneath the large metal awning on the north side of the junkyard. Look for a blue shipping container and a nearby workbench. The rifle is displayed inside an open weapon case. The second key valuable is the safe inside the garage office. As you may have noticed from this guide mentioning it 5 million times, the combination is 7777. The third valuable is an Albany Teniente Manana lowrider, which can be found inside the garage next to the safe.",
+          "image": "https://www.videogameschronicle.com/files/2026/12/gta-6-nova-auto-junkyard-safe-code-1.jpg"
         }
       ]
     },
@@ -391,109 +365,147 @@
       ]
     },
     {
-      "story_id": "36e7c150479945c2",
-      "title": "Itch.io launches debut festival for new games and demos following cancellation of Steam Next Fest",
-      "summary": "Digital distribution platform Itch.io is launching a festival for new games and demos following the cancellation of February's Steam Next Fest . Read more",
+      "story_id": "d1b51b2aa2dedf41",
+      "title": "GTA 6 Is the Best-Selling Physical Game of 2026 in the United States, Despite Not Having a Disc",
+      "summary": "GTA 6 is already the best-selling physical game of the year in the United States, even though it doesn't have a disc.",
       "owners": [
         "future-plc",
-        "vox-media",
+        "valnet",
         "ziff-davis"
       ],
       "primary_owners": [],
       "fingerprints": [
-        "d0ca606b6df5e7ab",
-        "c7086ff2bcc22e86",
-        "4b94cc1613efd91e",
-        "50d035208e1265f2"
+        "fdbe7f3b4012657a",
+        "f622b1227370ed82",
+        "7e05fbf4bda13325",
+        "cb98f2285381173b"
       ],
       "sources": [
         {
-          "name": "GamesIndustry.biz",
+          "name": "IGN",
           "owner": "ziff-davis",
-          "url": "https://www.gamesindustry.biz/itchio-launches-debut-festival-for-new-games-and-demos-following-cancellation-of-steam-next-fest",
-          "title": "Itch.io launches debut festival for new games and demos following cancellation of Steam Next Fest",
-          "published_at": "2026-12-02T14:30:40+00:00",
+          "url": "https://www.ign.com/articles/gta-6-is-the-best-selling-physical-game-of-2026-in-the-united-states-despite-not-having-a-disc",
+          "title": "GTA 6 Is the Best-Selling Physical Game of 2026 in the United States, Despite Not Having a Disc",
+          "published_at": "2026-12-02T18:58:20+00:00",
           "kind": "press",
-          "text": "'New games, demos, and more festival' will take place shortly after submissions close on February 15, 2027 Digital distribution platform Itch.io is launching a festival for new games and demos following the cancellation of February's Steam Next Fest . The ' New games, demos, and more festival ' will take place shortly after submissions close on February 15, 2027. First-time releases or major updates to released projects are eligible, including early access milestones and 1.0 launches. Submissions must be new games, not existing releases that launched elsewhere but are new to Itch.io. The platform also allows games in draft or restricted status, enabling developers to submit early, update their projects, and publish them in time for the event. If the submission deadline is missed, draft and restricted pages will not be published and will not appear as participants. Submitted games must be playable at the start of the event and have a project page with a description, screenshots, and a trailer if available. Developers also have to follow Itch.io's content creator quality guidelines and provide AI disclosure. The platform stated that if a page \"is not otherwise eligible for our search and browse pages, then it will not be eligible for promotion through this festival.\" Itch.io will review submissions for eligibility and specified that \"low effort, spammy pages, [and] bulk submissions are not allowed.\" The platform's debut festival follows Valve's cancellation of its February Steam Next Fest, citing a \"substantial increase in games and their associated content\" that led to \"significant delays\" in the review process. GamesIndustry.biz asked leading indie publishers and developers for their perspectives. No More Robots CEO Mike Rose described it as a \"classic\" move by Valve, \"seeing an issue and dealing with it in a way that just confounds everyone.\" \"They've got a shitload of AI slop cementing up their pipeline, so what do they do? They cut off everyone else's legs instead of dealing with the actual problem. Notice that their blog post doesn't even mention the slop. They're just in full denial over the problem.\"",
-          "image": "https://assetsio.gnwcdn.com/Itch.io_logo.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
-        },
-        {
-          "name": "The Verge Games",
-          "owner": "vox-media",
-          "url": "https://www.theverge.com/games/1048474/itch-io-indie-game-festival-steam-next-fest",
-          "title": "Itch.io announces indie game festival after Steam cancellation",
-          "published_at": "2026-12-01T22:30:58+00:00",
-          "kind": "press",
-          "text": "Now that Valve’s February Steam Next Fest event isn’t happening, Itch.io is giving developers a new place to showcase games. Now that Valve’s February Steam Next Fest event isn’t happening, Itch.io is giving developers a new place to showcase games. Indie game platform Itch.io is going to host a festival for unreleased games in late February, an announcement that comes just one day after Valve cancelled its February 2027 Steam Next Fest event. Steam Next Fest events are often a major marketing vehicle for publishers and indie developers and a way for players to get a preview of games they might enjoy that are launching soon. But Valve said yesterday that it has grappled with a “substantial” increase in new games and that it has to “rework” aspects of the event. (The glut of games has also led to games missing their planned release dates .) Without a February Next Fest, developers lose an important opportunity to show off their game. While Itch.io is a smaller platform than Steam, which is the dominant PC games store, this new event still provides developers a valuable venue to promote their titles. Submissions for Itch.io’s “New games, demos and more festival” are open now through February 15th, 2027. Itch.io is looking for first time releases, including games that are in “Draft” or “Restricted” status, as well as “major updates” to projects that have already been released. Itch.io is planning a “homepage takeover” and a festival page, though it’s going to be watching “what kind of pages are coming in” to adjust its plans. Itch.io also says that “Low effort, spammy pages, bulk submissions are not allowed” and submitted pages must include an AI disclosure. The platform does have policies for acceptable AI use , but it noted in November that the number of game pages made per day has doubled in the “past 2 months.” While Itch.io didn’t specifically call out AI as the reason for that, AI is now much more capable at building games than it used to be — and the platform recently said that it “deleted a couple terabytes of ai slop.” Lucy James, who runs a weekly newsletter recommending PC games, is also organizing a “celebration” for new PC games to “help plug the discoverability gap that Feb’s Next Fest is leaving.”",
-          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/07/STKB361_ITCH_IO__A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+          "text": "GTA 6 is already the best-selling physical game of the year in the United States, even though it doesn't have a disc. GTA 6 is one of the biggest games of all time, as shown by its record-breaking launch that raked in nearly $4 billion in a single day . Although it has a ways to go before it has a chance of becoming the best-selling game in history, its release was an unprecedented pop culture event that was impossible to ignore. Still, despite all its hype and success, Rockstar made some controversial decisions with it latest title ahead of launch. Over the summer, the studio confirmed that it would not offer a disc for GTA 6, with physical copies merely including a code in a box. This understandably upset fans who wanted to own a copy of one of the most significant video game releases in history, rather than being granted use of a digital license. Still, despite all of the hooplah about this decision, it was a massive success; Circana's Matt Piscatella reported that after just one week, GTA 6 became the best-selling physical release in 2026 in the United States. It's the USA's biggest physical launch in units and dollars since The Legend of Zelda: Tears of the Kingdom in 2023. Although it's no surprise that GTA 6 is a massive success in general, this specific stat is a bit surprising. The Legend of Zelda: Ocarina of Time's physical release had a massive turnout, partially thanks to midnight launches. The game sold over a million physical copies in its first week, and 5.2 million units were sold in total within the first four days , suggesting roughly 20% of people who bought the game got a hard copy. This means GTA 6 sold more than 1 million physical copies, though the exact figure hasn't yet been revealed. Of course, GTA 6 reached audiences that aren't totally in the loop on gaming news. It's entirely possible that some people bought it without realizing it didn't include a disc. Some fans are still holding out hope that there will be a proper physical version of GTA 6 later down the line, which Take-Two itself hasn't ruled out . CEO Strauss Zelnick noted that they're \"open minded,\" but ultimately had nothing to announce regarding a disc for the game. IGN also asked Zelnick about why they went with a digital-only release for GTA 6 earlier this summer. Zelnick noted that he believes discs \"don't really make sense for the consumer\" in an all-digital world. “In order to play video games, you need to be connected today,” Zelnick said. “So everyone's connected. So it's just a matter of the most efficient way to get the title into people's hands.” He also suggested that the game's commercial performance wouldn't suffer due to the lack of a disc, and it seems he was proven right. GTA 6 became the biggest game launch in the history of PlayStation , pulling in 39 million players in its first week. Rockstar has set a radically high bar for the entertainment industry, and it remains to be seen if anyone will be able to clear it. Just getting started in GTA 6 or wondering what to do next? Check out the Official Grand Theft Auto 6 guide right here on IGN. If you're still getting your bearings, discover GTA's new systems with the Beginner's Guide - 67 Tips and Tricks , or get all the details on the first chapters with the Chapter 1 Guide and Tips , Chapter 2 Guide and Tips , and Chapter 3 Guide and Tips . If you're already driving all around Leonida and want to know everything there is to find and do, see the Leonida interactive map . Cade Onder is a freelancer for IGN's news team. He covers all things entertainment, including gaming, film, and more. You can find him on Twitter @Cade_Onder.",
+          "image": "https://assets-prd.ignimgs.com/2026/12/02/hyjuyq-xsaars-a-1796233801799.jpeg?width=1280&format=jpg&auto=webp&quality=80"
         },
         {
           "name": "GamesRadar",
           "owner": "future-plc",
-          "url": "https://www.gamesradar.com/games/itch-io-announces-its-own-steam-next-fest-but-games-made-with-ai-arent-entirely-banned-despite-user-feedback/",
-          "title": "Itch.io announces its own Steam Next Fest, but games made with AI aren't entirely banned despite player feedback",
-          "published_at": "2026-12-02T13:03:24+00:00",
+          "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-didnt-need-a-disc-to-be-the-best-selling-physical-game-of-the-year-and-the-biggest-us-release-since-zelda-tears-of-the-kingdom/",
+          "title": "GTA 6 didn't need a disc to be the best-selling physical game of the year",
+          "published_at": "2026-12-02T16:33:17+00:00",
           "kind": "press",
-          "text": "\"I have to wonder why you bothered asking\" In the absence of Valve hosting Steam Next Fest in February, Itch.io has confirmed its plans for the New Games, Demos, and More festival. Valve announced it is canceling its next Steam Next Fest , a decision that made some sense when you looked at just how much was being released into the program, which was making it a real needle-in-a-haystack job to find the demos you actually like. This was made worse by the sheer amount of low-quality games using AI being fed into the festival, and while Valve acknowledged the issue earlier this year, its statement didn't really point to it as a major factor in Next Fest's issues, despite the last edition being plagued by games using the slop machine . Shortly after Valve 's announcement, Itch confirmed it was working on something , and less than a day later, it announced the catchy Itch.io New Games, Demos and More festival . This will take place in February, with game submissions now open, and Itch specifically looking for first-time releases or substantial content updates to projects. The post does specify \"no bulk generated AI slop pages,\" which feels like a step in the right direction compared to Steam's efforts, adding that \"we'll be doing a pass over the submissions for eligibility\" (which again, is a good sign). But despite the overwhelming feedback from players, it looks like AI games will be allowed, with the FAQ noting that \"all pages must include an AI disclosure.\" Over on Bluesky , Itch notes, \"This is our first time running something like this, so bear with us. Submit your page early and keep improving it. Our staff can see what's been submitted, which helps us plan how to present the event around what people are making.\" The majority of the responses, however, are questioning Itch's decision to still allow AI in the festival, with one response saying, \"I have to wonder why you bothered asking what people would like to see. You had an opportunity here.\" So it remains to be seen whether this event will face the same issues Steam Next Fest always has. Weekly digests, tales from the communities you love, and more Valve doesn't want to talk about it, but Steam's slop problem is obvious: AI disclosures are up nearly 500% in 2 years, and most games never crack 10 concurrent players Scott has been freelancing for over four years across a number of different gaming publications, first appearing on GamesRadar+ in 2024. He has also written for the likes of PC Gamer, Eurogamer, VG247, Play, TechRadar, and others. He's typically rambling about Metal Gear Solid, God Hand, or any other PS2-era titles that rarely (if ever) get sequels. You must confirm your public display name before commenting Please logout and then login again, you will then be prompted to enter your display name.",
-          "image": "https://cdn.mos.cms.futurecdn.net/4jdx7wjBG3q5x4cq6tfciM-1920-80.jpg"
+          "text": "\"Enough people are buying them so we're going to see more and more,\" analyst Mat Piscatella says GTA 6 technically has a physical version available at retail, but it only includes a plastic case, a code for the game, and a fold-out poster – there's no disc in that box. Yet that hasn't stopped Rockstar's latest open-world crime game from being the best-selling 'physical' game in years. \"After just one week in market, Grand Theft Auto VI is 2026's best-selling physical video game in the US,\" according to Mat Piscatella of analyst group Circana. \"It is the US' biggest physical launch in both units and dollars since 2023's The Legend of Zelda: Tears of the Kingdom.\" The stats are similar outside the US, too. Based on data from Nelson IQ, The Game Business reported last week that GTA 6 was the UK's biggest physical game launch since FIFA 20 in 2019. The report also notes that GTA 6 sold over a million physical units in France over its first three days, and was the biggest physical launch in the history of Spain's charts. \"Folks are free to not like it or want it,\" Piscatella notes , \"but [game-key cards] and [codes-in-box] are cheaper to produce and enough people are buying them so we're going to see more and more. And these are helping physical sales at retail get back to growth. Shrug.\" I bought the GTA 6 box, despite my disappointment at the slow erosion of physical media. Maybe Piscatella's right, and sales of a mostly-empty box will show publishers that there's still a healthy appetite for physical games at retail. Or, perhaps, they'll take it as an indication that people don't really care about discs these days anyway. Either way, at least I've got a nice box for my shelf – even if its contents are worth less than a game-key card. You can check out our GTA 6 review to see our thoughts on Rockstar's latest game. You can also read our GTA 6 guides for some helpful tips. 2. Best controller for Xbox: GameSir G7 Pro 3. Best headset: SteelSeries Arctis Nova Pro Wireless 4. Best budget headset: Turtle Beach Stealth 500 Weekly digests, tales from the communities you love, and more Dustin Bailey joined the GamesRadar team as a Staff Writer in May 2022, and is currently based in Missouri. He's been covering games (with occasional dalliances in the worlds of anime and pro wrestling) since 2015, first as a freelancer, then as a news writer at PCGamesN for nearly five years. His love for games was sparked somewhere between Metal Gear Solid 2 and Knights of the Old Republic, and these days you can usually find him splitting his entertainment time between retro gaming, the latest big action-adventure title, or a long haul in American Truck Simulator. You must confirm your public display name before commenting Please logout and then login again, you will then be prompted to enter your display name.",
+          "image": "https://cdn.mos.cms.futurecdn.net/YStK3kAiQWgxho33L4VjMA-1920-80.jpg"
+        },
+        {
+          "name": "Polygon",
+          "owner": "valnet",
+          "url": "https://www.polygon.com/2026-best-video-game-action/",
+          "title": "Inside 2026’s Best Video Game Action",
+          "published_at": "2026-12-02T19:21:55+00:00",
+          "kind": "press",
+          "text": "Hear from the makers of Onimusha, Gears of War, Denshattack!, Ace Combat, and more We love watching people do impossible things in movies. And us action obsessives will happily spend 20 minutes watching stunt performers explain how they threw themselves through a window, or VFX artists break down exactly how they made a spaceship explode without actually exploding a spaceship. There is something irresistible about pulling back the curtain on the machinery that makes action feel real. Video game craftspeople deserve the same recognition. We all know deep down that, in the heat of great first-person shooter moment or adrenaline-rush race, somebody has spent an absurd amount of time figuring out how to make your brain believe that you are doing something incredible. You’re not actually flying a fighter jet at tremendous speed, parrying a samurai’s sword, hurtling down a galactic racetrack at hundreds of miles per hour, or sprinting through a neon-soaked arena while everything on screen is exploding. You’re sitting there holding a controller. So why is your heart-racing? For our next Polygon GOTY Talk, we went to the developers behind some of 2026’s most exciting action games — from Ace Combat 8 and Gears of War: E-Day to Onimusha: Way of the Sword , Mina the Hollower , 007 First Light , Star Wars: Galactic Racer , Denshattack! and Control Resonant — about the weird little tricks, systems, animations, physics, camera shakes, enemy behaviors, visual cues, and split-second decisions that turn buttons into action. Sometimes that means making a sword clash like a sword. Sometimes it means figuring out how to make a train go impossibly fast without turning its challenges into a memorization exercise. And sometimes, as Jane Fiona of Don’t Stop Girlypop puts it, it means embracing the glorious chaos of having “what the f**k is going on on screen?” because, well, yeah, what the f**k is going on on screen? These developers know exactly how to make the magic of “game feel” work, but all with their own philosophies. So watch the whole video to hear how these teams pulled it off — and then tell us: What was your favorite action game this year?",
+          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/action.jpg?w=1600&h=900&fit=crop"
         },
         {
           "name": "Eurogamer",
           "owner": "ziff-davis",
-          "url": "https://www.eurogamer.net/itch-festival-steam-next-fest-cancelled",
-          "title": "As Valve cancels February Steam Next Fest, Itch.io rushes to plug the gap and announces a February games festival of its own",
-          "published_at": "2026-12-02T16:07:30+00:00",
+          "url": "https://www.eurogamer.net/gta-6-best-selling-physical-game-zelda",
+          "title": "Despite Rockstar's code-in-a-box strategy, GTA 6 is the US' best-selling physical game launch since The Legend of Zelda: Tears of the Kingdom",
+          "published_at": "2026-12-02T20:26:20+00:00",
           "kind": "press",
-          "text": "Indie-focused PC gaming platform Itch.io has sniffed an opportunity. A day or so after Valve announced it was cancelling February's Steam Next Fest - while it works out how to deal with increasingly overwhelming amounts of game submissions - Itch.io has announced a gaming festival of its own. Itch.io's festival, which doesn't yet have a catchy name (Itch Fest? Take it: it's yours if you want it), will also run in February 2027, and is specifically focused around showcasing new games. Or projects with substantially new additions, like 1.0 releases or expansions - that sort of thing. There'll be a homepage takeover and lots of noise; it'll be a proper event. Also, Itch.io is promising some sort of curation in the form of checking submissions for \"eligibility\". \"We want players to have something new to explore,\" Itch.io wrote. \"Pages that don't qualify will be removed. Spammers will be banned. No bulk generated AI slop pages. If your release isn't something you would click on when browsing a list of games then don't even bother submitting it!\" All pages must include an AI disclosure as well. NSFW games are okayed for entry, and tools and comics are allowed, though \"the amount of exposure for them may be less\". \"Exposure\" being probably the wrong choice of word in close proximity to NSFW games. Nevertheless, projects which aren't playable or experience-able \"probably aren't a good fit\", Itch.io noted. Submissions are open until 15th February. Valve cancelled Steam Next Fest amid mounting pressure to do something about the staggering number of games involved in it and the discoverability problems this creates. Games quickly farted out with generative-AI - an issue Valve doesn't seem tremendously bothered about - are only exacerbating the issue. \"We want Steam to continue to be a place where developers can thrive and find their audience,\" Valve wrote, \"and where players can easily find games they'll love, and we know that Next Fest is a valuable event for that. To keep it that way, we're taking more time to work on improvements that won't be ready in time for February. \"Our hope is that the work we're doing in the coming weeks and months will lead to an improved Next Fest experience for both developers and players.\"",
-          "image": "https://assetsio.gnwcdn.com/itch-steam-fest.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+          "text": "Beating Ocarina of Time in the year-end chart. The enormously popular and unfortunately disc-less GTA 6 continues to set records, this time by becoming the best-selling physical game of the year in the US. You might not need me to tell you that GTA 6 is a huge success because, well, it's almost inescapable right now - Take-Two announced the game made $3.79 billion by the end of its first full day , selling 32.5m before its global launch, and the hype's even trickled down to GTA 6: The Album's record-setting debut . But what's slightly more surprising is how successful GTA 6 has been at retail, especially considering the fact that boxed editions of the crime epic only include a download code, not a disc. \"After just one week in market, Grand Theft Auto 6 is 2026's best-selling physical video game in the US,\" Circana analyst Mat Piscatella shared on BlueSky . That also means GTA 6 has overtaken this year's Ocarina of Time remake in boxed sales units. \"It is the US' biggest physical launch in both units and dollars since 2023's The Legend of Zelda: Tears of the Kingdom ,\" he added. Circana's estimates don't include an exact number of copies sold right now, but last month, the Switch 2's Ocarina of Time became the first game in three years to sell more than 1m physical units during its release week in the US. Thus, GTA 6 has also almost certainly exceeded 1m boxed units in the US so far. The boom in physical sales isn't isolated to the US, either. Boxed video game sales in the UK went up 409 percent for the week ending 21st November, compared to the week prior - the country's biggest week for physical games since December 2018 - and GTA 6 accounted for 74 percent of them all. GTA 6 reportedly captured more than 40% of all playtime on PS5 and Xbox consoles during its first week, as well. The split between digital and physical game sales has been under more scrutiny in recent months, largely due to Sony's decision to end the production of new PlayStation discs in January 2028 . Boycotts and internet backlash followed, but Sony seemingly isn't budging.",
+          "image": "https://assetsio.gnwcdn.com/gta-6-jason_9MumaLo.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
         }
       ]
     },
     {
-      "story_id": "f48d2a7fcf478e81",
-      "title": "Pokemon Pokopia Is Getting A Fashion Makeover With Its Next DLC",
-      "summary": "Pokemon Pokopia is about to get fashionable with the second part of its three-part expansion pass DLC, Dazzling Decorations. Out on December 9, the DLC will introduce new accessories, an Alcremie Pokemon named Galcremie, and \"trendy pics\" for players to snap. In a new trailer, The Pokemon Company shed a few more details on Dazzling Decorations. Galcremie is described as having a \"perpetually...",
+      "story_id": "ca7e62362456add3",
+      "title": "GameStop is auctioning off the ‘Game Informer Vault’",
+      "summary": "GameStop, which shut down Game Informer in 2024 (though the magazine has since returned under new ownership), announced today that it's auctioning off the \"Game Informer Vault,\" a collection that the company says includes \"more than 14,000 cataloged items spanning generations of video games and gaming culture.\" The price of the auction on eBay, as […]",
       "owners": [
-        "fandom",
-        "gematsu",
-        "keleops"
+        "future-plc",
+        "vgc",
+        "vox-media"
       ],
       "primary_owners": [],
       "fingerprints": [
-        "71050b94e3515475",
-        "b56a9e8d841aa367",
-        "8f4f109942710b9a"
+        "419c19391e41afa9",
+        "14427ea789c9b96f",
+        "ca5a472d94eb9a36"
       ],
       "sources": [
         {
-          "name": "GameSpot",
-          "owner": "fandom",
-          "url": "https://www.gamespot.com/articles/pokemon-pokopia-is-getting-a-fashion-makeover-with-its-next-dlc/",
-          "title": "Pokemon Pokopia Is Getting A Fashion Makeover With Its Next DLC",
-          "published_at": "2026-12-02T15:38:07+00:00",
+          "name": "The Verge Games",
+          "owner": "vox-media",
+          "url": "https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction",
+          "title": "GameStop is auctioning off the ‘Game Informer Vault’",
+          "published_at": "2026-12-02T23:27:44+00:00",
           "kind": "press",
-          "text": "",
-          "image": ""
+          "text": "You can now bid for ‘more than 14,000 cataloged items’ from Game Informer’s archives.﻿ You can now bid for ‘more than 14,000 cataloged items’ from Game Informer’s archives.﻿ GameStop, which shut down Game Informer in 2024 (though the magazine has since returned under new ownership ), announced today that it’s auctioning off the “Game Informer Vault,” a collection that the company says includes “more than 14,000 cataloged items spanning generations of video games and gaming culture.” The price of the auction on eBay , as of this writing, is already more than $25,000. The Vault contains “games, consoles, controllers, collectibles, statues, promotional materials, posters, accessories, strategy guides, and memorabilia,” according to GameStop. You can browse a full list of the collection in a spreadsheet shared by the company . “For years, editors relied on the collection to revisit old releases, research gaming history, compare generations of hardware, and track down titles that had all but disappeared,” GameStop says. “From the earliest days of Nintendo and Sega to PlayStation, Xbox, and modern gaming, the Vault became a physical record of an industry that never stopped evolving.”",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/s-l1600-2.jpg?quality=90&strip=all&crop=0%2C23.821989528796%2C100%2C52.356020942408&w=1200"
         },
         {
-          "name": "Gematsu",
-          "owner": "gematsu",
-          "url": "https://www.gematsu.com/2026/12/pokemon-pokopia-dlc-expansion-pass-part-2-dazzling-decorations-details-new-features-version-3-0-0-update",
-          "title": "Pokemon Pokopia DLC ‘Expansion Pass Part 2: Dazzling Decorations’ details new features, version 3.0.0 update",
-          "published_at": "2026-12-02T14:21:56+00:00",
+          "name": "PC Gamer",
+          "owner": "future-plc",
+          "url": "https://www.pcgamer.com/gaming-industry/gamestop-is-auctioning-off-a-game-informer-vault-with-14-889-items-of-videogame-memorabilia-hardware-and-games-collected-by-the-long-running-magazine-and-former-staff-arent-happy-donate-it-or-give-it-back-to-us-so-we-can/",
+          "title": "GameStop is auctioning off a 'Game Informer Vault' with 14,889 items of videogame memorabilia, hardware, and games collected by the long-running magazine and former staff aren't happy: 'Donate it. Or give it back to us so we can'",
+          "published_at": "2026-12-03T00:59:41+00:00",
           "kind": "press",
-          "text": "Publisher The Pokemon Company and developers Game Freak and Koei Tecmo have released a new trailer, information, and screenshots for cozy life simulation game Pokemon Pokopia paid downloadable content “Expansion Pass Part 2: Dazzling Decorations,” introducing new accessories, “trendy pics,” a slightly peculiar-looking Alcremie named Galcremie, and the version 3.0.0 update due out alongside the content. Here are the details, via The Pokemon Company: Galcremie is a fashion-loving Alcremie adorned with an assortment of sweets. They have a perpetually positive, worry-free disposition. In Part 2, Galcremie will teach everyone all about fashion and advise the player on current fashion trends. Enjoy Fashion and Take Trendy Pics with Newly Added Accessories In Part 2, Pokemon can wear accessories on their head, back, tail, and more. Having Pokemon wear accessories they like can raise their comfort level. After the player has outfitted their Pokemon pals with accessories, they can take “trendy pics,” which are photos featuring particular accessories, backgrounds, and more. After hearing what’s currently trending from Galcremie, such as “cute,” “cool,” or something else, the player can decorate their stage with furniture and wallpaper to match the trend and ask their Pokemon friends to be their model. New furniture will also be available in Dazzling Decorations, allowing for even more choices to decorate your stage and meet more Pokemon. Pokemon Pokopia Free Software Update (Version 3.0.0) The free software update coming December 9 will increase the maximum number of in-game photos you can take from 80 to 200 and allow players to decorate their photos after taking them with frames and newly added stickers. Players can also fly a drone camera to capture photos from different angles. A newly added Item Search feature will also allow the player to select an item they have already obtained from the Collection menu in their Pokedex and select Search to guide them to where the item is. Pokemon Pokopia is available now for Switch 2 . The paid downloadable content “Expansion Pass Part 2: Dazzling Decorations” is due out on December 9. Watch the trailer below. View the screenshots at the gallery .",
-          "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Pokopia-DLC_12-02-26.jpg"
+          "text": "In 2024, after a historic 33-year run, Game Informer magazine was closed down by its owner GameStop . While Game Informer was subsequently acquired and relaunched by Gunzilla Games , GameStop still had access to a valuable part of the magazine's history: the Game Informer Vault, a collection of videogames, hardware, collectibles, strategy guides, posters, and other promotional material as well as an archive of the magazine itself. GameStop has now put the entire vault up as a single listing on eBay , and the bidding is currently over $100,000 and rising. Andy McNamara, former editor-in-chief of Game Informer, has spoken out against the collection being sold to a private bidder. \"When GameStop shuttered Game Informer, I asked that the collection that WE started (because we loved video games) and had administered for decades was given back to us,\" McNamara said on X. \"They refused. We wanted OUR collection donated as we curated those items, which included items that were gifts to editors or donations from GI fans and game publishers who also believed in game preservation.\" Said collection includes everything from life-size statues of Vault Boy, Lara Croft, the Prince of Persia, and Kane & Lynch to three Valve Indexes and two Vive headsets. There's a ton of boxed PC games including copies of Wolfenstein 3D, Fallout 2, StarCraft: Brood War, Heretic, Star Wars: X-Wing, Trespasser, and Silent Hill 2, 3, and 4, as well as Leisure Suit Larry's Casino. There's a first-generation Steam Controller in there. It's a testament to the packrat sensibility so vital to preserving history, because you never know what's going to become significant in time. Which is why McNamara thinks it shouldn't be sold: \"To see Gamestop take our sweat and passion for games and throw it up on Ebay. Well, I'll let you guess how that makes me feel. Donate it. Or give it back to us so we can.\" Fortunately, the Video Game History Foundation was given Game Informer's press material . Phil Salvador, the VGHF's library director, wrote on Discord, \"The former editors Andy McNamara and Andrew Reiner separately donated their entire collection of press releases, game builds, and press discs to us, so we have that thankfully\". Founder Frank Cifaldi added, \"the wishes of leadership were that we'd end up with this collection if anything happened, but I wasn't banking on it\". From the creators of Edge: A free weekly videogame industry newsletter, featuring in-depth news, expert analysis and exclusive interviews Best laptop games : Low-spec life Best Steam Deck games : Handheld must-haves Best browser games : No install needed Best indie games : Independent excellence Best co-op games : Better together Jody's first computer was a Commodore 64, so he remembers having to use a code wheel to play Pool of Radiance. A former music journalist who interviewed everyone from Giorgio Moroder to Trent Reznor, Jody also co-hosted Australia's first radio show about videogames, Zed Games . He's written for Rock Paper Shotgun , The Big Issue, GamesRadar , Zam , Glixel , Five Out of Ten Magazine , and Playboy.com , whose cheques with the bunny logo made for fun conversations at the bank. Jody's first article for PC Gamer was about the audio of Alien Isolation , published in 2015. Jody edited PC Gamer Indie from 2017 to 2018, and he eventually lived up to his promise to play every Warhammer videogame. You must confirm your public display name before commenting Please logout and then login again, you will then be prompted to enter your display name.",
+          "image": "https://cdn.mos.cms.futurecdn.net/MQTZYPGYDviwA8Q5ibRT9N-1920-80.jpg"
         },
         {
-          "name": "Kotaku",
-          "owner": "keleops",
-          "url": "https://kotaku.com/pokemon-pokopia-alcremie-galcremie-dazzling-decorations-expansion-2001002636",
-          "title": "Pokémon Pokopia’s DLC Introduces A New Pokémon Form That Serves Even In The Post-Apocalypse",
-          "published_at": "2026-12-02T14:50:40+00:00",
+          "name": "Video Games Chronicle",
+          "owner": "vgc",
+          "url": "https://www.videogameschronicle.com/news/gamestop-is-selling-game-informers-entire-vault-of-nearly-15000-items-and-its-former-editor-is-angry/",
+          "title": "GameStop is selling Game Informer’s entire vault of nearly 15,000 items and its former editor is angry",
+          "published_at": "2026-12-03T10:01:17+00:00",
           "kind": "press",
-          "text": "PokÃ©mon Pokopia âs expansion pass continues with Dazzling Decorations , a new update coming on December 9 that adds a ton of fashion and customization options to the post-apocalyptic life sim. Thatâs cool and all, but itâs definitely not enough for me to boot the game back up during such a busy season. However, the latest trailer for the DLC reveals one of the new named PokÃ©mon that will debut in the game next week, and even if I wonât be playing the game again until the third, hopefully more substantial DLC comes out next year, I gotta give this girl her flowers because sheâs absolutely serving. I suppose it makes sense that the character debuting in the fashion update would also be bringing her own iconic look. Galcremie, an Alcremie whose whipped-cream body is adorned with charms and whose hair is teased to Arceus, seems to be the source of all the new accessories that players will be able to deck out PokÃ©mon with in Pokopia âs next update. Sheâs here to teach you how to accessorize and get glammed-up for the camera. Like the other named PokÃ©mon in Pokopia , she seems to be a variant unlike most Alcremie youâll find in the main games. With a dark red body and a hairstyle tall enough to support the weight of multiple colorful charms, her color scheme and overall look donât match any of Alcremieâs usual nine forms. Professor Tangrowth even notes that sheâs unlike any Alcremie that heâs ever seen. Itâs possible Galcremieâs appearance, like that of Peakychu and Mosslax, will be explained in Pokopia as a result of the gameâs post-apocalyptic events, or she could just be built different. Whatever the cause of her coloration and cunty hair, she is determined to serve even under the most dire of circumstances. If weâre going to rebuild society, we might as well look good when doing it, right? Dazzling Decorations is the second of three expansions coming as part of Pokopia âs Expansion Pass. The first update was Bubbly Basin , which launched in August and added a new underwater town for players to renovate. The third update, set to launch next year, will also include a new area, but further details are unknown. Donât miss the latest reviews, news and tips. Sign up for our free newsletter. More and more games are figuring out that I don't want to have to remember where I left my high-quality copper It turns out itâs possible to recruit limited-time PokÃ©mon within the bounds of the game The life simâs new Bubbly Basin DLC is out, but so is a big update for everyone",
-          "image": "https://kotaku.com/app/uploads/2026/12/galcremie.jpg"
+          "text": "Bidding is currently at $100 million for the trove of games, hardware and promotional items US retailer GameStop is auctioning off the entire archives of Game Informer magazine, much to the anger of the former editor who worked there for nearly three decades. Game Informer launched in August 1991, and ran for 33 years, with a total of 368 issues published. It started off as the creation of video game retailer FuncoLand, but when GameStop acquired FuncoLand in 2000 it also acquired Game Informer as a result. GameStop discontinued Game Informer in August 2024, but the publication was acquired by Gunzilla Games in March 2025 and relaunched its website and print magazine. Now, however, GameStop has announced that it will auctioning off the entire archives from the former Game Informer offices, with more than 30 decades’ worth of hardware, software and promotional items available in a single lot. “Behind the magazine was a collection that grew with every issue,” GameStop said in a statement. “Games covered by the editorial team found their way onto shelves, along with consoles, hardware, promotional materials, collectibles, and just about everything else worth holding onto. Eventually, those shelves became an entire room: the Game Informer Vault. “For years, editors relied on the collection to revisit old releases, research gaming history, compare generations of hardware, and track down titles that had all but disappeared. From the earliest days of Nintendo and Sega to PlayStation , Xbox , and modern gaming, the Vault became a physical record of an industry that never stopped evolving. “It became the most important video game collection in history. But games were made to be played, not kept on shelves. After years behind closed doors, GameStop is bringing the entire collection to auction, giving one buyer the opportunity to take home a remarkable piece of gaming history. “Introducing the Game Informer Vault: more than 14,000 cataloged items spanning generations of video games and gaming culture. From Atari to PlayStation 5 , NES to Nintendo Switch , and everything in between, this is a collection unlike anything else in the world. “Inside are games, consoles, controllers, collectibles, statues, promotional materials, posters, accessories, strategy guides, and memorabilia. It is a cross-section of gaming history that would be impossible to assemble today.” For more than three decades, Game Informer was at the center of video game culture. It covered the releases that defined generations, the consoles that ushered in new eras of gaming, and the stories, people, and innovations that pushed the industry forward. A fixture at GameStopâ¦ pic.twitter.com/jW9I0aLGlG The auction, which currently sits at a highest bid of $100 million,Â consists of 14,888 items, all of which are listed in a spreadsheet , and includes a wealth of not only complete in box games and hardware, but other items like arcade cabinets, life-sized statues and framed artwork. Andy McNamara â who started on Game Informer from issue 1, became editor-in-chief by issue 16 and stayed for nearly 30 years before leaving in June 2020 â expressed his anger on X that GameStop had refused his request to preserve the vault. “When GameStop shuttered Game Informer I asked that the collection that WE started (because we loved video games) and had administered for decades was given back to us,” McNamara wrote. “They refused. We wanted OUR collection donated as we curated those items, which included items that were gifts to editors or donations from GI fans and game publishers who also believed in game preservation. “All of this history could have been lost, destroyed or scattered in the wind without our commitment to The GI Vault that WE created. A collection WE started on a whim because video game history is important to US. “It was important to me as the someone who worked on GI from issue 1 to issue 327. Almost 30 years.Â To see Gamestop take our sweat and passion for games and throw it up on Ebay. Well, Iâll let you guess how that makes me feel. “Donate it. Or give it back to us so we can.”",
+          "image": "https://www.videogameschronicle.com/files/2026/12/game-informer-vault.jpg"
+        }
+      ]
+    },
+    {
+      "story_id": "2d9ff714dcee70a0",
+      "title": "Prêmio Jogo do Ano de 2026 do PS Blog: os indicados foram anunciados e as votações já estão abertas",
+      "summary": "Este foi um ano repleto de jogos excelentes. Sequências muito aguardadas, novos sucessos, jogos independentes imperdíveis e muito mais. Para celebrar esses lançamentos e o talento por trás deles, estamos anunciando os indicados do Jogo do Ano 2026 do PS Blog. Essas listas destacam não só os melhores jogos do ano, mas também o trabalho […]",
+      "owners": [
+        "olhar-digital",
+        "sony"
+      ],
+      "primary_owners": [
+        "sony"
+      ],
+      "fingerprints": [
+        "136afa0bfbdfe433",
+        "5c331cb20a65269f"
+      ],
+      "sources": [
+        {
+          "name": "PlayStation Blog BR",
+          "owner": "sony",
+          "url": "https://blog.br.playstation.com/2026/12/01/premio-jogo-do-ano-de-2026-do-ps-blog-os-indicados-foram-anunciados-e-as-votacoes-ja-estao-abertas/",
+          "title": "Prêmio Jogo do Ano de 2026 do PS Blog: os indicados foram anunciados e as votações já estão abertas",
+          "published_at": "2026-12-01T14:59:14+00:00",
+          "kind": "primary",
+          "text": "Vote nos seus jogos favoritos desse ano que passou Este foi um ano repleto de jogos excelentes. Sequências muito aguardadas, novos sucessos, jogos independentes imperdíveis e muito mais. Para celebrar esses lançamentos e o talento por trás deles, estamos anunciando os indicados do Jogo do Ano 2026 do PS Blog. Essas listas destacam não só os melhores jogos do ano, mas também o trabalho incrível de profissionais criativos em diversas áreas: direção de arte, design de áudio, história e muito mais. No fim das contas, a decisão de quem serão os vencedores de cada categoria está nas mãos de vocês. Vote em qualquer uma das 19 categorias abaixo antes do encerramento das votações para ajudar seus jogos favoritos a receber reconhecimento. Os títulos com a maioria dos votos até o encerramento das votações serão reconhecidos com os troféus de Bronze, Prata, Ouro e Platina do PS Blog ao anunciarmos os resultados em algumas semanas. Você também tem a opção de adicionar um título que, na sua opinião, melhor represente essa categoria neste ano por meio do campo de preenchimento livre em cada categoria. Como sempre, existem algumas regras para as categorias e seus indicados: Então, vote nas enquetes abaixo para apoiar seus jogos e desenvolvedores favoritos. Mas não perca tempo: a votação será encerrada na próxima terça-feira, 8 de dezembro, às 23h59 (horário do Pacífico). Jogo PlayStation Mais Esperado de 2027 ou Além",
+          "image": "https://blog.br.playstation.com/tachyon/sites/4/2026/12/f47ef59b7a52b492834669970da0beff9ebb2021.jpg"
+        },
+        {
+          "name": "Olhar Digital Games",
+          "owner": "olhar-digital",
+          "url": "https://olhardigital.com.br/2026/12/02/games-e-consoles/premio-jogo-do-ano-2026-ps-blog-votacao-aberta/",
+          "title": "Prêmio Jogo do Ano 2026 do PlayStation Blog: votação aberta",
+          "published_at": "2026-12-02T20:00:00+00:00",
+          "kind": "press",
+          "text": "Com 19 categorias em disputa e votação aberta até as 4h59 de quarta-feira (9), no horário de Brasília, o Prêmio Jogo do Ano 2026 do PS Blog já está nas mãos dos jogadores. A PlayStation divulgou a lista de indicados e liberou a votação pública para eleger os destaques do ano. A premiação celebra os principais lançamentos de 2026 e o trabalho dos estúdios em categorias como melhor direção de arte, narrativa e personagem. O jogador não precisa se limitar à lista: além das enquetes oficiais, cada categoria tem um campo de preenchimento livre para sugerir outros títulos. Os mais votados serão reconhecidos com os troféus de Bronze, Prata, Ouro e Platina do PS Blog. Os vencedores serão revelados nas próximas semanas. A edição de 2026 contempla jogos lançados até 30 de novembro. Quem chegou depois dessa data fica elegível para a premiação do ano seguinte. Algumas categorias têm regras próprias. Melhor Jogo em Continuidade é destinada a títulos anteriores que receberam grandes conteúdos ou atualizações ao longo de 2026. Já Melhor Relançamento foca em ports e remasterizações, sem incluir remakes. Na categoria Mais Aguardado, jogos que já venceram o Troféu de Platina em edições passadas não concorrem novamente. A ideia é abrir espaço para que outros títulos conquistem o prestígio. Para conferir todos os indicados e registrar seus votos, é só acessar o PlayStation Blog . Amazon Prime também é feito para jogadores! Todo mês, obtenha itens exclusivos, jogos grátis, uma assinatura gratuita na Twitch.tv e muito mais com sua assinatura Prime . Clique aqui para um teste gratuito de 30 dias . É técnica em audiovisual e community manager com 7 anos de experiência no universo gamer.",
+          "image": "https://img.odcdn.com.br/wp-content/uploads/2026/12/PlaystationBlog.jpg"
         }
       ]
     }
