@@ -18,7 +18,10 @@
     "query": "GTA 6 best-selling physical game",
     "alt": "Imagem de Jason em GTA 6, jogo da Rockstar Games",
     "url": "https://assetsio.gnwcdn.com/gta-6-jason_9MumaLo.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-    "credit": "Imagem: Eurogamer"
+    "credit": "Imagem: Eurogamer",
+    "path": "/assets/img/gta-6-e-o-jogo-fisico-mais-vendido-de-20-0f6de45d.jpg",
+    "source_url": "",
+    "foco": "50% 35%"
   },
   "sources": [
     {
@@ -40,7 +43,7 @@
       "title": "GTA 6 best-selling physical game, beating Ocarina of Time"
     }
   ],
-  "status": "draft",
+  "status": "published",
   "body": [
     {
       "type": "p",
@@ -97,5 +100,7 @@
       "text": "O Eurogamer lembra que a discussão sobre físico e digital está sob maior escrutínio por causa da decisão da Sony de encerrar a produção de novos discos de PlayStation em janeiro de 2028, que gerou boicotes e reações na internet. A Pixelzada atualiza a matéria quando a Circana ou a Take-Two divulgarem números exatos de unidades.",
       "items": []
     }
-  ]
+  ],
+  "published_at": "2026-12-03T10:48:57+00:00",
+  "updated_at": "2026-12-03T10:48:57+00:00"
 }

@@ -18,7 +18,9 @@
     "query": "Game Informer Vault auction",
     "alt": "Itens do acervo Game Informer Vault leiloado pela GameStop",
     "url": "https://www.videogameschronicle.com/files/2026/12/game-informer-vault.jpg",
-    "credit": "Imagem: Video Games Chronicle"
+    "credit": "Imagem: Video Games Chronicle",
+    "path": "/assets/img/gamestop-leiloa-o-game-informer-vault-co-63edcf6a.jpg",
+    "source_url": ""
   },
   "sources": [
     {
@@ -40,7 +42,7 @@
       "title": "GameStop is selling Game Informer's entire vault of nearly 15,000 items and its former editor is angry"
     }
   ],
-  "status": "draft",
+  "status": "published",
   "body": [
     {
       "type": "p",
@@ -102,5 +104,7 @@
       "text": "O PC Gamer lembra que o material de imprensa da Game Informer foi para a Video Game History Foundation. Segundo o diretor da biblioteca, Phil Salvador, os ex-editores Andy McNamara e Andrew Reiner doaram, separadamente, as coleções de comunicados, versões de jogos e discos de imprensa, e o fundador Frank Cifaldi disse que a vontade da liderança era que a fundação ficasse com essa coleção caso algo acontecesse. A Pixelzada atualiza a matéria quando o leilão terminar.",
       "items": []
     }
-  ]
+  ],
+  "published_at": "2026-12-03T10:48:57+00:00",
+  "updated_at": "2026-12-03T10:48:57+00:00"
 }
