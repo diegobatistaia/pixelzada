@@ -18,7 +18,10 @@
     "query": "Thief The Dark Project Remastered",
     "alt": "Imagem de Thief: The Dark Project Remastered, remasterização da Nightdive Studios",
     "url": "https://assetsio.gnwcdn.com/thief-the-dark-project-remastered-header.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-    "credit": "Imagem: Eurogamer"
+    "credit": "Imagem: Eurogamer",
+    "path": "/assets/img/thief-the-dark-project-remastered-recebe-2d9d5021.jpg",
+    "source_url": "",
+    "foco": "68% 40%"
   },
   "sources": [
     {
@@ -34,7 +37,7 @@
       "title": "Thief: The Dark Project Remastered review"
     }
   ],
-  "status": "draft",
+  "status": "published",
   "body": [
     {
       "type": "p",
@@ -96,5 +99,7 @@
       "text": "A principal ressalva do PC Gamer é que não conseguiu abrir a missão de fã Black Parade, o primeiro destino do suporte oficial, durante a análise, mesmo repetindo o processo que funcionou em System Shock 2 Remaster. A Nightdive disse que a compatibilidade com o enorme catálogo de fases feitas por fãs era prioridade, e o site lembra que a remasterização de System Shock 2 ganhou suporte oficial dois meses após o lançamento. Para o crítico, a Nightdive acertou o ponto, e Thief nunca teve visual tão bom nem foi tão acessível a quem chega agora. A Pixelzada atualiza a matéria quando o suporte a fan missions for liberado.",
       "items": []
     }
-  ]
+  ],
+  "published_at": "2026-12-03T20:48:14+00:00",
+  "updated_at": "2026-12-03T20:48:14+00:00"
 }
