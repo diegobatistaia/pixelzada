@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-03T07:28-03:00",
+ "atualizado": "2026-12-03T08:28-03:00",
  "chaves": {
   "instagram": {
    "segredo": "INSTAGRAM_TOKEN_PIXELZADA",
@@ -27,7 +27,7 @@
  "reels_hoje": {
   "meta": 17,
   "publicados": 0,
-  "deviam_ter_saido": 0,
+  "deviam_ter_saido": 1,
   "atrasados": []
  },
  "problemas": [
