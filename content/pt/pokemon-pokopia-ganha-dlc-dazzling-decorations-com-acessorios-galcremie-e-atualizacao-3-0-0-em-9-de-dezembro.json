@@ -18,7 +18,9 @@
     "query": "Pokemon Pokopia Dazzling Decorations",
     "alt": "Imagem de Pokémon Pokopia com a Galcremie, personagem da expansão Dazzling Decorations",
     "url": "https://www.gematsu.com/wp-content/uploads/2026/12/Pokopia-DLC_12-02-26.jpg",
-    "credit": "Imagem: Gematsu"
+    "credit": "Imagem: Gematsu",
+    "path": "/assets/img/pokemon-pokopia-ganha-dlc-dazzling-decor-5821f459.jpg",
+    "source_url": ""
   },
   "sources": [
     {
@@ -34,7 +36,7 @@
       "title": "Pokémon Pokopia Dazzling Decorations expansion and Galcremie"
     }
   ],
-  "status": "draft",
+  "status": "published",
   "body": [
     {
       "type": "p",
@@ -101,5 +103,7 @@
       "text": "O Kotaku diz que a aparência pode ser explicada pelos eventos pós-apocalípticos do jogo, como acontece com Peakychu e Mosslax, ou pode ser só uma característica da personagem. Informações como o preço da expansão não aparecem nos textos analisados, e a Pixelzada atualiza a matéria quando houver mais detalhes.",
       "items": []
     }
-  ]
+  ],
+  "published_at": "2026-12-03T00:40:28+00:00",
+  "updated_at": "2026-12-03T00:40:28+00:00"
 }
