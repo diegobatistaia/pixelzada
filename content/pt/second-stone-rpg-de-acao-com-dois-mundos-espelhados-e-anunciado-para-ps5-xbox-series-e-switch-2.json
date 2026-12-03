@@ -18,7 +18,10 @@
     "query": "Second Stone action RPG",
     "alt": "Arte de Second Stone, RPG de ação da Skyward Entertainment",
     "url": "https://blog.playstation.com/tachyon/2048/12/288c731ce3d37cc07691d167aa3ce2cea094ab3e.jpg",
-    "credit": "Imagem: PlayStation Blog"
+    "credit": "Imagem: PlayStation Blog",
+    "path": "/assets/img/second-stone-rpg-de-acao-com-dois-mundos-62cf9867.jpg",
+    "source_url": "",
+    "foco": "52% 35%"
   },
   "sources": [
     {
@@ -34,7 +37,7 @@
       "title": "Second Stone adds PS5, Xbox Series, and Switch 2 versions"
     }
   ],
-  "status": "draft",
+  "status": "published",
   "body": [
     {
       "type": "p",
@@ -106,5 +109,7 @@
       "text": "O jogo já pode ser adicionado à lista de desejos no PlayStation 5, e a data de lançamento ainda será divulgada. A Pixelzada atualiza a matéria quando o estúdio revelar quando Second Stone chega às plataformas.",
       "items": []
     }
-  ]
+  ],
+  "published_at": "2026-12-03T12:40:44+00:00",
+  "updated_at": "2026-12-03T12:40:44+00:00"
 }
