@@ -18,7 +18,9 @@
     "query": "PlayStation Blog Game of the Year Awards 2026",
     "alt": "Arte do PlayStation Blog Game of the Year Awards 2026",
     "url": "https://blog.playstation.com/tachyon/2026/12/278ef0aa958d1b2902481c4a5c02dbdc7b3b14b6.jpg",
-    "credit": "Imagem: PlayStation Blog"
+    "credit": "Imagem: PlayStation Blog",
+    "path": "/assets/img/playstation-partner-awards-2026-japan-as-1381a3d8.jpg",
+    "source_url": ""
   },
   "fonte_unica": "anuncio_oficial",
   "sources": [
@@ -35,7 +37,7 @@
       "title": "PlayStation Blog Game of the Year Awards 2026: nominees announced, voting polls open"
     }
   ],
-  "status": "draft",
+  "status": "published",
   "body": [
     {
       "type": "p",
@@ -117,5 +119,7 @@
       "text": "A Pixelzada acompanha as duas premiações a partir dos comunicados oficiais do PlayStation Blog. Os dados desta matéria, inclusive os critérios das categorias, são os divulgados pela própria Sony.",
       "items": []
     }
-  ]
+  ],
+  "published_at": "2026-12-04T12:48:43+00:00",
+  "updated_at": "2026-12-04T12:48:43+00:00"
 }
