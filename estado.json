@@ -7,15 +7,19 @@
   "site": "https://pixelzada.com.br",
   "repo": "diegobatistaia/pixelzada"
  },
- "atualizado": "2026-12-03T10:24-03:00",
+ "atualizado": "2026-12-04T05:37-03:00",
  "hoje": {
-  "data": "2026-12-03",
+  "data": "2026-12-04",
   "reels": {
    "meta": 17,
    "publicados": 0,
-   "deviam_ter_saido": 3,
+   "deviam_ter_saido": 0,
    "atrasados": [],
    "horarios_vazios_hoje": [
+    "07:00",
+    "08:00",
+    "09:00",
+    "10:00",
     "11:00",
     "12:00",
     "13:00",
@@ -34,10 +38,8 @@
   "carrosseis": {
    "meta": 7,
    "publicados": 0,
-   "deviam_ter_saido": 1,
-   "atrasados": [
-    "09:00"
-   ],
+   "deviam_ter_saido": 0,
+   "atrasados": [],
    "pautas_esperando": 0
   }
  },
@@ -50,17 +52,17 @@
   "por_dia": []
  },
  "site": {
-  "total": 330,
-  "hoje": 3,
+  "total": 334,
+  "hoje": 0,
   "meta_dia": 8,
   "ultima": {
-   "titulo": "Second Stone, RPG de ação com dois mundos espelhados, é anunciado para PS5, Xbox Series e Switch 2",
-   "url": "https://pixelzada.com.br/pt/second-stone-rpg-de-acao-com-dois-mundos-espelhados-e-anunciado-para-ps5-xbox-series-e-switch-2/",
-   "em": "2026-12-03T09:40:44-03:00"
+   "titulo": "Thief: The Dark Project Remastered recebe elogios por visual novo, campanha The Tarnished Mirror e stealth intacto",
+   "url": "https://pixelzada.com.br/pt/thief-the-dark-project-remastered-recebe-elogios-por-visual-novo-campanha-the-tarnished-mirror-e-stealth-intacto/",
+   "em": "2026-12-03T17:48:14-03:00"
   }
  },
  "pesquisa": {
-  "ultima_coleta": "03/12/2026 10:06",
+  "ultima_coleta": "03/12/2026 22:05",
   "perfis_lidos": 37,
   "perfis_com_falha": 3
  },
@@ -69,20 +71,19 @@
   "seguidores": 115,
   "seguindo": 6,
   "posts": 666,
-  "alcance_7d": 6196,
-  "views_7d": 7861,
+  "alcance_7d": 4674,
+  "views_7d": 5910,
   "reels_7d": {
-   "quantidade": 74,
-   "views_total": 9469,
-   "views_mediana": 143,
+   "quantidade": 61,
+   "views_total": 7676,
+   "views_mediana": 142,
    "acima_de_1000": 0,
    "views_por_dia": {
-    "2026-12-01": 1016,
+    "2026-12-01": 1020,
     "2026-11-30": 3,
-    "2026-11-29": 2314,
+    "2026-11-29": 2315,
     "2026-11-28": 2340,
-    "2026-11-27": 1997,
-    "2026-11-26": 1799
+    "2026-11-27": 1998
    },
    "melhores": [
     {
@@ -129,7 +130,7 @@
   }
  },
  "falhas": {
-  "rodadas_24h": 59,
+  "rodadas_24h": 65,
   "falhas_24h": 0,
   "sem_resolver": 0,
   "lista": []
@@ -138,20 +139,11 @@
   "ativo": true,
   "uso": {
    "mes": "2026-12",
-   "youtube": 4
+   "youtube": 6
   },
   "erros_hoje": 0
  },
  "ultimos_dias": [
-  {
-   "data": "2026-11-27",
-   "reels": 14,
-   "reels_meta": 17,
-   "carrosseis": 0,
-   "carrosseis_meta": 7,
-   "materias": 5,
-   "views_reels": 1997
-  },
   {
    "data": "2026-11-28",
    "reels": 17,
@@ -168,7 +160,7 @@
    "carrosseis": 0,
    "carrosseis_meta": 7,
    "materias": 5,
-   "views_reels": 2314
+   "views_reels": 2315
   },
   {
    "data": "2026-11-30",
@@ -186,7 +178,7 @@
    "carrosseis": 0,
    "carrosseis_meta": 7,
    "materias": 8,
-   "views_reels": 1016
+   "views_reels": 1020
   },
   {
    "data": "2026-12-02",
@@ -203,7 +195,16 @@
    "reels_meta": 17,
    "carrosseis": 0,
    "carrosseis_meta": 7,
-   "materias": 3,
+   "materias": 7,
+   "views_reels": null
+  },
+  {
+   "data": "2026-12-04",
+   "reels": 0,
+   "reels_meta": 17,
+   "carrosseis": 0,
+   "carrosseis_meta": 7,
+   "materias": 0,
    "views_reels": null
   }
  ],
@@ -263,16 +264,16 @@
   {
    "data": "2026-12-03",
    "seguidores": 115
+  },
+  {
+   "data": "2026-12-04",
+   "seguidores": 115
   }
  ],
  "alertas": [
   {
-   "nivel": "vermelho",
-   "texto": "Carrossel atrasado hoje: 09:00"
-  },
-  {
    "nivel": "amarelo",
-   "texto": "13 horário(s) de Reel ainda sem vídeo hoje"
+   "texto": "17 horário(s) de Reel ainda sem vídeo hoje"
   },
   {
    "nivel": "vermelho",
