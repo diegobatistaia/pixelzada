@@ -18,7 +18,10 @@
     "query": "Rockstar GTA 6 sindicato",
     "alt": "Arte de GTA 6 ilustrando reportagem sobre o voto sindical na Rockstar",
     "url": "https://cdn.mos.cms.futurecdn.net/c65cfk95Vcc6eGXEWCtAK7-1920-80.jpg",
-    "credit": "Imagem: GamesRadar"
+    "credit": "Imagem: GamesRadar",
+    "path": "/assets/img/funcionarios-da-rockstar-temiam-perder-b-500f65e9.jpg",
+    "source_url": "",
+    "foco": "50% 18%"
   },
   "sources": [
     {
@@ -34,7 +37,7 @@
       "title": "Rockstar union vote and GTA 6 bonuses"
     }
   ],
-  "status": "draft",
+  "status": "published",
   "body": [
     {
       "type": "p",
@@ -126,5 +129,7 @@
       "text": "A Pixelzada acompanha o caso a partir das reportagens do GamesRadar e do Eurogamer, que por sua vez citam a apuração da Bloomberg, e atualizará a matéria se houver posicionamento oficial da empresa ou decisão do tribunal.",
       "items": []
     }
-  ]
+  ],
+  "published_at": "2026-12-04T10:41:18+00:00",
+  "updated_at": "2026-12-04T10:41:18+00:00"
 }

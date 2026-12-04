@@ -18,7 +18,9 @@
     "query": "Dispatch Season 2",
     "alt": "Arte de Dispatch, jogo da AdHoc Studio, que ganhará segunda temporada",
     "url": "https://www.gematsu.com/wp-content/uploads/2026/12/Dispatch-Season-2-Script_12-04-26.jpg",
-    "credit": "Imagem: Gematsu"
+    "credit": "Imagem: Gematsu",
+    "path": "/assets/img/dispatch-temporada-2-e-confirmada-pela-a-843f1e2c.jpg",
+    "source_url": ""
   },
   "sources": [
     {
@@ -34,7 +36,7 @@
       "title": "Dispatch Season 2 announced"
     }
   ],
-  "status": "draft",
+  "status": "published",
   "body": [
     {
       "type": "p",
@@ -136,5 +138,7 @@
       "text": "A Pixelzada acompanha o caso a partir das reportagens do IGN e do Gematsu e atualiza a matéria quando o estúdio divulgar novidades.",
       "items": []
     }
-  ]
+  ],
+  "published_at": "2026-12-04T10:41:17+00:00",
+  "updated_at": "2026-12-04T10:41:17+00:00"
 }
